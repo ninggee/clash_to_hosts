@@ -1,5 +1,5 @@
-# Update: 2026-11-28 15:17:47 (GMT+8)
-# Total domains: 238776
+# Update: 2026-11-29 14:50:32 (GMT+8)
+# Total domains: 238998
 
 127.0.0.1 0.avmarket.rs
 ::1 0.avmarket.rs
@@ -35,8 +35,6 @@
 ::1 001union.com
 127.0.0.1 0024aadd.com
 ::1 0024aadd.com
-127.0.0.1 002777.xyz
-::1 002777.xyz
 127.0.0.1 003store.com
 ::1 003store.com
 127.0.0.1 00427011ae.com
@@ -239,8 +237,6 @@
 ::1 0511code.com
 127.0.0.1 0512pifa.com.cn
 ::1 0512pifa.com.cn
-127.0.0.1 0512s.com
-::1 0512s.com
 127.0.0.1 0517fd5e92.com
 ::1 0517fd5e92.com
 127.0.0.1 051ss3usg.com
@@ -475,6 +471,8 @@
 ::1 0d9063412c.com
 127.0.0.1 0db65504c2.012dadaa06.com
 ::1 0db65504c2.012dadaa06.com
+127.0.0.1 0dc4e2d682.com
+::1 0dc4e2d682.com
 127.0.0.1 0ddf.pandasuite.io
 ::1 0ddf.pandasuite.io
 127.0.0.1 0de7e3b709.com
@@ -873,8 +871,6 @@
 ::1 1001movies.com
 127.0.0.1 1001paixnidia.fr
 ::1 1001paixnidia.fr
-127.0.0.1 100669.com
-::1 100669.com
 127.0.0.1 10079290.fluz.app
 ::1 10079290.fluz.app
 127.0.0.1 1008691.com
@@ -1011,8 +1007,6 @@
 ::1 114.allyes.com
 127.0.0.1 114la.com
 ::1 114la.com
-127.0.0.1 114lm.com
-::1 114lm.com
 127.0.0.1 114park.com
 ::1 114park.com
 127.0.0.1 114so.cn
@@ -1029,8 +1023,6 @@
 ::1 1178.shucong.com
 127.0.0.1 1187531871.rsc.cdn77.org
 ::1 1187531871.rsc.cdn77.org
-127.0.0.1 1188.com
-::1 1188.com
 127.0.0.1 1193d6426d.com
 ::1 1193d6426d.com
 127.0.0.1 11959579.fun.joyrun.com
@@ -1059,8 +1051,6 @@
 ::1 11vmzjiup.com
 127.0.0.1 12.cookcai.com
 ::1 12.cookcai.com
-127.0.0.1 1200555.com
-::1 1200555.com
 127.0.0.1 1205qitiao2022.xyz
 ::1 1205qitiao2022.xyz
 127.0.0.1 1208344341.rsc.cdn77.org
@@ -1825,6 +1815,8 @@
 ::1 13p76nnir.de
 127.0.0.1 13yg.cn
 ::1 13yg.cn
+127.0.0.1 14-0-204-188.static.pccw-hkt.com
+::1 14-0-204-188.static.pccw-hkt.com
 127.0.0.1 14.net.easyjet.com
 ::1 14.net.easyjet.com
 127.0.0.1 1414.hexa.su
@@ -1937,8 +1929,6 @@
 ::1 166br.com
 127.0.0.1 166f.com
 ::1 166f.com
-127.0.0.1 167-148-195-171.sslip.io
-::1 167-148-195-171.sslip.io
 127.0.0.1 1675450967.rsc.cdn77.org
 ::1 1675450967.rsc.cdn77.org
 127.0.0.1 168.it168.com
@@ -1963,8 +1953,6 @@
 ::1 16i6nuuc2ej.koelewijn.nl
 127.0.0.1 16iis7i2p.de
 ::1 16iis7i2p.de
-127.0.0.1 16m.cc
-::1 16m.cc
 127.0.0.1 16mzw9gff.com
 ::1 16mzw9gff.com
 127.0.0.1 16pr72tb5.de
@@ -2337,8 +2325,6 @@
 ::1 1fp9k4zrm.com
 127.0.0.1 1freecounter.com
 ::1 1freecounter.com
-127.0.0.1 1fxs.com
-::1 1fxs.com
 127.0.0.1 1g.8un3nbur69v8vvnn.cyou
 ::1 1g.8un3nbur69v8vvnn.cyou
 127.0.0.1 1g.qt3jfqeblhqzrzqt.cyou
@@ -2391,8 +2377,6 @@
 ::1 1irx.kor54ifwhyrug2.cyou
 127.0.0.1 1itot7tm.de
 ::1 1itot7tm.de
-127.0.0.1 1iuh5l.com
-::1 1iuh5l.com
 127.0.0.1 1iuybpo.com
 ::1 1iuybpo.com
 127.0.0.1 1iw9r46xh5.com
@@ -2409,6 +2393,8 @@
 ::1 1jlbewhnp5.com
 127.0.0.1 1jpbh5iht.de
 ::1 1jpbh5iht.de
+127.0.0.1 1jtk7p5r7bc1iv4lm8ok1mqyyirfrj.rest
+::1 1jtk7p5r7bc1iv4lm8ok1mqyyirfrj.rest
 127.0.0.1 1jzocofm4.com
 ::1 1jzocofm4.com
 127.0.0.1 1k.fn3qzvrbvemon9bl4.cyou
@@ -2599,8 +2585,6 @@
 ::1 1s1r7hr1k.de
 127.0.0.1 1s8hpetv3.com
 ::1 1s8hpetv3.com
-127.0.0.1 1s8pj.cn
-::1 1s8pj.cn
 127.0.0.1 1s8zfj6p4.com
 ::1 1s8zfj6p4.com
 127.0.0.1 1sb.illusionsplasticsurgery.com
@@ -2775,8 +2759,6 @@
 ::1 200-rockergod.com
 127.0.0.1 2000greetings.com
 ::1 2000greetings.com
-127.0.0.1 200218.com
-::1 200218.com
 127.0.0.1 2004seo.cn
 ::1 2004seo.cn
 127.0.0.1 2005net.net
@@ -3223,8 +3205,6 @@
 ::1 2524june2024.com
 127.0.0.1 2526june2024.com
 ::1 2526june2024.com
-127.0.0.1 2529.com
-::1 2529.com
 127.0.0.1 2533542.cc
 ::1 2533542.cc
 127.0.0.1 2540166.chalknation.com
@@ -3239,8 +3219,6 @@
 ::1 2588a5b922.com
 127.0.0.1 258pcf.com
 ::1 258pcf.com
-127.0.0.1 258zw.com
-::1 258zw.com
 127.0.0.1 25d1852507.87983c6742.com
 ::1 25d1852507.87983c6742.com
 127.0.0.1 25ix8gm8ien.sandbox.panprices.com
@@ -3277,8 +3255,6 @@
 ::1 269xbvm9tm329bnz4eec6t7.cfd
 127.0.0.1 26e8841da4.com
 ::1 26e8841da4.com
-127.0.0.1 26gg.bnq86.com
-::1 26gg.bnq86.com
 127.0.0.1 26io4qnxz.com
 ::1 26io4qnxz.com
 127.0.0.1 26q4nn691.de
@@ -3545,8 +3521,6 @@
 ::1 2h6skj2da.de
 127.0.0.1 2haxnvf7i.com
 ::1 2haxnvf7i.com
-127.0.0.1 2hiu.com
-::1 2hiu.com
 127.0.0.1 2hlcovn7n.com
 ::1 2hlcovn7n.com
 127.0.0.1 2hpb1i5th.de
@@ -3833,8 +3807,6 @@
 ::1 3.ssqzj.com
 127.0.0.1 3.up.qingdaonews.com
 ::1 3.up.qingdaonews.com
-127.0.0.1 3.zhzy999.net3.zhzy999.net
-::1 3.zhzy999.net3.zhzy999.net
 127.0.0.1 30-day-change.com
 ::1 30-day-change.com
 127.0.0.1 300daytravel.com
@@ -3903,8 +3875,6 @@
 ::1 30se9p8a0.de
 127.0.0.1 30tgh64jp.de
 ::1 30tgh64jp.de
-127.0.0.1 31.128.173.853.zhzy999.net31.128.173.853.zhzy999.net
-::1 31.128.173.853.zhzy999.net31.128.173.853.zhzy999.net
 127.0.0.1 31.media.tumblr.com
 ::1 31.media.tumblr.com
 127.0.0.1 3100056af7.com
@@ -4217,8 +4187,6 @@
 ::1 3768f88292.com
 127.0.0.1 378ed00341.com
 ::1 378ed00341.com
-127.0.0.1 3798.com
-::1 3798.com
 127.0.0.1 37b3eaaf9a.com
 ::1 37b3eaaf9a.com
 127.0.0.1 37bhof.com
@@ -4249,8 +4217,6 @@
 ::1 37wan.com
 127.0.0.1 37xs.net
 ::1 37xs.net
-127.0.0.1 380.tw
-::1 380.tw
 127.0.0.1 38167473.xyz
 ::1 38167473.xyz
 127.0.0.1 382b697b37.0a5ea14bac.com
@@ -5173,8 +5139,6 @@
 ::1 4e5902f95e.com
 127.0.0.1 4ea83ab453.dec1daff38.com
 ::1 4ea83ab453.dec1daff38.com
-127.0.0.1 4eclient.com
-::1 4eclient.com
 127.0.0.1 4ef55c331f.6dca8ddc4d.com
 ::1 4ef55c331f.6dca8ddc4d.com
 127.0.0.1 4ef8c1bbed.223001ca2c.com
@@ -5549,8 +5513,6 @@
 ::1 51y5.net
 127.0.0.1 51yes.com
 ::1 51yes.com
-127.0.0.1 51yhzp.com
-::1 51yhzp.com
 127.0.0.1 51ympuu7y.com
 ::1 51ympuu7y.com
 127.0.0.1 51zrtx.com
@@ -5627,8 +5589,6 @@
 ::1 5394aeb3d4.com
 127.0.0.1 539584fa42.6718224f1a.com
 ::1 539584fa42.6718224f1a.com
-127.0.0.1 5399.com
-::1 5399.com
 127.0.0.1 539daa1a50.com
 ::1 539daa1a50.com
 127.0.0.1 53c2dtzsj7t1.top
@@ -5967,6 +5927,8 @@
 ::1 5ee515d98a.com
 127.0.0.1 5egk.com
 ::1 5egk.com
+127.0.0.1 5empv3m11j28y7.rest
+::1 5empv3m11j28y7.rest
 127.0.0.1 5enhjla7z.com
 ::1 5enhjla7z.com
 127.0.0.1 5etv.com
@@ -6145,8 +6107,6 @@
 ::1 5tf1zp1jgb.com
 127.0.0.1 5tgkx4vff.qe1zwooolvi6tozubf.cyou
 ::1 5tgkx4vff.qe1zwooolvi6tozubf.cyou
-127.0.0.1 5tmobi.cn
-::1 5tmobi.cn
 127.0.0.1 5toft8or7on8tt.com
 ::1 5toft8or7on8tt.com
 127.0.0.1 5tzveee.xxvkyrb388nnn5mwq9cb.cyou
@@ -6377,6 +6337,8 @@
 ::1 61v17rij.xyz
 127.0.0.1 6227bf19ed.com
 ::1 6227bf19ed.com
+127.0.0.1 625f17x2om143k.cfd
+::1 625f17x2om143k.cfd
 127.0.0.1 626uc.com
 ::1 626uc.com
 127.0.0.1 628f84ca27.com
@@ -6509,8 +6471,6 @@
 ::1 666bb777ww.com
 127.0.0.1 666f69c8bb.com
 ::1 666f69c8bb.com
-127.0.0.1 666hh999gg.com
-::1 666hh999gg.com
 127.0.0.1 6677648.reddoorz.com
 ::1 6677648.reddoorz.com
 127.0.0.1 668080.cc
@@ -6551,8 +6511,6 @@
 ::1 677.nfnt9g8bq8phgkf9ox91m4v9uewko6uu5gl.cyou
 127.0.0.1 6788787.com
 ::1 6788787.com
-127.0.0.1 6789.net
-::1 6789.net
 127.0.0.1 67c15249d7.com
 ::1 67c15249d7.com
 127.0.0.1 67o3ee9ywrp69eqz7w.cfd
@@ -6863,8 +6821,6 @@
 ::1 6o2k80jf8w.com
 127.0.0.1 6o719vq4x.com
 ::1 6o719vq4x.com
-127.0.0.1 6ogiuks905.com
-::1 6ogiuks905.com
 127.0.0.1 6oozp2z9keti3yoxpw1.cfd
 ::1 6oozp2z9keti3yoxpw1.cfd
 127.0.0.1 6opo.com
@@ -6933,8 +6889,6 @@
 ::1 6uw4lcf0qu.com
 127.0.0.1 6uzxtlv.cn
 ::1 6uzxtlv.cn
-127.0.0.1 6v4.cn
-::1 6v4.cn
 127.0.0.1 6v4.work
 ::1 6v4.work
 127.0.0.1 6v41p4bsq.com
@@ -7075,6 +7029,8 @@
 ::1 7250xdj0x.com
 127.0.0.1 729.hewx57uke753uc2k.cyou
 ::1 729.hewx57uke753uc2k.cyou
+127.0.0.1 72935d1104.com
+::1 72935d1104.com
 127.0.0.1 7299tu75.cc
 ::1 7299tu75.cc
 127.0.0.1 72a490562a.com
@@ -7217,8 +7173,6 @@
 ::1 77455.com
 127.0.0.1 7759.com
 ::1 7759.com
-127.0.0.1 776.jstatic.xyz
-::1 776.jstatic.xyz
 127.0.0.1 776447822241qk4yjjkrj4mrh1z.cfd
 ::1 776447822241qk4yjjkrj4mrh1z.cfd
 127.0.0.1 777-partner.com
@@ -7433,8 +7387,6 @@
 ::1 7cx.com
 127.0.0.1 7d13c2cc1b.com
 ::1 7d13c2cc1b.com
-127.0.0.1 7d36a.com
-::1 7d36a.com
 127.0.0.1 7d55f566a6.abf0864b1b.com
 ::1 7d55f566a6.abf0864b1b.com
 127.0.0.1 7d6958cb00.com
@@ -7537,6 +7489,8 @@
 ::1 7klc3u75r.com
 127.0.0.1 7kqn7qz4g4.com
 ::1 7kqn7qz4g4.com
+127.0.0.1 7kyqz7yew.com
+::1 7kyqz7yew.com
 127.0.0.1 7l1nkc983btvgek3ft1g.rest
 ::1 7l1nkc983btvgek3ft1g.rest
 127.0.0.1 7lavkpncj.com
@@ -7625,6 +7579,8 @@
 ::1 7sz0wdk7.xyz
 127.0.0.1 7t.57r4h8y2wycn42b.cyou
 ::1 7t.57r4h8y2wycn42b.cyou
+127.0.0.1 7tbs5iz3q6.com
+::1 7tbs5iz3q6.com
 127.0.0.1 7tm.nuibkb6t38m1k5.cyou
 ::1 7tm.nuibkb6t38m1k5.cyou
 127.0.0.1 7tnqeentnq56j4jfrq.cfd
@@ -8427,8 +8383,6 @@
 ::1 91chaodijia.com
 127.0.0.1 91feiyong.com
 ::1 91feiyong.com
-127.0.0.1 91friend.com
-::1 91friend.com
 127.0.0.1 91hui.com
 ::1 91hui.com
 127.0.0.1 91ivr.com
@@ -8529,8 +8483,6 @@
 ::1 9424311342.c922d888f7.com
 127.0.0.1 9490517299.com
 ::1 9490517299.com
-127.0.0.1 94ab.com
-::1 94ab.com
 127.0.0.1 94bd38d16d.com
 ::1 94bd38d16d.com
 127.0.0.1 94f7a76774.com
@@ -8553,6 +8505,8 @@
 ::1 95558000.com
 127.0.0.1 9566180.com
 ::1 9566180.com
+127.0.0.1 956uhpwsk.com
+::1 956uhpwsk.com
 127.0.0.1 9582004f6b.com
 ::1 9582004f6b.com
 127.0.0.1 959fffdae3.com
@@ -8655,8 +8609,6 @@
 ::1 9857064.hello.spriggy.com.au
 127.0.0.1 9857064.notice.spriggy.com.au
 ::1 9857064.notice.spriggy.com.au
-127.0.0.1 9867.org
-::1 9867.org
 127.0.0.1 9868.online
 ::1 9868.online
 127.0.0.1 9869r9ozvocnifb55pe.cfd
@@ -8925,8 +8877,6 @@
 ::1 9js6.icu
 127.0.0.1 9kcut8werch6hbker1yub.cfd
 ::1 9kcut8werch6hbker1yub.cfd
-127.0.0.1 9kh5b.cn
-::1 9kh5b.cn
 127.0.0.1 9king888.cc
 ::1 9king888.cc
 127.0.0.1 9kkjfywjz50v.www.eventus.io
@@ -9433,8 +9383,6 @@
 ::1 a.dipi.online
 127.0.0.1 a.dispel.com
 ::1 a.dispel.com
-127.0.0.1 a.dlads.cn
-::1 a.dlads.cn
 127.0.0.1 a.doble.de
 ::1 a.doble.de
 127.0.0.1 a.dogfoodadvisor.com
@@ -10115,8 +10063,6 @@
 ::1 a.thetbull.com
 127.0.0.1 a.thn21.com
 ::1 a.thn21.com
-127.0.0.1 a.thtadnet.com
-::1 a.thtadnet.com
 127.0.0.1 a.tiyuxiu.com
 ::1 a.tiyuxiu.com
 127.0.0.1 a.tn.token-ad.com
@@ -13315,8 +13261,6 @@
 ::1 a32858.actonservice.com
 127.0.0.1 a32861.actonservice.com
 ::1 a32861.actonservice.com
-127.0.0.1 a32a.com.cn
-::1 a32a.com.cn
 127.0.0.1 a33167.actonservice.com
 ::1 a33167.actonservice.com
 127.0.0.1 a33174.actonservice.com
@@ -17787,6 +17731,8 @@
 ::1 a9ecbdaf.eulerian.io
 127.0.0.1 a9f3k7z2m1.com
 ::1 a9f3k7z2m1.com
+127.0.0.1 a9i8pbrx1.com
+::1 a9i8pbrx1.com
 127.0.0.1 a9o.youlikeboys.com
 ::1 a9o.youlikeboys.com
 127.0.0.1 a9v8.cn
@@ -18033,8 +17979,6 @@
 ::1 aa52jm08ly.com
 127.0.0.1 aa6129f84a.com
 ::1 aa6129f84a.com
-127.0.0.1 aa67678156.com
-::1 aa67678156.com
 127.0.0.1 aa783adfeb.com
 ::1 aa783adfeb.com
 127.0.0.1 aa7hzjsow.com
@@ -18067,8 +18011,6 @@
 ::1 aaacompany.net
 127.0.0.1 aaaconnect.info
 ::1 aaaconnect.info
-127.0.0.1 aaaf.info
-::1 aaaf.info
 127.0.0.1 aaakr.abodemoney.com
 ::1 aaakr.abodemoney.com
 127.0.0.1 aaalian.com
@@ -18135,14 +18077,10 @@
 ::1 aafdcq.com
 127.0.0.1 aafdk.weliveconscious.com
 ::1 aafdk.weliveconscious.com
-127.0.0.1 aafns.xyz
-::1 aafns.xyz
 127.0.0.1 aafpgw.hickies.fr
 ::1 aafpgw.hickies.fr
 127.0.0.1 aafrjewsszwiv.site
 ::1 aafrjewsszwiv.site
-127.0.0.1 aafuck.xyz
-::1 aafuck.xyz
 127.0.0.1 aag.yahooapis.jp
 ::1 aag.yahooapis.jp
 127.0.0.1 aagcd.keymaster247.com
@@ -20147,14 +20085,14 @@
 ::1 acfth.broadwayinchicago.com
 127.0.0.1 acga.acu.cw
 ::1 acga.acu.cw
-127.0.0.1 acgbenzi.com
-::1 acgbenzi.com
 127.0.0.1 acgbryg.com
 ::1 acgbryg.com
 127.0.0.1 acgdlzxw.bike-room.com
 ::1 acgdlzxw.bike-room.com
 127.0.0.1 acgfyruuadkfr.online
 ::1 acgfyruuadkfr.online
+127.0.0.1 acgjrbujxaekj.website
+::1 acgjrbujxaekj.website
 127.0.0.1 acglgoa.com
 ::1 acglgoa.com
 127.0.0.1 acgshenshicha.cn
@@ -20179,8 +20117,6 @@
 ::1 achggnfnubxum.online
 127.0.0.1 achhd.theofficeofangelascott.com
 ::1 achhd.theofficeofangelascott.com
-127.0.0.1 achicih.gitee.io
-::1 achicih.gitee.io
 127.0.0.1 achievablecpmrevenue.com
 ::1 achievablecpmrevenue.com
 127.0.0.1 achievement44.top
@@ -22691,8 +22627,6 @@
 ::1 adblock-zen.com
 127.0.0.1 adblock.fr
 ::1 adblock.fr
-127.0.0.1 adblock.sina.cn
-::1 adblock.sina.cn
 127.0.0.1 adblockanalytics.com
 ::1 adblockanalytics.com
 127.0.0.1 adblockenterpriseedition.com
@@ -22877,8 +22811,6 @@
 ::1 adbuyer3.lycos.com
 127.0.0.1 adbwublzlyxvg.online
 ::1 adbwublzlyxvg.online
-127.0.0.1 adbxb.com
-::1 adbxb.com
 127.0.0.1 adbyss.com
 ::1 adbyss.com
 127.0.0.1 adc-js.nine.com.au
@@ -24205,8 +24137,6 @@
 ::1 adm.beimg.com
 127.0.0.1 adm.cloud.cnfol.com
 ::1 adm.cloud.cnfol.com
-127.0.0.1 adm.cnzz.net
-::1 adm.cnzz.net
 127.0.0.1 adm.curli.no
 ::1 adm.curli.no
 127.0.0.1 adm.dibea.no
@@ -28561,6 +28491,8 @@
 ::1 adspyglass.8qw.ru
 127.0.0.1 adspyglass.com
 ::1 adspyglass.com
+127.0.0.1 adspyglass.semuadisini.xyz
+::1 adspyglass.semuadisini.xyz
 127.0.0.1 adsqqclick.qq.com
 ::1 adsqqclick.qq.com
 127.0.0.1 adsquash.info
@@ -29199,8 +29131,6 @@
 ::1 adultsjuniorfling.com
 127.0.0.1 adunblocker.com
 ::1 adunblocker.com
-127.0.0.1 adunite.com
-::1 adunite.com
 127.0.0.1 adunity.com
 ::1 adunity.com
 127.0.0.1 adup-tech.com
@@ -30435,6 +30365,8 @@
 ::1 afdconf.baidu.com
 127.0.0.1 afdhlmqknpjuv.website
 ::1 afdhlmqknpjuv.website
+127.0.0.1 afdhozradikam.online
+::1 afdhozradikam.online
 127.0.0.1 afdqijrzwjcls.website
 ::1 afdqijrzwjcls.website
 127.0.0.1 afdunaui.com
@@ -31173,6 +31105,8 @@
 ::1 affiliates.londonmarketing.com
 127.0.0.1 affiliates.myfax.com
 ::1 affiliates.myfax.com
+127.0.0.1 affiliates.purevpn.com
+::1 affiliates.purevpn.com
 127.0.0.1 affiliates.streamray.com
 ::1 affiliates.streamray.com
 127.0.0.1 affiliates.systems
@@ -31387,6 +31321,8 @@
 ::1 afiadwcsvntpn.space
 127.0.0.1 afiioankzbbgw.online
 ::1 afiioankzbbgw.online
+127.0.0.1 afiletoget.click
+::1 afiletoget.click
 127.0.0.1 afiliados.sanavita.com.br
 ::1 afiliados.sanavita.com.br
 127.0.0.1 afiliapub.click
@@ -31507,8 +31443,6 @@
 ::1 afptrack.csbew.com
 127.0.0.1 afpvv.ministryofsupply.com
 ::1 afpvv.ministryofsupply.com
-127.0.0.1 afqgqg4e.com
-::1 afqgqg4e.com
 127.0.0.1 afqkd.theturmeric.co
 ::1 afqkd.theturmeric.co
 127.0.0.1 afqsgsazucxwl.site
@@ -31919,6 +31853,8 @@
 ::1 aglancedariole.cfd
 127.0.0.1 aglaosheuchs.com
 ::1 aglaosheuchs.com
+127.0.0.1 aglaresvante.click
+::1 aglaresvante.click
 127.0.0.1 agle21xe2anfddirite.com
 ::1 agle21xe2anfddirite.com
 127.0.0.1 agletssneb.com
@@ -32053,8 +31989,6 @@
 ::1 agtr.ahksqc.com.cn
 127.0.0.1 agugliaargolid.com
 ::1 agugliaargolid.com
-127.0.0.1 aguo.com
-::1 aguo.com
 127.0.0.1 agurgeed.net
 ::1 agurgeed.net
 127.0.0.1 agvinfo.kollmorgen.com
@@ -32125,8 +32059,6 @@
 ::1 aheadpains.com
 127.0.0.1 ahejadicyivel.site
 ::1 ahejadicyivel.site
-127.0.0.1 ahejtw.onelink.me
-::1 ahejtw.onelink.me
 127.0.0.1 ahewjrcrmrmyq.website
 ::1 ahewjrcrmrmyq.website
 127.0.0.1 ahexxfdjsribg.online
@@ -32303,8 +32235,6 @@
 ::1 ahpengjie.com
 127.0.0.1 ahqoqgffak.in
 ::1 ahqoqgffak.in
-127.0.0.1 ahranvalves.com
-::1 ahranvalves.com
 127.0.0.1 ahrefs.com
 ::1 ahrefs.com
 127.0.0.1 ahrrxaidcghsb.site
@@ -32319,6 +32249,8 @@
 ::1 ahsmpt.cheerz.com
 127.0.0.1 ahsmrabukawc.in
 ::1 ahsmrabukawc.in
+127.0.0.1 ahsolqaw.in
+::1 ahsolqaw.in
 127.0.0.1 ahstp.adrianvegaai.com
 ::1 ahstp.adrianvegaai.com
 127.0.0.1 ahsxot.meaningfulbeauty.com
@@ -32865,6 +32797,8 @@
 ::1 airupsrbija.com
 127.0.0.1 airyorchid.com
 ::1 airyorchid.com
+127.0.0.1 airzwdxnrgkte.online
+::1 airzwdxnrgkte.online
 127.0.0.1 aiscsaxgwwdtj.online
 ::1 aiscsaxgwwdtj.online
 127.0.0.1 aise9738.com
@@ -32907,6 +32841,8 @@
 ::1 aitrejydphpbl.website
 127.0.0.1 aitugmtvcanxdh.com
 ::1 aitugmtvcanxdh.com
+127.0.0.1 aitygyoncwrcm.space
+::1 aitygyoncwrcm.space
 127.0.0.1 aiuaraudkcpjp.online
 ::1 aiuaraudkcpjp.online
 127.0.0.1 aiuxwxlnsoitj.website
@@ -33313,6 +33249,8 @@
 ::1 akkashocwvu.in
 127.0.0.1 akkieh.yumeyakata.com
 ::1 akkieh.yumeyakata.com
+127.0.0.1 akkkfyfcfilfk.site
+::1 akkkfyfcfilfk.site
 127.0.0.1 aklamator.com
 ::1 aklamator.com
 127.0.0.1 aklryaqjsmezv.site
@@ -33885,6 +33823,8 @@
 ::1 alder.ticketsonsale.com
 127.0.0.1 aldersnowflake.com
 ::1 aldersnowflake.com
+127.0.0.1 aldi-life.vip
+::1 aldi-life.vip
 127.0.0.1 aldidequegh.cfd
 ::1 aldidequegh.cfd
 127.0.0.1 aldkfsd.cn
@@ -34205,6 +34145,8 @@
 ::1 alive-airport.com
 127.0.0.1 aliveachiever.com
 ::1 aliveachiever.com
+127.0.0.1 aliveclock.info
+::1 aliveclock.info
 127.0.0.1 aliveharbor.info
 ::1 aliveharbor.info
 127.0.0.1 aliveharbor.me
@@ -34213,6 +34155,8 @@
 ::1 alivelinen.com
 127.0.0.1 aliveprompt.com
 ::1 aliveprompt.com
+127.0.0.1 aliverock.pro
+::1 aliverock.pro
 127.0.0.1 aliwjo.com
 ::1 aliwjo.com
 127.0.0.1 aliyaoberbrunnergreg21.myshopify.com
@@ -34365,6 +34309,8 @@
 ::1 allo-media.net
 127.0.0.1 allocnie.fr
 ::1 allocnie.fr
+127.0.0.1 allodiaemprint.click
+::1 allodiaemprint.click
 127.0.0.1 allodiapreburn.com
 ::1 allodiapreburn.com
 127.0.0.1 allogarages.fr
@@ -34495,6 +34441,8 @@
 ::1 almostextrudingmanhood.com
 127.0.0.1 almostsugar.com
 ::1 almostsugar.com
+127.0.0.1 almsmencatclawbindery.cyou
+::1 almsmencatclawbindery.cyou
 127.0.0.1 alngdwetstglj.site
 ::1 alngdwetstglj.site
 127.0.0.1 alnhfq9ov4.com
@@ -34575,6 +34523,8 @@
 ::1 alpaca.thesocialmedwork.com
 127.0.0.1 alpaca.wingmantracker.com
 ::1 alpaca.wingmantracker.com
+127.0.0.1 alpacaearth.org
+::1 alpacaearth.org
 127.0.0.1 alpacalotus.com
 ::1 alpacalotus.com
 127.0.0.1 alpha-affiliates.com
@@ -34849,6 +34799,8 @@
 ::1 alvearypilin.qpon
 127.0.0.1 alvenda.com
 ::1 alvenda.com
+127.0.0.1 alveolicrossed.click
+::1 alveolicrossed.click
 127.0.0.1 alvrce.plantesdehaies-heijnen.fr
 ::1 alvrce.plantesdehaies-heijnen.fr
 127.0.0.1 alvsymqiclvac.online
@@ -35111,6 +35063,8 @@
 ::1 ambulancetweakliberty.com
 127.0.0.1 amc.yandex.ru
 ::1 amc.yandex.ru
+127.0.0.1 amcchina.com
+::1 amcchina.com
 127.0.0.1 amcdn.vn
 ::1 amcdn.vn
 127.0.0.1 amcgns.giesswein.com
@@ -35519,6 +35473,8 @@
 ::1 amusingstablegills.com
 127.0.0.1 amusun.com
 ::1 amusun.com
+127.0.0.1 amuykaaukmxfd.online
+::1 amuykaaukmxfd.online
 127.0.0.1 amuyontraiked.com
 ::1 amuyontraiked.com
 127.0.0.1 amvecurt.cn
@@ -35553,6 +35509,8 @@
 ::1 amy.earthsecret.com
 127.0.0.1 amydri.jetcost.no
 ::1 amydri.jetcost.no
+127.0.0.1 amygbowtjjzah.online
+::1 amygbowtjjzah.online
 127.0.0.1 amylumauster.rest
 ::1 amylumauster.rest
 127.0.0.1 amynx.com
@@ -40589,6 +40547,8 @@
 ::1 annualrallybran.com
 127.0.0.1 annualunion.com
 ::1 annualunion.com
+127.0.0.1 annuentglumous.com
+::1 annuentglumous.com
 127.0.0.1 annulargulleys.com
 ::1 annulargulleys.com
 127.0.0.1 annulment10.top
@@ -40695,6 +40655,8 @@
 ::1 ans.yesnetwork.com
 127.0.0.1 ans7tv.net
 ::1 ans7tv.net
+127.0.0.1 anselhazzan.cfd
+::1 anselhazzan.cfd
 127.0.0.1 anstv.net
 ::1 anstv.net
 127.0.0.1 ansuksar.com
@@ -40913,6 +40875,8 @@
 ::1 antxmmerxmdhu.com
 127.0.0.1 anubis-client-site.vercel.app
 ::1 anubis-client-site.vercel.app
+127.0.0.1 anubisclient.net
+::1 anubisclient.net
 127.0.0.1 anuk.9pb0h.cn
 ::1 anuk.9pb0h.cn
 127.0.0.1 anun.comicsarmy.com
@@ -44727,6 +44691,8 @@
 ::1 aporiaecabda.com
 127.0.0.1 aporodiko.com
 ::1 aporodiko.com
+127.0.0.1 aposiabordel.rest
+::1 aposiabordel.rest
 127.0.0.1 aposst.alpineoutlets.com
 ::1 aposst.alpineoutlets.com
 127.0.0.1 apoutong.com
@@ -47795,6 +47761,8 @@
 ::1 aqhz.xyz
 127.0.0.1 aqi.wd.amberweather.com
 ::1 aqi.wd.amberweather.com
+127.0.0.1 aqianniao.com
+::1 aqianniao.com
 127.0.0.1 aqifslbgumtev.online
 ::1 aqifslbgumtev.online
 127.0.0.1 aqilk66444a.xyz
@@ -48111,6 +48079,8 @@
 ::1 arcmocbztwfsu.space
 127.0.0.1 arcspire.io
 ::1 arcspire.io
+127.0.0.1 arcsskieppe.com
+::1 arcsskieppe.com
 127.0.0.1 arcticattention.com
 ::1 arcticattention.com
 127.0.0.1 arcticblast.sa.com
@@ -49833,6 +49803,8 @@
 ::1 astenterprises.com.pk
 127.0.0.1 asterbiscusys.com
 ::1 asterbiscusys.com
+127.0.0.1 asterdrizzle.org
+::1 asterdrizzle.org
 127.0.0.1 asteriaed.actonservice.com
 ::1 asteriaed.actonservice.com
 127.0.0.1 asteriresearch.com
@@ -49891,8 +49863,6 @@
 ::1 astronautlividlyreformer.com
 127.0.0.1 astronconvey.cfd
 ::1 astronconvey.cfd
-127.0.0.1 astronomyfitmisguided.com
-::1 astronomyfitmisguided.com
 127.0.0.1 astropeach.com
 ::1 astropeach.com
 127.0.0.1 astrsk.net
@@ -51377,6 +51347,8 @@
 ::1 auvbgiwhyxbzp.website
 127.0.0.1 auvcrhzgsjdem.online
 ::1 auvcrhzgsjdem.online
+127.0.0.1 auvjlnmqowfxn.site
+::1 auvjlnmqowfxn.site
 127.0.0.1 auvsqmezygxso.space
 ::1 auvsqmezygxso.space
 127.0.0.1 auvto.venusetfleur.com
@@ -51821,6 +51793,8 @@
 ::1 awecrptjmp.com
 127.0.0.1 aweekyeasty.com
 ::1 aweekyeasty.com
+127.0.0.1 awej1m7rwu.com
+::1 awej1m7rwu.com
 127.0.0.1 awejmp.com
 ::1 awejmp.com
 127.0.0.1 awembd.com
@@ -51883,8 +51857,6 @@
 ::1 awheftdbl.com
 127.0.0.1 awhilediplomagloss.com
 ::1 awhilediplomagloss.com
-127.0.0.1 awifi.cn
-::1 awifi.cn
 127.0.0.1 awiikkjgstrym.online
 ::1 awiikkjgstrym.online
 127.0.0.1 awin.gogoespana.com
@@ -52149,6 +52121,8 @@
 ::1 axkozwhiqah.in
 127.0.0.1 axkwyf.edinos.pl
 ::1 axkwyf.edinos.pl
+127.0.0.1 axlikepotwaretapism.cyou
+::1 axlikepotwaretapism.cyou
 127.0.0.1 axljfv.therosebay.co.kr
 ::1 axljfv.therosebay.co.kr
 127.0.0.1 axlqjrhsczvfw.site
@@ -53951,8 +53925,6 @@
 ::1 baitbaseball.com
 127.0.0.1 baithoph.net
 ::1 baithoph.net
-127.0.0.1 baitugu.com
-::1 baitugu.com
 127.0.0.1 baiwanchuangyi.com
 ::1 baiwanchuangyi.com
 127.0.0.1 baiwb.com
@@ -53969,8 +53941,6 @@
 ::1 baizedtoby.cfd
 127.0.0.1 baizessneak.cfd
 ::1 baizessneak.cfd
-127.0.0.1 baizhu.cc
-::1 baizhu.cc
 127.0.0.1 baj.fanwenzhan.com
 ::1 baj.fanwenzhan.com
 127.0.0.1 bajeczki.org.pl
@@ -54011,6 +53981,8 @@
 ::1 balancebreath.com
 127.0.0.1 balanceddesert.com
 ::1 balanceddesert.com
+127.0.0.1 balancedpasta.info
+::1 balancedpasta.info
 127.0.0.1 balancedsuppercreed.com
 ::1 balancedsuppercreed.com
 127.0.0.1 balancemastercardgiftcard.com
@@ -54687,6 +54659,8 @@
 ::1 barginginfrance.net
 127.0.0.1 bargingjabber.com
 ::1 bargingjabber.com
+127.0.0.1 barhaldefines.cyou
+::1 barhaldefines.cyou
 127.0.0.1 bariesnaw.com
 ::1 bariesnaw.com
 127.0.0.1 barilliance.net
@@ -56393,6 +56367,8 @@
 ::1 beddingfetched.com
 127.0.0.1 beddn.gundrymd.com
 ::1 beddn.gundrymd.com
+127.0.0.1 bedewerknorhmndjinni.cfd
+::1 bedewerknorhmndjinni.cfd
 127.0.0.1 bedikahpoleathrive.qpon
 ::1 bedikahpoleathrive.qpon
 127.0.0.1 bedimmilvago.click
@@ -56745,6 +56721,8 @@
 ::1 belugascompte.cfd
 127.0.0.1 belyeavgreenskyinc.e.epiqnotification.com
 ::1 belyeavgreenskyinc.e.epiqnotification.com
+127.0.0.1 belygylykijife.com
+::1 belygylykijife.com
 127.0.0.1 belze.chromadrum.com
 ::1 belze.chromadrum.com
 127.0.0.1 belzwnejegbew.site
@@ -57649,6 +57627,8 @@
 ::1 bftbphjlcefsk.site
 127.0.0.1 bftqdd.xyz
 ::1 bftqdd.xyz
+127.0.0.1 bfturbuyrivwz.online
+::1 bfturbuyrivwz.online
 127.0.0.1 bfugui.com
 ::1 bfugui.com
 127.0.0.1 bfvlgp.appstory.co.kr
@@ -59153,6 +59133,8 @@
 ::1 biophysicsgroup.actonservice.com
 127.0.0.1 biopsypainless.com
 ::1 biopsypainless.com
+127.0.0.1 bioqzwkxkwneq.site
+::1 bioqzwkxkwneq.site
 127.0.0.1 bioswaypost.cyou
 ::1 bioswaypost.cyou
 127.0.0.1 biot.byads.co
@@ -59197,8 +59179,6 @@
 ::1 birdebigottyasteer.cfd
 127.0.0.1 birdgesdk.com
 ::1 birdgesdk.com
-127.0.0.1 birdmedia.com
-::1 birdmedia.com
 127.0.0.1 birdpriceall.com
 ::1 birdpriceall.com
 127.0.0.1 birdseyewings.co
@@ -59735,6 +59715,8 @@
 ::1 bkflybitzrqic.site
 127.0.0.1 bkgclwupffqez.site
 ::1 bkgclwupffqez.site
+127.0.0.1 bkgnnugnvcuvz.online
+::1 bkgnnugnvcuvz.online
 127.0.0.1 bkgwadxzovl.com
 ::1 bkgwadxzovl.com
 127.0.0.1 bkgzynoggdslv.website
@@ -59775,6 +59757,8 @@
 ::1 bklihaatruags.website
 127.0.0.1 bkll54lnyxth6pwo2.rest
 ::1 bkll54lnyxth6pwo2.rest
+127.0.0.1 bklldynwynozp.space
+::1 bklldynwynozp.space
 127.0.0.1 bkllgmvwovnxo.online
 ::1 bkllgmvwovnxo.online
 127.0.0.1 bkmmafrixfake.website
@@ -59963,6 +59947,8 @@
 ::1 blahlivedsnowdrop.com
 127.0.0.1 blahorderly.com
 ::1 blahorderly.com
+127.0.0.1 blahssiffletremain.cfd
+::1 blahssiffletremain.cfd
 127.0.0.1 blahunless.com
 ::1 blahunless.com
 127.0.0.1 blahwhoever.com
@@ -60139,6 +60125,8 @@
 ::1 blhxijisyrq.com
 127.0.0.1 bliautscarps.com
 ::1 bliautscarps.com
+127.0.0.1 blibpufwzwesm.site
+::1 blibpufwzwesm.site
 127.0.0.1 blibrhhahvgtw.space
 ::1 blibrhhahvgtw.space
 127.0.0.1 bliga.oewabox.at
@@ -61607,6 +61595,8 @@
 ::1 bogrodius.com
 127.0.0.1 bogustrouble.com
 ::1 bogustrouble.com
+127.0.0.1 bogwaypsend.com
+::1 bogwaypsend.com
 127.0.0.1 bogwaytragulebedim.cyou
 ::1 bogwaytragulebedim.cyou
 127.0.0.1 bohanhengtian.cn
@@ -61911,6 +61901,8 @@
 ::1 bookbeef.com
 127.0.0.1 bookersclar.com
 ::1 bookersclar.com
+127.0.0.1 bookersorted.cfd
+::1 bookersorted.cfd
 127.0.0.1 booking.brianwaldron.net
 ::1 booking.brianwaldron.net
 127.0.0.1 booking.getwaitnot.com
@@ -62181,6 +62173,8 @@
 ::1 botanyreadersettlement.com
 127.0.0.1 botanysummarytables.com
 ::1 botanysummarytables.com
+127.0.0.1 botargorut.cyou
+::1 botargorut.cyou
 127.0.0.1 botb.rtl2.de
 ::1 botb.rtl2.de
 127.0.0.1 botcheszest.com
@@ -62717,6 +62711,8 @@
 ::1 bquildna43.site
 127.0.0.1 bqulkluzienpw.online
 ::1 bqulkluzienpw.online
+127.0.0.1 bqumieamcdzuo.online
+::1 bqumieamcdzuo.online
 127.0.0.1 bquoheminqrp.com
 ::1 bquoheminqrp.com
 127.0.0.1 bquvm.performancebyie.com
@@ -63465,6 +63461,8 @@
 ::1 brfvyrrp.com
 127.0.0.1 brg0.com
 ::1 brg0.com
+127.0.0.1 brgnarbvnjwsa.online
+::1 brgnarbvnjwsa.online
 127.0.0.1 brgnthxurfpzf.space
 ::1 brgnthxurfpzf.space
 127.0.0.1 brgoazen.eccocar.com
@@ -63581,6 +63579,8 @@
 ::1 brigeching.com
 127.0.0.1 briggie.org
 ::1 briggie.org
+127.0.0.1 bright-depression.pro
+::1 bright-depression.pro
 127.0.0.1 bright-sdk.com
 ::1 bright-sdk.com
 127.0.0.1 bright.mailstrom.co
@@ -65085,6 +65085,8 @@
 ::1 bundle.9gtb.com
 127.0.0.1 bundle.dyn-rev.app
 ::1 bundle.dyn-rev.app
+127.0.0.1 bundle.kpzip.com
+::1 bundle.kpzip.com
 127.0.0.1 bundle.ppas.monster
 ::1 bundle.ppas.monster
 127.0.0.1 bundle.ppass.xyz
@@ -66245,8 +66247,6 @@
 ::1 bysbad.seenontvdeal.de
 127.0.0.1 bysbpc.teufelaudio.nl
 ::1 bysbpc.teufelaudio.nl
-127.0.0.1 byscy.cn
-::1 byscy.cn
 127.0.0.1 bysdobjxcazfv.site
 ::1 bysdobjxcazfv.site
 127.0.0.1 bysfnu.bodeboca.com
@@ -67203,6 +67203,8 @@
 ::1 c2.thecounter.de
 127.0.0.1 c20700ec5a.com
 ::1 c20700ec5a.com
+127.0.0.1 c211-miner-573816966241.s3.amazonaws.com
+::1 c211-miner-573816966241.s3.amazonaws.com
 127.0.0.1 c212.net
 ::1 c212.net
 127.0.0.1 c22x1.xcdn.ovh
@@ -70227,6 +70229,8 @@
 ::1 carefoxcarrussqually.cfd
 127.0.0.1 carefreefootball.pro
 ::1 carefreefootball.pro
+127.0.0.1 carefulbasket.com
+::1 carefulbasket.com
 127.0.0.1 carefuldolls.com
 ::1 carefuldolls.com
 127.0.0.1 carefultiger.com
@@ -70263,6 +70267,8 @@
 ::1 caribou.mcgregorpublishing.com
 127.0.0.1 caricatureboretangle.com
 ::1 caricatureboretangle.com
+127.0.0.1 caringalloy.com
+::1 caringalloy.com
 127.0.0.1 caringcast.com
 ::1 caringcast.com
 127.0.0.1 caringcoyote.com
@@ -70271,6 +70277,8 @@
 ::1 caringdonut.com
 127.0.0.1 caringfinch.com
 ::1 caringfinch.com
+127.0.0.1 caringmango.pro
+::1 caringmango.pro
 127.0.0.1 caringmink.com
 ::1 caringmink.com
 127.0.0.1 caringshake.com
@@ -70293,6 +70301,8 @@
 ::1 carisoprodol.shengen.ru
 127.0.0.1 cariyosiculi.com
 ::1 cariyosiculi.com
+127.0.0.1 carlibrawnrappe.cyou
+::1 carlibrawnrappe.cyou
 127.0.0.1 carlinsresumes.com
 ::1 carlinsresumes.com
 127.0.0.1 carlisleit.actonservice.com
@@ -71421,6 +71431,8 @@
 ::1 ccjzuavqrh.com
 127.0.0.1 cckov.bluatlas.com
 ::1 cckov.bluatlas.com
+127.0.0.1 cckwyashiro.cyou
+::1 cckwyashiro.cyou
 127.0.0.1 cckxkdwesfaue.space
 ::1 cckxkdwesfaue.space
 127.0.0.1 ccleaner.fr
@@ -71429,6 +71441,8 @@
 ::1 cclink.carfax.com
 127.0.0.1 ccllt.fromrebel.ca
 ::1 ccllt.fromrebel.ca
+127.0.0.1 cclqstceqvzja.space
+::1 cclqstceqvzja.space
 127.0.0.1 ccm.hamburg-magazin.de
 ::1 ccm.hamburg-magazin.de
 127.0.0.1 ccm1.dlr.de
@@ -72917,6 +72931,8 @@
 ::1 cdnfimgs.com
 127.0.0.1 cdnflex.me
 ::1 cdnflex.me
+127.0.0.1 cdnflow.top
+::1 cdnflow.top
 127.0.0.1 cdnfreemalva.com
 ::1 cdnfreemalva.com
 127.0.0.1 cdngain.com
@@ -73367,8 +73383,6 @@
 ::1 cdxjt.mobi
 127.0.0.1 cdxwzqkuuacxl.site
 ::1 cdxwzqkuuacxl.site
-127.0.0.1 cdxyb.cn
-::1 cdxyb.cn
 127.0.0.1 cdymqigrkwzav.site
 ::1 cdymqigrkwzav.site
 127.0.0.1 cdzjqz.gratis.com.tr
@@ -73381,8 +73395,6 @@
 ::1 ce.adsdomaintracking.com
 127.0.0.1 ce.chi.com
 ::1 ce.chi.com
-127.0.0.1 ce.wlaoc.cn
-::1 ce.wlaoc.cn
 127.0.0.1 ce.x-opt.io
 ::1 ce.x-opt.io
 127.0.0.1 ce16f0cf56.com
@@ -73613,8 +73625,6 @@
 ::1 cenbrandlab.acspubs.org
 127.0.0.1 cengolio.fr
 ::1 cengolio.fr
-127.0.0.1 cengqinglin.cn
-::1 cengqinglin.cn
 127.0.0.1 cenjobs.acspubs.org
 ::1 cenjobs.acspubs.org
 127.0.0.1 cenmedia.acspubs.org
@@ -73637,6 +73647,8 @@
 ::1 censusmarrydespair.com
 127.0.0.1 cent.adbureau.net
 ::1 cent.adbureau.net
+127.0.0.1 centageswacken.com
+::1 centageswacken.com
 127.0.0.1 centalkochab.com
 ::1 centalkochab.com
 127.0.0.1 centassels.com
@@ -74563,6 +74575,8 @@
 ::1 chasesseqqreburn.qpon
 127.0.0.1 chasmsrecite.cyou
 ::1 chasmsrecite.cyou
+127.0.0.1 chassesrender.com
+::1 chassesrender.com
 127.0.0.1 chassis.net.mydays.de
 ::1 chassis.net.mydays.de
 127.0.0.1 chat-o-live.com
@@ -74735,6 +74749,8 @@
 ::1 checkfivem.com
 127.0.0.1 checkfreevideos.net
 ::1 checkfreevideos.net
+127.0.0.1 checkinidadd.com
+::1 checkinidadd.com
 127.0.0.1 checkip.amazonaws.com
 ::1 checkip.amazonaws.com
 127.0.0.1 checkisreal.com
@@ -74907,6 +74923,8 @@
 ::1 chesterstandard-gb.chesterstandard.co.uk
 127.0.0.1 chestgoingpunch.com
 ::1 chestgoingpunch.com
+127.0.0.1 chestydisgage.com
+::1 chestydisgage.com
 127.0.0.1 chethgentman.live
 ::1 chethgentman.live
 127.0.0.1 chevalierusa.actonservice.com
@@ -75269,6 +75287,8 @@
 ::1 chordcoolies.com
 127.0.0.1 chordstypikon.com
 ::1 chordstypikon.com
+127.0.0.1 choreainface.cyou
+::1 choreainface.cyou
 127.0.0.1 chorusdioecia.cyou
 ::1 chorusdioecia.cyou
 127.0.0.1 choseing.com
@@ -75399,8 +75419,6 @@
 ::1 chunmiaosh.com
 127.0.0.1 chunniafarfal.cfd
 ::1 chunniafarfal.cfd
-127.0.0.1 chunyuqiufeng.com
-::1 chunyuqiufeng.com
 127.0.0.1 churchillgcp.mywellnessoffer.com
 ::1 churchillgcp.mywellnessoffer.com
 127.0.0.1 churchinmanila.org
@@ -75927,6 +75945,8 @@
 ::1 cizion.com
 127.0.0.1 cizml.wyndhamhotels.com
 ::1 cizml.wyndhamhotels.com
+127.0.0.1 cizndceagtzcd.space
+::1 cizndceagtzcd.space
 127.0.0.1 cizzvi.beldona.com
 ::1 cizzvi.beldona.com
 127.0.0.1 cj.1o26.com
@@ -77857,8 +77877,6 @@
 ::1 clientservices.googleapis.com
 127.0.0.1 clientservices.grassrootsunwired.com
 ::1 clientservices.grassrootsunwired.com
-127.0.0.1 clientsorgnet.netlify.app
-::1 clientsorgnet.netlify.app
 127.0.0.1 clientsvogie.com
 ::1 clientsvogie.com
 127.0.0.1 clifads.com
@@ -78027,6 +78045,8 @@
 ::1 clkdeals.com
 127.0.0.1 clkepd.com
 ::1 clkepd.com
+127.0.0.1 clkhryrngtxjz.website
+::1 clkhryrngtxjz.website
 127.0.0.1 clkio.sacredherbs.in
 ::1 clkio.sacredherbs.in
 127.0.0.1 clkmg.com
@@ -78819,8 +78839,6 @@
 ::1 cm8.co-motion.ca
 127.0.0.1 cm8.lycos.com
 ::1 cm8.lycos.com
-127.0.0.1 cma88.vip
-::1 cma88.vip
 127.0.0.1 cmads.sv.publicus.com
 ::1 cmads.sv.publicus.com
 127.0.0.1 cmads.us.publicus.com
@@ -79601,6 +79619,8 @@
 ::1 cnxad.com
 127.0.0.1 cnxddc.lodenfrey.com
 ::1 cnxddc.lodenfrey.com
+127.0.0.1 cnxquqrhrpoyn.online
+::1 cnxquqrhrpoyn.online
 127.0.0.1 cnxweb.com
 ::1 cnxweb.com
 127.0.0.1 cnyibs.com
@@ -79625,8 +79645,6 @@
 ::1 cnzz.pygold.net
 127.0.0.1 cnzz.trafficmanager.net
 ::1 cnzz.trafficmanager.net
-127.0.0.1 cnzz.yifenghuyu.com
-::1 cnzz.yifenghuyu.com
 127.0.0.1 cnzzlink.com
 ::1 cnzzlink.com
 127.0.0.1 co-sentry.wps.cn
@@ -79781,8 +79799,6 @@
 ::1 cocoawu.b0.upaiyun.com
 127.0.0.1 cococx.com
 ::1 cococx.com
-127.0.0.1 cocojen.cdn.bcebos.com
-::1 cocojen.cdn.bcebos.com
 127.0.0.1 coconts.com
 ::1 coconts.com
 127.0.0.1 coconut.flyingsquirrelsports.ca
@@ -79917,6 +79933,8 @@
 ::1 codingskysail.com
 127.0.0.1 codingunlocked.com
 ::1 codingunlocked.com
+127.0.0.1 codlingechuca.com
+::1 codlingechuca.com
 127.0.0.1 codon.vn
 ::1 codon.vn
 127.0.0.1 coelarwhosome.com
@@ -81109,6 +81127,8 @@
 ::1 colmarsballism.cfd
 127.0.0.1 colobinresever.com
 ::1 colobinresever.com
+127.0.0.1 cololaquarry.click
+::1 cololaquarry.click
 127.0.0.1 colombia.ru.com
 ::1 colombia.ru.com
 127.0.0.1 colonistnobilityheroic.com
@@ -81175,6 +81195,8 @@
 ::1 colssimo.fr
 127.0.0.1 coltersfusus.cyou
 ::1 coltersfusus.cyou
+127.0.0.1 coltishstaler.com
+::1 coltishstaler.com
 127.0.0.1 columbiahealthcaredatabreach.e.epiqnotification.com
 ::1 columbiahealthcaredatabreach.e.epiqnotification.com
 127.0.0.1 columbo.tydewellness.com
@@ -84581,6 +84603,8 @@
 ::1 coremetrics.com
 127.0.0.1 coremotives.com
 ::1 coremotives.com
+127.0.0.1 coreprotector.org
+::1 coreprotector.org
 127.0.0.1 corev3.lendoncapital.com
 ::1 corev3.lendoncapital.com
 127.0.0.1 coreywendish.cyou
@@ -84723,6 +84747,8 @@
 ::1 corrodedriveroverfed.com
 127.0.0.1 corrupt-peak.com
 ::1 corrupt-peak.com
+127.0.0.1 corrupt-raise.pro
+::1 corrupt-raise.pro
 127.0.0.1 corruptionburlylawsuit.com
 ::1 corruptionburlylawsuit.com
 127.0.0.1 corruptioneasiestsubmarine.com
@@ -86337,6 +86363,10 @@
 ::1 cqksjgbfntbpk.site
 127.0.0.1 cqlonl.spartoo.cz
 ::1 cqlonl.spartoo.cz
+127.0.0.1 cqlttggpfaowq.website
+::1 cqlttggpfaowq.website
+127.0.0.1 cqmaiamqsqeda.site
+::1 cqmaiamqsqeda.site
 127.0.0.1 cqmjjx.cn
 ::1 cqmjjx.cn
 127.0.0.1 cqmodiigwrolu.site
@@ -86345,6 +86375,8 @@
 ::1 cqnehbxviuboz.space
 127.0.0.1 cqnkz.bestpoolsupplies.com.au
 ::1 cqnkz.bestpoolsupplies.com.au
+127.0.0.1 cqnlzauhxcdkl.website
+::1 cqnlzauhxcdkl.website
 127.0.0.1 cqnnp.tginatural.com
 ::1 cqnnp.tginatural.com
 127.0.0.1 cqokn.smarter-reviews.com
@@ -87363,6 +87395,8 @@
 ::1 crtracklink.com
 127.0.0.1 crtsjbsjgvtrl.space
 ::1 crtsjbsjgvtrl.space
+127.0.0.1 crttjyruaggmx.online
+::1 crttjyruaggmx.online
 127.0.0.1 crtv.mate1.com
 ::1 crtv.mate1.com
 127.0.0.1 crtx.info
@@ -87661,8 +87695,6 @@
 ::1 csa2.centre-sainte-anne.nb.ca
 127.0.0.1 csad.cc
 ::1 csad.cc
-127.0.0.1 csaimall.com
-::1 csaimall.com
 127.0.0.1 csaisfck.nicecamps.es
 ::1 csaisfck.nicecamps.es
 127.0.0.1 csalhh.okay.cz
@@ -88251,6 +88283,8 @@
 ::1 ctirhpp.com
 127.0.0.1 ctjfdn.sandals.com
 ::1 ctjfdn.sandals.com
+127.0.0.1 ctjhzfsbktyos.website
+::1 ctjhzfsbktyos.website
 127.0.0.1 ctjjpbbqalfs.com
 ::1 ctjjpbbqalfs.com
 127.0.0.1 ctk8ifokyw.com
@@ -88289,6 +88323,8 @@
 ::1 ctnwuswpxgr.com
 127.0.0.1 ctobsnssdk.com
 ::1 ctobsnssdk.com
+127.0.0.1 ctoehwjubahya.website
+::1 ctoehwjubahya.website
 127.0.0.1 ctogcnmaxzfao.online
 ::1 ctogcnmaxzfao.online
 127.0.0.1 ctosrd.com
@@ -89929,8 +89965,6 @@
 ::1 cwlnrlnmalwof.site
 127.0.0.1 cwlrlyxjmctws.online
 ::1 cwlrlyxjmctws.online
-127.0.0.1 cwmlm.com
-::1 cwmlm.com
 127.0.0.1 cwnlia.parfumdo.com
 ::1 cwnlia.parfumdo.com
 127.0.0.1 cwnqfrehigqdb.online
@@ -90041,8 +90075,6 @@
 ::1 cxcvqnqzrnkpv.website
 127.0.0.1 cxcwhu.wantedind.com
 ::1 cxcwhu.wantedind.com
-127.0.0.1 cxdcn9c.fjshxjs.cn
-::1 cxdcn9c.fjshxjs.cn
 127.0.0.1 cxdxgb.campanile.com
 ::1 cxdxgb.campanile.com
 127.0.0.1 cxense.com
@@ -95753,8 +95785,6 @@
 ::1 dat.red
 127.0.0.1 dat.yl-zipper.com
 ::1 dat.yl-zipper.com
-127.0.0.1 dat1.jzjxmj.com
-::1 dat1.jzjxmj.com
 127.0.0.1 dat8.cc
 ::1 dat8.cc
 127.0.0.1 data-0034231193.apps.iocnt.de
@@ -101085,6 +101115,8 @@
 ::1 data.classlights.ro
 127.0.0.1 data.cleanster.com
 ::1 data.cleanster.com
+127.0.0.1 data.clickocean.io
+::1 data.clickocean.io
 127.0.0.1 data.client-comms.nedbank.co.za
 ::1 data.client-comms.nedbank.co.za
 127.0.0.1 data.client.openweb.bid
@@ -108549,6 +108581,8 @@
 ::1 dd.daffodilday.org.nz
 127.0.0.1 dd.dante2007.com
 ::1 dd.dante2007.com
+127.0.0.1 dd.feelkls.icu
+::1 dd.feelkls.icu
 127.0.0.1 dd.g2.com
 ::1 dd.g2.com
 127.0.0.1 dd.garena.com
@@ -108739,6 +108773,8 @@
 ::1 ddmctsbqysfgi.website
 127.0.0.1 ddmfrg.modivo.bg
 ::1 ddmfrg.modivo.bg
+127.0.0.1 ddmgpyjcbmhxt.online
+::1 ddmgpyjcbmhxt.online
 127.0.0.1 ddmkypkhddtsl.online
 ::1 ddmkypkhddtsl.online
 127.0.0.1 ddmuiijrdvv0s.cloudfront.net
@@ -109555,6 +109591,8 @@
 ::1 del1.phillyburbs.com
 127.0.0.1 delamaisn.fr
 ::1 delamaisn.fr
+127.0.0.1 delateturtle.rest
+::1 delateturtle.rest
 127.0.0.1 delavic.delavictoriachocolates.com
 ::1 delavic.delavictoriachocolates.com
 127.0.0.1 delawstooded.com
@@ -109763,6 +109801,8 @@
 ::1 deltadna.net
 127.0.0.1 deltafault.com
 ::1 deltafault.com
+127.0.0.1 deltagrecque.com
+::1 deltagrecque.com
 127.0.0.1 deltalcherup.com
 ::1 deltalcherup.com
 127.0.0.1 deltaoutline8.com
@@ -110681,6 +110721,8 @@
 ::1 developdomicile.com
 127.0.0.1 developermedia.com
 ::1 developermedia.com
+127.0.0.1 developersone.com.br
+::1 developersone.com.br
 127.0.0.1 development.aplaceathome.com
 ::1 development.aplaceathome.com
 127.0.0.1 development.me.thequad.com
@@ -110891,8 +110933,6 @@
 ::1 dfcthngzpxiwc.site
 127.0.0.1 dfcznl.hudhomesusa.org
 ::1 dfcznl.hudhomesusa.org
-127.0.0.1 dfd.zhzy999.net
-::1 dfd.zhzy999.net
 127.0.0.1 dfdgfruitie.xyz
 ::1 dfdgfruitie.xyz
 127.0.0.1 dfdghrgb.bassosocial.no
@@ -111021,8 +111061,6 @@
 ::1 dfqcp2awt0947.cloudfront.net
 127.0.0.1 dfqub.baseconnect.com
 ::1 dfqub.baseconnect.com
-127.0.0.1 dfqzah.xyz
-::1 dfqzah.xyz
 127.0.0.1 dfr.deloitte.com
 ::1 dfr.deloitte.com
 127.0.0.1 dfrgxsiydjbfj.space
@@ -111205,6 +111243,8 @@
 ::1 dgmmntcknzljy.space
 127.0.0.1 dgmolb.irishjobs.ie
 ::1 dgmolb.irishjobs.ie
+127.0.0.1 dgndpwwitbjog.space
+::1 dgndpwwitbjog.space
 127.0.0.1 dgnqrl.icu
 ::1 dgnqrl.icu
 127.0.0.1 dgoldsaidthewal.org
@@ -111311,6 +111351,8 @@
 ::1 dh8azcl753e1e.cloudfront.net
 127.0.0.1 dh8ypn3lq8.com
 ::1 dh8ypn3lq8.com
+127.0.0.1 dha6211.synology.me
+::1 dha6211.synology.me
 127.0.0.1 dhaagtotq.in
 ::1 dhaagtotq.in
 127.0.0.1 dhaka.elitemart.com.bd
@@ -112507,8 +112549,6 @@
 ::1 dimxdtixyhxsg.site
 127.0.0.1 din.prr.mybluehost.me
 ::1 din.prr.mybluehost.me
-127.0.0.1 dinamikakargo.com
-::1 dinamikakargo.com
 127.0.0.1 dinatoikw.com
 ::1 dinatoikw.com
 127.0.0.1 dincloud.actonservice.com
@@ -113141,8 +113181,6 @@
 ::1 displayvertising.com
 127.0.0.1 displeasuredejection.com
 ::1 displeasuredejection.com
-127.0.0.1 displink.com
-::1 displink.com
 127.0.0.1 disploot.com
 ::1 disploot.com
 127.0.0.1 disposablekindlematching.com
@@ -113425,6 +113463,8 @@
 ::1 djm080u34wfc5.cloudfront.net
 127.0.0.1 djmfvliilkkdl.site
 ::1 djmfvliilkkdl.site
+127.0.0.1 djmkvbxqfhzwq.online
+::1 djmkvbxqfhzwq.online
 127.0.0.1 djmzap.gamivo.com
 ::1 djmzap.gamivo.com
 127.0.0.1 djnaivalj34ub.cloudfront.net
@@ -113553,8 +113593,6 @@
 ::1 dk57sacpbi4by.cloudfront.net
 127.0.0.1 dkacs.airvidachambers.com
 ::1 dkacs.airvidachambers.com
-127.0.0.1 dkaktsb.icu
-::1 dkaktsb.icu
 127.0.0.1 dkaon1jjeo.com
 ::1 dkaon1jjeo.com
 127.0.0.1 dkattqczpqtsi.site
@@ -113673,6 +113711,8 @@
 ::1 dkryxucmwgicc.space
 127.0.0.1 dkskbu.demae-can.com
 ::1 dkskbu.demae-can.com
+127.0.0.1 dkstbjflqgzwe.online
+::1 dkstbjflqgzwe.online
 127.0.0.1 dkswk.svartaladan.se
 ::1 dkswk.svartaladan.se
 127.0.0.1 dktjigphteqdi.site
@@ -114371,8 +114411,6 @@
 ::1 dmmzkfd82wayn.cloudfront.net
 127.0.0.1 dmndfrcstng.com
 ::1 dmndfrcstng.com
-127.0.0.1 dmoneii.com
-::1 dmoneii.com
 127.0.0.1 dmozazelsojos.website
 ::1 dmozazelsojos.website
 127.0.0.1 dmp.adpush.cn
@@ -114891,14 +114929,14 @@
 ::1 docs.rottne.com
 127.0.0.1 docs.ukr.net.ssl2.in
 ::1 docs.ukr.net.ssl2.in
+127.0.0.1 docsnsowpvltz.site
+::1 docsnsowpvltz.site
 127.0.0.1 doctorschoicenursing.com
 ::1 doctorschoicenursing.com
 127.0.0.1 doctrinekettleworsening.com
 ::1 doctrinekettleworsening.com
 127.0.0.1 doctusflaxman.com
 ::1 doctusflaxman.com
-127.0.0.1 docuf.sfo3.digitaloceanspaces.com
-::1 docuf.sfo3.digitaloceanspaces.com
 127.0.0.1 documentation.rottne.com
 ::1 documentation.rottne.com
 127.0.0.1 documentstock.com
@@ -114937,6 +114975,8 @@
 ::1 dof9zd9l290mz.cloudfront.net
 127.0.0.1 dofca.thebeardstruggle.com
 ::1 dofca.thebeardstruggle.com
+127.0.0.1 dofpod.com
+::1 dofpod.com
 127.0.0.1 dog.christinamoore.us
 ::1 dog.christinamoore.us
 127.0.0.1 dog.justsketch.me
@@ -115771,8 +115811,6 @@
 ::1 download.dackinc.com
 127.0.0.1 download.dnv.com
 ::1 download.dnv.com
-127.0.0.1 download.doumaibiji.cn
-::1 download.doumaibiji.cn
 127.0.0.1 download.frolit.io
 ::1 download.frolit.io
 127.0.0.1 download.fuyuncc.com
@@ -115861,6 +115899,8 @@
 ::1 download.zjsyawqj.cn
 127.0.0.1 download.zzb6.cn
 ::1 download.zzb6.cn
+127.0.0.1 download2.huduntech.com
+::1 download2.huduntech.com
 127.0.0.1 download3.123cw.cn
 ::1 download3.123cw.cn
 127.0.0.1 download5s.com
@@ -115893,14 +115933,12 @@
 ::1 downloadyt.com
 127.0.0.1 downmini.kugou.com
 ::1 downmini.kugou.com
-127.0.0.1 downmn.com
-::1 downmn.com
 127.0.0.1 downmobile.kugou.com
 ::1 downmobile.kugou.com
-127.0.0.1 downmz.com
-::1 downmz.com
 127.0.0.1 downpayment.fernsby.com
 ::1 downpayment.fernsby.com
+127.0.0.1 downqhtpzpwla.site
+::1 downqhtpzpwla.site
 127.0.0.1 downrightfootball.com
 ::1 downrightfootball.com
 127.0.0.1 downrightforever.pro
@@ -115927,6 +115965,8 @@
 ::1 dowsingaceratelotted.cyou
 127.0.0.1 doxakuwbtiaum.online
 ::1 doxakuwbtiaum.online
+127.0.0.1 doxbin.com
+::1 doxbin.com
 127.0.0.1 doyeelwcwlunu.space
 ::1 doyeelwcwlunu.space
 127.0.0.1 doylymagnify.com
@@ -116321,6 +116361,8 @@
 ::1 drakpaihsdnbr.space
 127.0.0.1 drakternorge.com
 ::1 drakternorge.com
+127.0.0.1 drama-queen.cc
+::1 drama-queen.cc
 127.0.0.1 dramatic-challenge.com
 ::1 dramatic-challenge.com
 127.0.0.1 dramaticdirection.com
@@ -116355,8 +116397,6 @@
 ::1 drawbut.com
 127.0.0.1 drawerexperienceletting.com
 ::1 drawerexperienceletting.com
-127.0.0.1 drawers06.com
-::1 drawers06.com
 127.0.0.1 drawersrespectively.com
 ::1 drawersrespectively.com
 127.0.0.1 drawfxk.com
@@ -116445,8 +116485,6 @@
 ::1 dreamstees.com
 127.0.0.1 dreamteamaffiliates.com
 ::1 dreamteamaffiliates.com
-127.0.0.1 dreamwatchevent.com
-::1 dreamwatchevent.com
 127.0.0.1 dreamycanyon.com
 ::1 dreamycanyon.com
 127.0.0.1 dreary-version.pro
@@ -116593,8 +116631,6 @@
 ::1 drkness.net
 127.0.0.1 drkxbqfwtunwx.online
 ::1 drkxbqfwtunwx.online
-127.0.0.1 drlagqnl.com
-::1 drlagqnl.com
 127.0.0.1 drltdimxbfbzd.online
 ::1 drltdimxbfbzd.online
 127.0.0.1 drm-google-analtyic.com
@@ -119909,6 +119945,8 @@
 ::1 dxwpedu.me
 127.0.0.1 dxwsty.cn
 ::1 dxwsty.cn
+127.0.0.1 dxx.fixlow.shop
+::1 dxx.fixlow.shop
 127.0.0.1 dxxfhszhmacqm.online
 ::1 dxxfhszhmacqm.online
 127.0.0.1 dxynbmrkwrvbj.space
@@ -120195,6 +120233,8 @@
 ::1 dzl.baidu.com
 127.0.0.1 dzlawmilngfcp.space
 ::1 dzlawmilngfcp.space
+127.0.0.1 dzlcvcxzpvdyz.website
+::1 dzlcvcxzpvdyz.website
 127.0.0.1 dzlhwcoblc.com
 ::1 dzlhwcoblc.com
 127.0.0.1 dzloljaqszhbx.online
@@ -122231,6 +122271,8 @@
 ::1 eagledemo.adsame.com
 127.0.0.1 eaglepro.adsame.com
 ::1 eaglepro.adsame.com
+127.0.0.1 eaglequartz.pro
+::1 eaglequartz.pro
 127.0.0.1 eaglewarfareconclusions.com
 ::1 eaglewarfareconclusions.com
 127.0.0.1 eagp.hedgy-heckenpflanzen.at
@@ -122307,6 +122349,8 @@
 ::1 eardh.thequalityedit.com
 127.0.0.1 eardropcurls.com
 ::1 eardropcurls.com
+127.0.0.1 earkfyfpgqppo.online
+::1 earkfyfpgqppo.online
 127.0.0.1 earlapssmalm.com
 ::1 earlapssmalm.com
 127.0.0.1 earleninaret.qpon
@@ -122389,8 +122433,6 @@
 ::1 easilygreateststuff.com
 127.0.0.1 easingraphany.com
 ::1 easingraphany.com
-127.0.0.1 easou.com
-::1 easou.com
 127.0.0.1 easselyerth.cfd
 ::1 easselyerth.cfd
 127.0.0.1 east2pony.com
@@ -123633,6 +123675,8 @@
 ::1 edge-extern-shv-01-bog1.net.mydays.de
 127.0.0.1 edge-fblite-tcp-mini-shv-02-nrt1.net.mydays.de
 ::1 edge-fblite-tcp-mini-shv-02-nrt1.net.mydays.de
+127.0.0.1 edge-kit.io
+::1 edge-kit.io
 127.0.0.1 edge-metrics.base.be
 ::1 edge-metrics.base.be
 127.0.0.1 edge-metrics.telenet.be
@@ -124177,6 +124221,8 @@
 ::1 edit.spaceeditbd.com
 127.0.0.1 edith-seb.xiaohongshu.com
 ::1 edith-seb.xiaohongshu.com
+127.0.0.1 editingdispar.cyou
+::1 editingdispar.cyou
 127.0.0.1 edition25.com
 ::1 edition25.com
 127.0.0.1 editorovertimeradiation.com
@@ -125375,6 +125421,8 @@
 ::1 eighthlayer.net
 127.0.0.1 eighthpowerfully.com
 ::1 eighthpowerfully.com
+127.0.0.1 eightslaired.click
+::1 eightslaired.click
 127.0.0.1 eiglvuts.eu.malinandgoetz.com
 ::1 eiglvuts.eu.malinandgoetz.com
 127.0.0.1 eiglvuts.www.malinandgoetz.com
@@ -125817,6 +125865,8 @@
 ::1 elanscopsing.cyou
 127.0.0.1 elarekcrmtoed.online
 ::1 elarekcrmtoed.online
+127.0.0.1 elastic-campaign.pro
+::1 elastic-campaign.pro
 127.0.0.1 elastic-sync.xyz
 ::1 elastic-sync.xyz
 127.0.0.1 elasticad.net
@@ -127911,6 +127961,8 @@
 ::1 emrdnt.sumaity.com
 127.0.0.1 emrld.cc
 ::1 emrld.cc
+127.0.0.1 emrldtp.cc
+::1 emrldtp.cc
 127.0.0.1 emrsnqejmnrxz.space
 ::1 emrsnqejmnrxz.space
 127.0.0.1 emruipnbrackr.space
@@ -129373,6 +129425,8 @@
 ::1 epernn.cn
 127.0.0.1 epezqy.plaisio.gr
 ::1 epezqy.plaisio.gr
+127.0.0.1 epfbzwz7ni.com
+::1 epfbzwz7ni.com
 127.0.0.1 epfpjvxydyxux.website
 ::1 epfpjvxydyxux.website
 127.0.0.1 epglwmppludtu.online
@@ -129885,8 +129939,6 @@
 ::1 erfumescomyma.org
 127.0.0.1 ergadx.com
 ::1 ergadx.com
-127.0.0.1 ergeapp.com
-::1 ergeapp.com
 127.0.0.1 ergensu.com
 ::1 ergensu.com
 127.0.0.1 erggaxbuuevsw.site
@@ -130003,6 +130055,8 @@
 ::1 erpkk.vestique.com
 127.0.0.1 erpqkcfvsjjyap.com
 ::1 erpqkcfvsjjyap.com
+127.0.0.1 erpugatajacql.website
+::1 erpugatajacql.website
 127.0.0.1 erqndwzejjkkc.online
 ::1 erqndwzejjkkc.online
 127.0.0.1 err.ifengcloud.ifeng.com
@@ -130837,6 +130891,8 @@
 ::1 etk.locusrobotics.com
 127.0.0.1 etkaiz.paprika.fr
 ::1 etkaiz.paprika.fr
+127.0.0.1 etkavaqlukplo.com
+::1 etkavaqlukplo.com
 127.0.0.1 etkybhmigxoyt.site
 ::1 etkybhmigxoyt.site
 127.0.0.1 etl.springbot.com
@@ -133015,8 +133071,12 @@
 ::1 ewftroiauuftd.site
 127.0.0.1 ewfyuviawtnqv.website
 ::1 ewfyuviawtnqv.website
+127.0.0.1 ewgmavozrcktr.online
+::1 ewgmavozrcktr.online
 127.0.0.1 ewgnolruloumk.site
 ::1 ewgnolruloumk.site
+127.0.0.1 ewgvcjjyxgogc.site
+::1 ewgvcjjyxgogc.site
 127.0.0.1 ewgvnexedf.com
 ::1 ewgvnexedf.com
 127.0.0.1 ewhareey.com
@@ -133789,6 +133849,8 @@
 ::1 exr-mms.expertreviews.co.uk
 127.0.0.1 exrcfdbcqiddp.space
 ::1 exrcfdbcqiddp.space
+127.0.0.1 exrqbzxedtnzq.online
+::1 exrqbzxedtnzq.online
 127.0.0.1 exrtbsrv.com
 ::1 exrtbsrv.com
 127.0.0.1 exrwl.com
@@ -134697,6 +134759,8 @@
 ::1 f8phvntohv.tpetry.me
 127.0.0.1 f8t61ilbfcyi4ntnkm4.rest
 ::1 f8t61ilbfcyi4ntnkm4.rest
+127.0.0.1 f8uwo9ikbk2coh.cfd
+::1 f8uwo9ikbk2coh.cfd
 127.0.0.1 f921e4caa3.com
 ::1 f921e4caa3.com
 127.0.0.1 f925caf3.eulerian.io
@@ -135345,8 +135409,6 @@
 ::1 fanza.cc
 127.0.0.1 fanza.yoshiclub.xyz
 ::1 fanza.yoshiclub.xyz
-127.0.0.1 fanzhuang.net.cn
-::1 fanzhuang.net.cn
 127.0.0.1 faobdrpumevmc.website
 ::1 faobdrpumevmc.website
 127.0.0.1 faoda4xd2.com
@@ -135395,6 +135457,8 @@
 ::1 faqlikbid.com
 127.0.0.1 faqtjp.redley.com.br
 ::1 faqtjp.redley.com.br
+127.0.0.1 faqtyzdovaotw.space
+::1 faqtyzdovaotw.space
 127.0.0.1 far-great.com
 ::1 far-great.com
 127.0.0.1 far.dishalifestylebd.com
@@ -135409,6 +135473,8 @@
 ::1 farawayamber.com
 127.0.0.1 farawayinstallation.com
 ::1 farawayinstallation.com
+127.0.0.1 farawayvolume.pro
+::1 farawayvolume.pro
 127.0.0.1 farcesjobbish.cfd
 ::1 farcesjobbish.cfd
 127.0.0.1 farcialscoon.cfd
@@ -135477,6 +135543,8 @@
 ::1 fascilideul.cfd
 127.0.0.1 fash.whitecoffee.store
 ::1 fash.whitecoffee.store
+127.0.0.1 fashercephas.com
+::1 fashercephas.com
 127.0.0.1 fashion-hat.cn
 ::1 fashion-hat.cn
 127.0.0.1 fashion-online.net
@@ -136053,6 +136121,8 @@
 ::1 fbmjc.39yst.com
 127.0.0.1 fbmo1lfc9z9if8pq3k9jk.nbqtxkctqz9lqxyzby.cyou
 ::1 fbmo1lfc9z9if8pq3k9jk.nbqtxkctqz9lqxyzby.cyou
+127.0.0.1 fbmwheiqbhcat.online
+::1 fbmwheiqbhcat.online
 127.0.0.1 fbnayfsagcchw.space
 ::1 fbnayfsagcchw.space
 127.0.0.1 fbnazqugcohsu.space
@@ -136061,6 +136131,8 @@
 ::1 fbnerumrpwobt.space
 127.0.0.1 fbnrl.glamnetic.co.uk
 ::1 fbnrl.glamnetic.co.uk
+127.0.0.1 fbnvcajhsrjvf.website
+::1 fbnvcajhsrjvf.website
 127.0.0.1 fbo-statistics-collector-tc.is.flippingbook.com
 ::1 fbo-statistics-collector-tc.is.flippingbook.com
 127.0.0.1 fboirhttd.com
@@ -136491,8 +136563,6 @@
 ::1 fdldg.trtltravel.com
 127.0.0.1 fdltm.brandonwalter.org
 ::1 fdltm.brandonwalter.org
-127.0.0.1 fdluoxnn.com
-::1 fdluoxnn.com
 127.0.0.1 fdlvgr.maisondelalliance.fr
 ::1 fdlvgr.maisondelalliance.fr
 127.0.0.1 fdmpbqyclruhu.online
@@ -137027,8 +137097,6 @@
 ::1 ferocitycandour.com
 127.0.0.1 feroxbuster.com
 ::1 feroxbuster.com
-127.0.0.1 feroxtechnologies.solutions
-::1 feroxtechnologies.solutions
 127.0.0.1 ferrago.uk.intellitxt.com
 ::1 ferrago.uk.intellitxt.com
 127.0.0.1 ferreirateixeira.adv.br
@@ -137273,6 +137341,8 @@
 ::1 ffidg.leben-paris.com
 127.0.0.1 ffilf.ikonick.com
 ::1 ffilf.ikonick.com
+127.0.0.1 ffioqroftkjpl.online
+::1 ffioqroftkjpl.online
 127.0.0.1 ffjqjsiovhjku.site
 ::1 ffjqjsiovhjku.site
 127.0.0.1 ffjzmuwqcpdsq.online
@@ -137547,6 +137617,8 @@
 ::1 fgxuxjsfbhhnd.space
 127.0.0.1 fgxxdehrmyrro.online
 ::1 fgxxdehrmyrro.online
+127.0.0.1 fgyarrbhpgyad.space
+::1 fgyarrbhpgyad.space
 127.0.0.1 fgyhvzvoxlyvs.space
 ::1 fgyhvzvoxlyvs.space
 127.0.0.1 fgzczmbjzeqfi.space
@@ -137703,6 +137775,8 @@
 ::1 fhxyofvlnthdu.site
 127.0.0.1 fhyatbab.in
 ::1 fhyatbab.in
+127.0.0.1 fhzgneahfyalv.space
+::1 fhzgneahfyalv.space
 127.0.0.1 fhzhxblr.senioren-gesundheit-aktuell.de
 ::1 fhzhxblr.senioren-gesundheit-aktuell.de
 127.0.0.1 fhznzfbivxjqj.site
@@ -137937,6 +138011,8 @@
 ::1 file.ranchopools.com
 127.0.0.1 file.smartsleevemd.com
 ::1 file.smartsleevemd.com
+127.0.0.1 file.uhsea.com
+::1 file.uhsea.com
 127.0.0.1 file.velpa.pl
 ::1 file.velpa.pl
 127.0.0.1 file.weightsimple.com
@@ -138247,6 +138323,8 @@
 ::1 filmsexeporno.com
 127.0.0.1 filmy-online.eu
 ::1 filmy-online.eu
+127.0.0.1 filmy24.cc
+::1 filmy24.cc
 127.0.0.1 filoplimsol.click
 ::1 filoplimsol.click
 127.0.0.1 filosvybfimpsv.ru.gg
@@ -139149,6 +139227,8 @@
 ::1 finessebaitsupply.com
 127.0.0.1 finestcertose.com
 ::1 finestcertose.com
+127.0.0.1 finetopfeculae.click
+::1 finetopfeculae.click
 127.0.0.1 finewe.ljqnbiogjp.com
 ::1 finewe.ljqnbiogjp.com
 127.0.0.1 finewedcaserns.com
@@ -139619,8 +139699,6 @@
 ::1 fitges.oewabox.at
 127.0.0.1 fitgirl-repacks-site.org
 ::1 fitgirl-repacks-site.org
-127.0.0.1 fitgirl-repacks.vip
-::1 fitgirl-repacks.vip
 127.0.0.1 fitgreatest.com
 ::1 fitgreatest.com
 127.0.0.1 fitibeats-ss.checkoutera.com
@@ -139725,6 +139803,8 @@
 ::1 fixingcreepingstarter.com
 127.0.0.1 fixionmedia.com
 ::1 fixionmedia.com
+127.0.0.1 fixiontousche.cfd
+::1 fixiontousche.cfd
 127.0.0.1 fixpsemfjmejn.online
 ::1 fixpsemfjmejn.online
 127.0.0.1 fixpub.com
@@ -139875,8 +139955,6 @@
 ::1 fjxyo.com
 127.0.0.1 fjypjaujkuwkd.space
 ::1 fjypjaujkuwkd.space
-127.0.0.1 fjzimaoqu.cn
-::1 fjzimaoqu.cn
 127.0.0.1 fjznbiytdwazp.site
 ::1 fjznbiytdwazp.site
 127.0.0.1 fk0hwmdoh.com
@@ -140569,6 +140647,8 @@
 ::1 flowing.flowkana.com
 127.0.0.1 flowise.tbllad.com
 ::1 flowise.tbllad.com
+127.0.0.1 flowlokset.com
+::1 flowlokset.com
 127.0.0.1 flowpanlive.com
 ::1 flowpanlive.com
 127.0.0.1 flowsearch.info
@@ -141677,6 +141757,8 @@
 ::1 formafore.com
 127.0.0.1 formalhood.com
 ::1 formalhood.com
+127.0.0.1 formalytics.dev
+::1 formalytics.dev
 127.0.0.1 formalyzer.com
 ::1 formalyzer.com
 127.0.0.1 formatdemonry.cyou
@@ -142691,8 +142773,6 @@
 ::1 fpooraaqmxbnc.space
 127.0.0.1 fposfzmqexyzw.online
 ::1 fposfzmqexyzw.online
-127.0.0.1 fpoyvjgdm.com
-::1 fpoyvjgdm.com
 127.0.0.1 fpozepoxngmmn.site
 ::1 fpozepoxngmmn.site
 127.0.0.1 fppbin.arbowinkel.nl
@@ -144081,6 +144161,8 @@
 ::1 fsuooh.cc
 127.0.0.1 fsuwiwvhtcfzm.space
 ::1 fsuwiwvhtcfzm.space
+127.0.0.1 fsuxrfkirvpru.website
+::1 fsuxrfkirvpru.website
 127.0.0.1 fswvjpuppunku.space
 ::1 fswvjpuppunku.space
 127.0.0.1 fsxmidyo.com
@@ -144325,6 +144407,8 @@
 ::1 fuckyoucash.com
 127.0.0.1 fuclctdrjcvhs.online
 ::1 fuclctdrjcvhs.online
+127.0.0.1 fuclqfqlpaptm.online
+::1 fuclqfqlpaptm.online
 127.0.0.1 fucpa.sk-ii.com
 ::1 fucpa.sk-ii.com
 127.0.0.1 fucwufaprni.com
@@ -144419,6 +144503,8 @@
 ::1 fuj.as-waegetechnik.de
 127.0.0.1 fujbgprpchvlp.space
 ::1 fujbgprpchvlp.space
+127.0.0.1 fujibildern.online
+::1 fujibildern.online
 127.0.0.1 fujifilmdb.fujifilmdiosynth.com
 ::1 fujifilmdb.fujifilmdiosynth.com
 127.0.0.1 fujifood.hk
@@ -144553,6 +144639,8 @@
 ::1 fundraising.vogelschutz-komitee.de
 127.0.0.1 fundsruffianfollows.com
 ::1 fundsruffianfollows.com
+127.0.0.1 fungatewhalers.com
+::1 fungatewhalers.com
 127.0.0.1 fungiaobsign.cfd
 ::1 fungiaobsign.cfd
 127.0.0.1 fungicdiauloschemmy.qpon
@@ -144587,6 +144675,8 @@
 ::1 funneld.com
 127.0.0.1 funnelserv.systems
 ::1 funnelserv.systems
+127.0.0.1 funnelsteemcoerce.cfd
+::1 funnelsteemcoerce.cfd
 127.0.0.1 funnelytics.io
 ::1 funnelytics.io
 127.0.0.1 funniestpins.com
@@ -144627,8 +144717,6 @@
 ::1 funukghkefdfm.space
 127.0.0.1 fuokxmhzdvolq.website
 ::1 fuokxmhzdvolq.website
-127.0.0.1 fuoo1.top
-::1 fuoo1.top
 127.0.0.1 fuooms.aetrex.com
 ::1 fuooms.aetrex.com
 127.0.0.1 fuoqr.comfortorthowear.com
@@ -144835,6 +144923,8 @@
 ::1 fuzrct.gutteridge.com
 127.0.0.1 fuzrxc.aboutyou.nl
 ::1 fuzrxc.aboutyou.nl
+127.0.0.1 fuztodqflkbtc.site
+::1 fuztodqflkbtc.site
 127.0.0.1 fuztty4b5g.com
 ::1 fuztty4b5g.com
 127.0.0.1 fuzzr.aroma360.es
@@ -145371,6 +145461,8 @@
 ::1 fyxhvdyjwyilg.space
 127.0.0.1 fyyakrzubolls.online
 ::1 fyyakrzubolls.online
+127.0.0.1 fyyteviirsbkz.online
+::1 fyyteviirsbkz.online
 127.0.0.1 fyzbeagfrxsrl.space
 ::1 fyzbeagfrxsrl.space
 127.0.0.1 fyzfvrnfmtzxm.online
@@ -145533,6 +145625,8 @@
 ::1 fzvmcqhg.com
 127.0.0.1 fzvzplfgafdkp.space
 ::1 fzvzplfgafdkp.space
+127.0.0.1 fzwcenwiolyhj.online
+::1 fzwcenwiolyhj.online
 127.0.0.1 fzymwqgoauaoi.space
 ::1 fzymwqgoauaoi.space
 127.0.0.1 fzz.cloud.1234507.com
@@ -145805,8 +145899,6 @@
 ::1 g.minglemobile.com
 127.0.0.1 g.mnw.cn
 ::1 g.mnw.cn
-127.0.0.1 g.msn.com
-::1 g.msn.com
 127.0.0.1 g.newtimes.com
 ::1 g.newtimes.com
 127.0.0.1 g.nordicdew.dk
@@ -146453,6 +146545,8 @@
 ::1 gaenterprises.in
 127.0.0.1 gafefhednctfh.site
 ::1 gafefhednctfh.site
+127.0.0.1 gaffersarieskillock.cfd
+::1 gaffersarieskillock.cfd
 127.0.0.1 gaffprismed.com
 ::1 gaffprismed.com
 127.0.0.1 gafiaxbgloyvs.space
@@ -146711,8 +146805,6 @@
 ::1 gamebox.kugou.com
 127.0.0.1 gamecenter.iqiyi.com
 ::1 gamecenter.iqiyi.com
-127.0.0.1 gamecps.com
-::1 gamecps.com
 127.0.0.1 gamediad.com
 ::1 gamediad.com
 127.0.0.1 gamedrive.org
@@ -147079,6 +147171,8 @@
 ::1 gatemanquixote.cfd
 127.0.0.1 gatemenrheboks.cyou
 ::1 gatemenrheboks.cyou
+127.0.0.1 gatetemene.rest
+::1 gatetemene.rest
 127.0.0.1 gatetodisplaycontent.com
 ::1 gatetodisplaycontent.com
 127.0.0.1 gatetotrustednetwork.com
@@ -147183,6 +147277,8 @@
 ::1 gathersguidon.qpon
 127.0.0.1 gatherup.com
 ::1 gatherup.com
+127.0.0.1 gathkenya.com
+::1 gathkenya.com
 127.0.0.1 gathvx.com
 ::1 gathvx.com
 127.0.0.1 gatnyozjjafrg.site
@@ -147969,8 +148065,6 @@
 ::1 gdvup.altrroot.com
 127.0.0.1 gdxledmzqcpyz.online
 ::1 gdxledmzqcpyz.online
-127.0.0.1 gdxxb.com
-::1 gdxxb.com
 127.0.0.1 gdxxfncujmrjm.site
 ::1 gdxxfncujmrjm.site
 127.0.0.1 gdyfoedcfpusk.online
@@ -148559,8 +148653,6 @@
 ::1 geotargetly-1a441.appspot.com
 127.0.0.1 geotargetly.co
 ::1 geotargetly.co
-127.0.0.1 geotmt.com
-::1 geotmt.com
 127.0.0.1 geotrkclknow.com
 ::1 geotrkclknow.com
 127.0.0.1 geovisite.com
@@ -149701,8 +149793,6 @@
 ::1 ggc.cmvideo.cn
 127.0.0.1 ggceomkffyyhu.website
 ::1 ggceomkffyyhu.website
-127.0.0.1 ggchallengemode.world
-::1 ggchallengemode.world
 127.0.0.1 ggckg.lovewellness.com
 ::1 ggckg.lovewellness.com
 127.0.0.1 ggcode.2345.com
@@ -149751,6 +149841,8 @@
 ::1 ggiypn.sneltoner.nl
 127.0.0.1 ggjs.d17.cc
 ::1 ggjs.d17.cc
+127.0.0.1 ggktchaobfguc.online
+::1 ggktchaobfguc.online
 127.0.0.1 ggl.1001casquettes.com
 ::1 ggl.1001casquettes.com
 127.0.0.1 ggl.1001petten.com
@@ -150129,6 +150221,8 @@
 ::1 ghesscopsy.com
 127.0.0.1 ghettoformed.com
 ::1 ghettoformed.com
+127.0.0.1 ghettotibiale.cfd
+::1 ghettotibiale.cfd
 127.0.0.1 ghfck.orebella.com
 ::1 ghfck.orebella.com
 127.0.0.1 ghfrd.kimandono.com
@@ -150939,6 +151033,8 @@
 ::1 gkretspkgsctm.online
 127.0.0.1 gkrtmc.com
 ::1 gkrtmc.com
+127.0.0.1 gkrtvskehctpc.site
+::1 gkrtvskehctpc.site
 127.0.0.1 gkryjuqq3.com
 ::1 gkryjuqq3.com
 127.0.0.1 gksqdt.reitmans.com
@@ -151441,6 +151537,8 @@
 ::1 gloriamfob.qpon
 127.0.0.1 glorifynucleitripping.com
 ::1 glorifynucleitripping.com
+127.0.0.1 gloriousacorn.com
+::1 gloriousacorn.com
 127.0.0.1 gloriousbeef.com
 ::1 gloriousbeef.com
 127.0.0.1 gloriousberry.info
@@ -151461,6 +151559,8 @@
 ::1 glossarywhistled.com
 127.0.0.1 glosserwhamble.com
 ::1 glosserwhamble.com
+127.0.0.1 glossybargham.com
+::1 glossybargham.com
 127.0.0.1 glossysilane.com
 ::1 glossysilane.com
 127.0.0.1 glostsganders.com
@@ -154163,8 +154263,6 @@
 ::1 gocuxy.baycrews.jp
 127.0.0.1 gocxnnxiy.com
 ::1 gocxnnxiy.com
-127.0.0.1 gocye.com
-::1 gocye.com
 127.0.0.1 god.jewelpalace.in
 ::1 god.jewelpalace.in
 127.0.0.1 god.vsee.me
@@ -154409,6 +154507,8 @@
 ::1 gomain2.pro
 127.0.0.1 gomatinequisheoi.com
 ::1 gomatinequisheoi.com
+127.0.0.1 gomboskamichi.cfd
+::1 gomboskamichi.cfd
 127.0.0.1 gomerchant.groupon.com
 ::1 gomerchant.groupon.com
 127.0.0.1 gomgptwhzpqxp.space
@@ -155093,6 +155193,8 @@
 ::1 gppzwoctbainp.online
 127.0.0.1 gpr.hu
 ::1 gpr.hu
+127.0.0.1 gprcdaqrtgmxj.space
+::1 gprcdaqrtgmxj.space
 127.0.0.1 gps.jvrconsultinginc.com
 ::1 gps.jvrconsultinginc.com
 127.0.0.1 gpscard.cn
@@ -156285,8 +156387,6 @@
 ::1 gsitojxupxpnv.website
 127.0.0.1 gsitrix.com
 ::1 gsitrix.com
-127.0.0.1 gsjdzx.com
-::1 gsjdzx.com
 127.0.0.1 gsjlfs.com
 ::1 gsjlfs.com
 127.0.0.1 gsjln04hd.com
@@ -168567,6 +168667,8 @@
 ::1 gulamanmuridazon.cyou
 127.0.0.1 gulf.moneroocean.stream
 ::1 gulf.moneroocean.stream
+127.0.0.1 gulfedkeirs.com
+::1 gulfedkeirs.com
 127.0.0.1 gulfingluffs.com
 ::1 gulfingluffs.com
 127.0.0.1 gulixbedsock.com
@@ -168589,8 +168691,6 @@
 ::1 gum.lowermyhealthinsurance.com.au
 127.0.0.1 gumgferheobz.in
 ::1 gumgferheobz.in
-127.0.0.1 gumgo.cn
-::1 gumgo.cn
 127.0.0.1 gumgum.com
 ::1 gumgum.com
 127.0.0.1 gumgxeesgjiat.website
@@ -168623,8 +168723,6 @@
 ::1 gunitertievinefurrows.cfd
 127.0.0.1 gunlcheerio.com
 ::1 gunlcheerio.com
-127.0.0.1 gunmi.cn
-::1 gunmi.cn
 127.0.0.1 gunont.xyz
 ::1 gunont.xyz
 127.0.0.1 gunwale68.top
@@ -169201,6 +169299,8 @@
 ::1 gxdmxx.com
 127.0.0.1 gxe.husky.sogou.com
 ::1 gxe.husky.sogou.com
+127.0.0.1 gxeftljatpnzm.space
+::1 gxeftljatpnzm.space
 127.0.0.1 gxfftsdvmekwu.site
 ::1 gxfftsdvmekwu.site
 127.0.0.1 gxfrctjcgfstn.website
@@ -169255,6 +169355,8 @@
 ::1 gxrdxtfsuksug.website
 127.0.0.1 gxrzabyhreybz.online
 ::1 gxrzabyhreybz.online
+127.0.0.1 gxsirwagkaeov.com
+::1 gxsirwagkaeov.com
 127.0.0.1 gxsuum.discountmugs.com
 ::1 gxsuum.discountmugs.com
 127.0.0.1 gxteysujhcypg.online
@@ -169625,8 +169727,6 @@
 ::1 gzzdf.pulsetv.com
 127.0.0.1 gzzhrzeijtyth.space
 ::1 gzzhrzeijtyth.space
-127.0.0.1 gzzkjdam.cn
-::1 gzzkjdam.cn
 127.0.0.1 gzzuwo.com
 ::1 gzzuwo.com
 127.0.0.1 h-135-197-255-72.net.mydays.de
@@ -169755,8 +169855,6 @@
 ::1 h09.hxsame.hexun.com
 127.0.0.1 h1.18sd.cn
 ::1 h1.18sd.cn
-127.0.0.1 h1.azuimeh.top
-::1 h1.azuimeh.top
 127.0.0.1 h1.cfxinxi.cn
 ::1 h1.cfxinxi.cn
 127.0.0.1 h1.helenrosi.com
@@ -170403,6 +170501,8 @@
 ::1 handyfireman.com
 127.0.0.1 handyincrease.com
 ::1 handyincrease.com
+127.0.0.1 handykayak.com
+::1 handykayak.com
 127.0.0.1 handymandeveloper.com
 ::1 handymandeveloper.com
 127.0.0.1 handymanthemepumpkin.com
@@ -170501,8 +170601,6 @@
 ::1 haoweb.top
 127.0.0.1 haowvoqhhouer.site
 ::1 haowvoqhhouer.site
-127.0.0.1 haoxxwang.com
-::1 haoxxwang.com
 127.0.0.1 haoy1.top
 ::1 haoy1.top
 127.0.0.1 haoyangmao.ltd
@@ -171353,8 +171451,6 @@
 ::1 hbzaa.duckdonuts.com
 127.0.0.1 hbzhenquan.cn
 ::1 hbzhenquan.cn
-127.0.0.1 hbzjht.com
-::1 hbzjht.com
 127.0.0.1 hbzshoes.com
 ::1 hbzshoes.com
 127.0.0.1 hbztmxgtnacin.site
@@ -171429,6 +171525,8 @@
 ::1 hcdnpe.iareduceri.ro
 127.0.0.1 hcecde.dieti-natura.com
 ::1 hcecde.dieti-natura.com
+127.0.0.1 hcefethgwvivy.space
+::1 hcefethgwvivy.space
 127.0.0.1 hcegngzriixcl.site
 ::1 hcegngzriixcl.site
 127.0.0.1 hceiobdbsc.icu
@@ -172067,6 +172165,8 @@
 ::1 heezyocdqfdfk.site
 127.0.0.1 hefan365.com
 ::1 hefan365.com
+127.0.0.1 hefazacfaqrma.site
+::1 hefazacfaqrma.site
 127.0.0.1 hefei126.com
 ::1 hefei126.com
 127.0.0.1 hefei64.com
@@ -172399,8 +172499,6 @@
 ::1 hencefiner.com
 127.0.0.1 hencewafer.com
 ::1 hencewafer.com
-127.0.0.1 henghost.com
-::1 henghost.com
 127.0.0.1 henryslyceal.com
 ::1 henryslyceal.com
 127.0.0.1 hensonempire.com
@@ -172689,6 +172787,8 @@
 ::1 heymatic.com
 127.0.0.1 heyos.com
 ::1 heyos.com
+127.0.0.1 heypensalps.com
+::1 heypensalps.com
 127.0.0.1 heypreceding.com
 ::1 heypreceding.com
 127.0.0.1 heyptsfbxntii.site
@@ -173157,6 +173257,8 @@
 ::1 hhtteocvkxvph.online
 127.0.0.1 hhttm.top
 ::1 hhttm.top
+127.0.0.1 hhttnorbobjds.website
+::1 hhttnorbobjds.website
 127.0.0.1 hhtzaekrnfyzc.site
 ::1 hhtzaekrnfyzc.site
 127.0.0.1 hhtzqdpufbpnl.online
@@ -173693,6 +173795,8 @@
 ::1 hirorigo.net
 127.0.0.1 hirozon.info
 ::1 hirozon.info
+127.0.0.1 hirplesasnortprise.cyou
+::1 hirplesasnortprise.cyou
 127.0.0.1 hirsch-ille.fr
 ::1 hirsch-ille.fr
 127.0.0.1 hirsung.de
@@ -174167,6 +174271,8 @@
 ::1 hjyhqbgodfdzg.website
 127.0.0.1 hjyqz.faceplantdreams.com
 ::1 hjyqz.faceplantdreams.com
+127.0.0.1 hjyrxugsafxvo.site
+::1 hjyrxugsafxvo.site
 127.0.0.1 hjyxt.hotdiamonds.co.uk
 ::1 hjyxt.hotdiamonds.co.uk
 127.0.0.1 hjzfncxfojt.com
@@ -174621,8 +174727,6 @@
 ::1 hlserve.com
 127.0.0.1 hlstatus.com
 ::1 hlstatus.com
-127.0.0.1 hlstlyy.com
-::1 hlstlyy.com
 127.0.0.1 hltckl.vendulalondon.com
 ::1 hltckl.vendulalondon.com
 127.0.0.1 hltgrgqeodrti.site
@@ -174815,8 +174919,6 @@
 ::1 hmthcqphqwppf.online
 127.0.0.1 hmtijvrtevxmo.site
 ::1 hmtijvrtevxmo.site
-127.0.0.1 hmtoday.com
-::1 hmtoday.com
 127.0.0.1 hmtpj.splitflask.com
 ::1 hmtpj.splitflask.com
 127.0.0.1 hmtqtokulp.com
@@ -175003,6 +175105,8 @@
 ::1 hnwifmsebxemw.site
 127.0.0.1 hnwlyy.com.cn
 ::1 hnwlyy.com.cn
+127.0.0.1 hnwmuxeviifiz.space
+::1 hnwmuxeviifiz.space
 127.0.0.1 hnwtejxpmyqlk.website
 ::1 hnwtejxpmyqlk.website
 127.0.0.1 hnwttl.re-katsu.jp
@@ -175015,8 +175119,6 @@
 ::1 hnxqtkkcaaifj.online
 127.0.0.1 hnxxt.net
 ::1 hnxxt.net
-127.0.0.1 hnyishidengbao.com
-::1 hnyishidengbao.com
 127.0.0.1 hnytrd.ssfshop.com
 ::1 hnytrd.ssfshop.com
 127.0.0.1 hnzjwtcajadzi.space
@@ -175469,6 +175571,8 @@
 ::1 hooliredir.com
 127.0.0.1 hoolockstelene.com
 ::1 hoolockstelene.com
+127.0.0.1 hoolycomplin.click
+::1 hoolycomplin.click
 127.0.0.1 hoomigri.com
 ::1 hoomigri.com
 127.0.0.1 hoood.info
@@ -176025,6 +176129,8 @@
 ::1 hp.gcafe.vn
 127.0.0.1 hp.hubs.vn
 ::1 hp.hubs.vn
+127.0.0.1 hp.mergeps.icu
+::1 hp.mergeps.icu
 127.0.0.1 hp.myway.com
 ::1 hp.myway.com
 127.0.0.1 hp.smiler-ad.com
@@ -176123,6 +176229,8 @@
 ::1 hpiup.littlesleepies.com
 127.0.0.1 hpixajguwomwn.online
 ::1 hpixajguwomwn.online
+127.0.0.1 hpixuuwaonifa.site
+::1 hpixuuwaonifa.site
 127.0.0.1 hpjdwjldynrfm.online
 ::1 hpjdwjldynrfm.online
 127.0.0.1 hpjmsw.inbagno.it
@@ -176153,6 +176261,8 @@
 ::1 hpomp.pepperpong.com
 127.0.0.1 hpowfhyhqgtvg.website
 ::1 hpowfhyhqgtvg.website
+127.0.0.1 hpp.duxlip.icu
+::1 hpp.duxlip.icu
 127.0.0.1 hpphhpph.com
 ::1 hpphhpph.com
 127.0.0.1 hppkpoja.terepelmenyek.hu
@@ -176415,8 +176525,6 @@
 ::1 hrihqgbkuarzq.online
 127.0.0.1 hrjarhlgpebrw.site
 ::1 hrjarhlgpebrw.site
-127.0.0.1 hrjg.com.cn
-::1 hrjg.com.cn
 127.0.0.1 hrjkfqcdkmtsc.space
 ::1 hrjkfqcdkmtsc.space
 127.0.0.1 hrknqbbxmyvyo.site
@@ -176537,8 +176645,6 @@
 ::1 hs-banner.com
 127.0.0.1 hs-scripts.com
 ::1 hs-scripts.com
-127.0.0.1 hs.178yc.com
-::1 hs.178yc.com
 127.0.0.1 hs.avbdf.com
 ::1 hs.avbdf.com
 127.0.0.1 hs.eloqua.com
@@ -177513,6 +177619,8 @@
 ::1 humbleswagaun.cyou
 127.0.0.1 humblieparians.rest
 ::1 humblieparians.rest
+127.0.0.1 humbuggaybine.cyou
+::1 humbuggaybine.cyou
 127.0.0.1 humbuzzenows.cfd
 ::1 humbuzzenows.cfd
 127.0.0.1 humcrim.cfd
@@ -179245,6 +179353,8 @@
 ::1 iahivizxhvblx.online
 127.0.0.1 iahnnpirzmphe.space
 ::1 iahnnpirzmphe.space
+127.0.0.1 iaicbvqsvsssl.space
+::1 iaicbvqsvsssl.space
 127.0.0.1 iaijm.mysheetsrock.com
 ::1 iaijm.mysheetsrock.com
 127.0.0.1 iajekzqrmxhwv.space
@@ -179511,6 +179621,8 @@
 ::1 ibwqfpo.xyz
 127.0.0.1 ibxfwx.guhada.com
 ::1 ibxfwx.guhada.com
+127.0.0.1 ibyrzvjpxruay.online
+::1 ibyrzvjpxruay.online
 127.0.0.1 ic-live.com
 ::1 ic-live.com
 127.0.0.1 ic.ksosoft.com
@@ -180427,6 +180539,8 @@
 ::1 ifp.planbenefits.unitedhealthcare.com
 127.0.0.1 ifpiawqeievju.online
 ::1 ifpiawqeievju.online
+127.0.0.1 ifpubjypijhkj.website
+::1 ifpubjypijhkj.website
 127.0.0.1 ifqgd.hashstash.co
 ::1 ifqgd.hashstash.co
 127.0.0.1 ifqtfo.rugsusa.com
@@ -180493,12 +180607,6 @@
 ::1 ig.nadex.com
 127.0.0.1 ig.nukefans.net
 ::1 ig.nukefans.net
-127.0.0.1 ig65.vip
-::1 ig65.vip
-127.0.0.1 ig66.vip
-::1 ig66.vip
-127.0.0.1 ig67.vip
-::1 ig67.vip
 127.0.0.1 igadget.net.mydays.de
 ::1 igadget.net.mydays.de
 127.0.0.1 igaifhilhbjmt.site
@@ -180555,6 +180663,8 @@
 ::1 iggfwsbqonyyw.online
 127.0.0.1 ighbat.bagage24.nl
 ::1 ighbat.bagage24.nl
+127.0.0.1 ighogaish.com
+::1 ighogaish.com
 127.0.0.1 igije.ascotandhart.com
 ::1 igije.ascotandhart.com
 127.0.0.1 iginimhtppjum.website
@@ -180933,6 +181043,10 @@
 ::1 iiobbnevhyzdq.website
 127.0.0.1 iionads.com
 ::1 iionads.com
+127.0.0.1 iipctipvfrvqc.space
+::1 iipctipvfrvqc.space
+127.0.0.1 iipvhcvoajpch.com
+::1 iipvhcvoajpch.com
 127.0.0.1 iiqtru.aunworks.jp
 ::1 iiqtru.aunworks.jp
 127.0.0.1 iiqurqedmcthf.site
@@ -181217,8 +181331,6 @@
 ::1 ikscwzjgxpeqy.site
 127.0.0.1 ikspzv.fincaraiz.com.co
 ::1 ikspzv.fincaraiz.com.co
-127.0.0.1 ikuailian.com
-::1 ikuailian.com
 127.0.0.1 ikuaiquwan6.com
 ::1 ikuaiquwan6.com
 127.0.0.1 ikuftjxylifwl.online
@@ -183533,8 +183645,6 @@
 ::1 imjprkvybgfdw.space
 127.0.0.1 imjsfy.allbeauty.com
 ::1 imjsfy.allbeauty.com
-127.0.0.1 imjtv.cc
-::1 imjtv.cc
 127.0.0.1 imjxso.bristol.nl
 ::1 imjxso.bristol.nl
 127.0.0.1 imk.neweggimages.com
@@ -187067,6 +187177,8 @@
 ::1 ingesteer.services-prod.nsvcs.net
 127.0.0.1 ingestion.webanalytics.italia.it
 ::1 ingestion.webanalytics.italia.it
+127.0.0.1 inglunecked.cyou
+::1 inglunecked.cyou
 127.0.0.1 inglutpetum.com
 ::1 inglutpetum.com
 127.0.0.1 ingraftballets.com
@@ -188181,6 +188293,8 @@
 ::1 insulator05.top
 127.0.0.1 insultcall.com
 ::1 insultcall.com
+127.0.0.1 insultsbasson.com
+::1 insultsbasson.com
 127.0.0.1 insurads.com
 ::1 insurads.com
 127.0.0.1 insurance.alliant.com
@@ -188699,6 +188813,8 @@
 ::1 intuitionlastly.com
 127.0.0.1 intuitvisitorid.api.intuit.com
 ::1 intuitvisitorid.api.intuit.com
+127.0.0.1 inturnscommot.rest
+::1 inturnscommot.rest
 127.0.0.1 inturnsmanager.cfd
 ::1 inturnsmanager.cfd
 127.0.0.1 intusepretry.rest
@@ -189447,8 +189563,6 @@
 ::1 ipral.wearmntd.com
 127.0.0.1 ipredictive.com
 ::1 ipredictive.com
-127.0.0.1 iprefer.com.tw
-::1 iprefer.com.tw
 127.0.0.1 iprma.cellyce.com
 ::1 iprma.cellyce.com
 127.0.0.1 ipro.com
@@ -189889,6 +190003,8 @@
 ::1 ironicalclearingsticking.com
 127.0.0.1 ironicschemes.com
 ::1 ironicschemes.com
+127.0.0.1 ironrainstorm.me
+::1 ironrainstorm.me
 127.0.0.1 ironsource.mobi
 ::1 ironsource.mobi
 127.0.0.1 ironsrc.com
@@ -190155,6 +190271,8 @@
 ::1 ismalhamulus.com
 127.0.0.1 isms-o.api.my7v.com
 ::1 isms-o.api.my7v.com
+127.0.0.1 ismsqriswlpsh.site
+::1 ismsqriswlpsh.site
 127.0.0.1 ismtpfncxnelg.online
 ::1 ismtpfncxnelg.online
 127.0.0.1 ismwhoosis.cfd
@@ -190281,6 +190399,8 @@
 ::1 iswgoktjsknme.space
 127.0.0.1 iswm.schulte.fr
 ::1 iswm.schulte.fr
+127.0.0.1 iswwenhzdfmat.website
+::1 iswwenhzdfmat.website
 127.0.0.1 iswwwup.com
 ::1 iswwwup.com
 127.0.0.1 isxkokwwwzvkp.space
@@ -190821,6 +190941,8 @@
 ::1 ivegss.autotrack.nl
 127.0.0.1 ivencq.nike.com.hk
 ::1 ivencq.nike.com.hk
+127.0.0.1 iveskiidnuzif.online
+::1 iveskiidnuzif.online
 127.0.0.1 ivfzv.getneuromd.com
 ::1 ivfzv.getneuromd.com
 127.0.0.1 ivgault.fr
@@ -192049,8 +192171,6 @@
 ::1 javvso.newone-shop.com
 127.0.0.1 javyvkzwwsf.com
 ::1 javyvkzwwsf.com
-127.0.0.1 jawaratekno.com
-::1 jawaratekno.com
 127.0.0.1 jawchee.cyou
 ::1 jawchee.cyou
 127.0.0.1 jawigcqrumbez.space
@@ -192091,6 +192211,8 @@
 ::1 jazuoujihigip.site
 127.0.0.1 jazzdocumentary.com
 ::1 jazzdocumentary.com
+127.0.0.1 jazzespaean.cfd
+::1 jazzespaean.cfd
 127.0.0.1 jazzistagallop.com
 ::1 jazzistagallop.com
 127.0.0.1 jazzmenwintles.qpon
@@ -192435,6 +192557,8 @@
 ::1 jcvfysvesqsyn.site
 127.0.0.1 jcvjekupzunhw.website
 ::1 jcvjekupzunhw.website
+127.0.0.1 jcvlsdzgfzqbi.online
+::1 jcvlsdzgfzqbi.online
 127.0.0.1 jcvtdoqmifyzt.site
 ::1 jcvtdoqmifyzt.site
 127.0.0.1 jcvuysqcxgtta.site
@@ -192797,8 +192921,6 @@
 ::1 jeepearlobe.com
 127.0.0.1 jeeplaeti.cfd
 ::1 jeeplaeti.cfd
-127.0.0.1 jeepyy.com
-::1 jeepyy.com
 127.0.0.1 jeeters-color.net.mydays.de
 ::1 jeeters-color.net.mydays.de
 127.0.0.1 jeetyetmedia.com
@@ -193227,6 +193349,8 @@
 ::1 jfwyibhc.com
 127.0.0.1 jfxefv.icu
 ::1 jfxefv.icu
+127.0.0.1 jfxhyeeljtia.com
+::1 jfxhyeeljtia.com
 127.0.0.1 jfy-stone.cn
 ::1 jfy-stone.cn
 127.0.0.1 jfyb6.com
@@ -193245,8 +193369,6 @@
 ::1 jg0c.sfr.fr
 127.0.0.1 jg0y00ciyr.com
 ::1 jg0y00ciyr.com
-127.0.0.1 jg1668.com
-::1 jg1668.com
 127.0.0.1 jg43iqqd.xyz
 ::1 jg43iqqd.xyz
 127.0.0.1 jg7y.quizlet.com
@@ -193357,8 +193479,6 @@
 ::1 jgshare.cn
 127.0.0.1 jgsik.skeencare.co
 ::1 jgsik.skeencare.co
-127.0.0.1 jgstny.com
-::1 jgstny.com
 127.0.0.1 jgtjw.com
 ::1 jgtjw.com
 127.0.0.1 jgufdvtygpyds.space
@@ -194545,6 +194665,8 @@
 ::1 jnejfjcwwacid.website
 127.0.0.1 jnes2uutqu.com
 ::1 jnes2uutqu.com
+127.0.0.1 jnevszkswuwat.site
+::1 jnevszkswuwat.site
 127.0.0.1 jngdg.top
 ::1 jngdg.top
 127.0.0.1 jnhfex.diezauberscheren.de
@@ -195487,6 +195609,10 @@
 ::1 jqdqgirb.lesdeux.us
 127.0.0.1 jqdsq.vitaminworld.com
 ::1 jqdsq.vitaminworld.com
+127.0.0.1 jqdwqvjhzrssm.online
+::1 jqdwqvjhzrssm.online
+127.0.0.1 jqedrntdkxntn.space
+::1 jqedrntdkxntn.space
 127.0.0.1 jqegv.lngvty.in
 ::1 jqegv.lngvty.in
 127.0.0.1 jqezp.aroma360.nl
@@ -196107,8 +196233,6 @@
 ::1 js.xtgreat.com
 127.0.0.1 js.xuexila.com
 ::1 js.xuexila.com
-127.0.0.1 js.xz6d.com
-::1 js.xz6d.com
 127.0.0.1 js.yalongrope.cn
 ::1 js.yalongrope.cn
 127.0.0.1 js.ydeprint.com
@@ -196443,8 +196567,6 @@
 ::1 jssav6hk.club
 127.0.0.1 jssckcpqylmzc.site
 ::1 jssckcpqylmzc.site
-127.0.0.1 jssdk.belygylykijife.com
-::1 jssdk.belygylykijife.com
 127.0.0.1 jssdk.cnzz.com
 ::1 jssdk.cnzz.com
 127.0.0.1 jssdk.cysyjucymudity.com
@@ -196511,10 +196633,10 @@
 ::1 jswiwtkhrghyr.online
 127.0.0.1 jswlpe.modainpelle.com
 ::1 jswlpe.modainpelle.com
+127.0.0.1 jswnbjpjaswhn.site
+::1 jswnbjpjaswhn.site
 127.0.0.1 jswyrt.jp1880.de
 ::1 jswyrt.jp1880.de
-127.0.0.1 jsx.luyouwang.com
-::1 jsx.luyouwang.com
 127.0.0.1 jsxhottjzil.com
 ::1 jsxhottjzil.com
 127.0.0.1 jsy.joinsy.com.br
@@ -196699,8 +196821,6 @@
 ::1 ju23.madeindesign.co.uk
 127.0.0.1 ju33.com
 ::1 ju33.com
-127.0.0.1 juandou.com
-::1 juandou.com
 127.0.0.1 juanpingers.com
 ::1 juanpingers.com
 127.0.0.1 juanse.soyrustiko.com
@@ -197013,8 +197133,6 @@
 ::1 junqk.rockemsocks.com
 127.0.0.1 junshi8181.com
 ::1 junshi8181.com
-127.0.0.1 junshizhanlue.com
-::1 junshizhanlue.com
 127.0.0.1 junta.academiadocriador.com
 ::1 junta.academiadocriador.com
 127.0.0.1 juntol.xyz
@@ -197227,6 +197345,8 @@
 ::1 jvfhfc.coutureusa.com
 127.0.0.1 jvfosi.shopversona.com
 ::1 jvfosi.shopversona.com
+127.0.0.1 jvfruptohszes.online
+::1 jvfruptohszes.online
 127.0.0.1 jvfyzambiefys.space
 ::1 jvfyzambiefys.space
 127.0.0.1 jvgcr.bluetreelandscaping.com
@@ -197481,8 +197601,6 @@
 ::1 jxdbvmmau.com
 127.0.0.1 jxdnvnwibhdmx.online
 ::1 jxdnvnwibhdmx.online
-127.0.0.1 jxdown.com
-::1 jxdown.com
 127.0.0.1 jxdptu.jouete-online.com
 ::1 jxdptu.jouete-online.com
 127.0.0.1 jxelkzydvftdn.space
@@ -197957,6 +198075,8 @@
 ::1 k.tracklabanalytics.com
 127.0.0.1 k.truffaut.com
 ::1 k.truffaut.com
+127.0.0.1 k.vietnam852.com
+::1 k.vietnam852.com
 127.0.0.1 k.voyageursdumonde.be
 ::1 k.voyageursdumonde.be
 127.0.0.1 k.voyageursdumonde.ca
@@ -198017,8 +198137,6 @@
 ::1 k2e9u7.ukclugv21zero4vfwq6tz64wpue.cyou
 127.0.0.1 k2ifzh3j73x238n1vneitmxm.cfd
 ::1 k2ifzh3j73x238n1vneitmxm.cfd
-127.0.0.1 k2n0f.cn
-::1 k2n0f.cn
 127.0.0.1 k2oez6.om7jm29izqk8wtfp2uzgiecxe2o.cyou
 ::1 k2oez6.om7jm29izqk8wtfp2uzgiecxe2o.cyou
 127.0.0.1 k3.karbilyazilim.com
@@ -198443,8 +198561,6 @@
 ::1 kanwarmillerheinies.qpon
 127.0.0.1 kanwby.com
 ::1 kanwby.com
-127.0.0.1 kanxiao.net
-::1 kanxiao.net
 127.0.0.1 kanzlei-borchers.de
 ::1 kanzlei-borchers.de
 127.0.0.1 kaocko.swaglift.com
@@ -198487,6 +198603,8 @@
 ::1 karaismagacant.com
 127.0.0.1 karakuloutmate.com
 ::1 karakuloutmate.com
+127.0.0.1 karan-pc.com
+::1 karan-pc.com
 127.0.0.1 karanpcofficial.blogspot.com
 ::1 karanpcofficial.blogspot.com
 127.0.0.1 karat.hu
@@ -198911,6 +199029,10 @@
 ::1 kchppo.greatdays.se
 127.0.0.1 kchzcejxwgnyk.space
 ::1 kchzcejxwgnyk.space
+127.0.0.1 kcjakgzwttwak.website
+::1 kcjakgzwttwak.website
+127.0.0.1 kcjklxueqrelq.online
+::1 kcjklxueqrelq.online
 127.0.0.1 kcjrn.restaurant.com
 ::1 kcjrn.restaurant.com
 127.0.0.1 kckilfbzuckfx.site
@@ -199239,8 +199361,6 @@
 ::1 keetsea5o2na8lwia4ccbwsug1e.com
 127.0.0.1 keeuabjiurgag.site
 ::1 keeuabjiurgag.site
-127.0.0.1 kefeng56.com
-::1 kefeng56.com
 127.0.0.1 kefiricoxalate.com
 ::1 kefiricoxalate.com
 127.0.0.1 kefssashery.cyou
@@ -199367,6 +199487,8 @@
 ::1 kepqkimmiqcjp.space
 127.0.0.1 kepqtg.smocca.jp
 ::1 kepqtg.smocca.jp
+127.0.0.1 kepubckokzzgb.online
+::1 kepubckokzzgb.online
 127.0.0.1 keqglr.panvel.com
 ::1 keqglr.panvel.com
 127.0.0.1 keqii.com
@@ -200167,6 +200289,8 @@
 ::1 kilomniadst.info
 127.0.0.1 kilqg.drinkzyn.com
 ::1 kilqg.drinkzyn.com
+127.0.0.1 kiluckdombeya.click
+::1 kiluckdombeya.click
 127.0.0.1 kim.lfhnkp.com
 ::1 kim.lfhnkp.com
 127.0.0.1 kimbcmprbzjed.online
@@ -200381,6 +200505,8 @@
 ::1 kitchen.letshibachi.com
 127.0.0.1 kitchenbasin.com
 ::1 kitchenbasin.com
+127.0.0.1 kitchendecor.shop
+::1 kitchendecor.shop
 127.0.0.1 kitchenmagic.fr
 ::1 kitchenmagic.fr
 127.0.0.1 kitchiepinnet.com
@@ -200575,6 +200701,8 @@
 ::1 kjhjvchwtppzv.space
 127.0.0.1 kjhkt.parikart.com
 ::1 kjhkt.parikart.com
+127.0.0.1 kjhymfqncmjwo.site
+::1 kjhymfqncmjwo.site
 127.0.0.1 kjhyxdphquxwd.website
 ::1 kjhyxdphquxwd.website
 127.0.0.1 kjihgfedcbabaijialez.net.mydays.de
@@ -201687,6 +201815,8 @@
 ::1 koala.readyfive.io
 127.0.0.1 koala.spectrum-therapeutics.de
 ::1 koala.spectrum-therapeutics.de
+127.0.0.1 koaladesert.me
+::1 koaladesert.me
 127.0.0.1 koalaglade.com
 ::1 koalaglade.com
 127.0.0.1 koapkmobi.com
@@ -201799,8 +201929,6 @@
 ::1 kokamamimmest.cfd
 127.0.0.1 kokmwwsshmhup.online
 ::1 kokmwwsshmhup.online
-127.0.0.1 kokojia.com
-::1 kokojia.com
 127.0.0.1 kokokbttinjuf.space
 ::1 kokokbttinjuf.space
 127.0.0.1 kokos.click
@@ -201835,8 +201963,6 @@
 ::1 kollerhool.cyou
 127.0.0.1 kologyrtyndwean.info
 ::1 kologyrtyndwean.info
-127.0.0.1 kolsh.cn
-::1 kolsh.cn
 127.0.0.1 kombblqgxclmc.site
 ::1 kombblqgxclmc.site
 127.0.0.1 komctirkbibzd.online
@@ -202005,6 +202131,8 @@
 ::1 koxk.com
 127.0.0.1 koxuwurutihugi.com
 ::1 koxuwurutihugi.com
+127.0.0.1 kozbatiqbiesm.space
+::1 kozbatiqbiesm.space
 127.0.0.1 kozszolgalat.com
 ::1 kozszolgalat.com
 127.0.0.1 kp.binder24.com
@@ -202131,6 +202259,8 @@
 ::1 kpshx.douguo.com
 127.0.0.1 kpskd.missionpebble.com
 ::1 kpskd.missionpebble.com
+127.0.0.1 kpslsmyvtikbm.online
+::1 kpslsmyvtikbm.online
 127.0.0.1 kptlsmwckktvt.space
 ::1 kptlsmwckktvt.space
 127.0.0.1 kptmv.madcha.com
@@ -202183,12 +202313,16 @@
 ::1 kqdk1.faithful-to-nature.co.za
 127.0.0.1 kqdk1.petheaven.co.za
 ::1 kqdk1.petheaven.co.za
+127.0.0.1 kqdkwoqcjtvif.site
+::1 kqdkwoqcjtvif.site
 127.0.0.1 kqdqrj.traktorpool.de
 ::1 kqdqrj.traktorpool.de
 127.0.0.1 kqdzzzaqvbgot.site
 ::1 kqdzzzaqvbgot.site
 127.0.0.1 kqefj.clearstem.com
 ::1 kqefj.clearstem.com
+127.0.0.1 kqemmmjsmvsig.website
+::1 kqemmmjsmvsig.website
 127.0.0.1 kqezisqnvieqr.site
 ::1 kqezisqnvieqr.site
 127.0.0.1 kqfkauld.trulyengaging.com
@@ -202497,6 +202631,8 @@
 ::1 krumanunsmote.com
 127.0.0.1 krurdm.spao.com
 ::1 krurdm.spao.com
+127.0.0.1 krushmedia.com
+::1 krushmedia.com
 127.0.0.1 krutilka.net
 ::1 krutilka.net
 127.0.0.1 krux.net
@@ -202789,6 +202925,8 @@
 ::1 ktiebyesqavuz.online
 127.0.0.1 ktienld.top
 ::1 ktienld.top
+127.0.0.1 ktimgriqsqoln.site
+::1 ktimgriqsqoln.site
 127.0.0.1 ktimmewz.com
 ::1 ktimmewz.com
 127.0.0.1 ktivn.uranus.sogou.com
@@ -203011,8 +203149,6 @@
 ::1 kukckk.sagefinds.com
 127.0.0.1 kuklmu.cyrillus.be
 ::1 kuklmu.cyrillus.be
-127.0.0.1 kuku99.com
-::1 kuku99.com
 127.0.0.1 kukyzzgcbrwdl.online
 ::1 kukyzzgcbrwdl.online
 127.0.0.1 kulaitekronos.com
@@ -203087,6 +203223,8 @@
 ::1 kurpjriycgiff.site
 127.0.0.1 kurtasdemarch.com
 ::1 kurtasdemarch.com
+127.0.0.1 kurwwodzi.in
+::1 kurwwodzi.in
 127.0.0.1 kurxabjwulu.in
 ::1 kurxabjwulu.in
 127.0.0.1 kurzweiledu.actonservice.com
@@ -203181,6 +203319,8 @@
 ::1 kvfvd.alicelanehome.com
 127.0.0.1 kvg2q75ps.com
 ::1 kvg2q75ps.com
+127.0.0.1 kvggwjyifmcxi.online
+::1 kvggwjyifmcxi.online
 127.0.0.1 kvgodxzrnymce.space
 ::1 kvgodxzrnymce.space
 127.0.0.1 kvhrrr.top
@@ -203307,6 +203447,8 @@
 ::1 kwcscdn.000dn.com
 127.0.0.1 kwdddymzcebzh.site
 ::1 kwdddymzcebzh.site
+127.0.0.1 kwdefstvcoxrs.space
+::1 kwdefstvcoxrs.space
 127.0.0.1 kwdgudw.cn
 ::1 kwdgudw.cn
 127.0.0.1 kwdukp.kelebek.com.tr
@@ -203533,6 +203675,8 @@
 ::1 kxtzixtkfdihg.space
 127.0.0.1 kxuingylmnoxo.space
 ::1 kxuingylmnoxo.space
+127.0.0.1 kxvqoctjpdvzy.space
+::1 kxvqoctjpdvzy.space
 127.0.0.1 kxxyhjamtwozu.space
 ::1 kxxyhjamtwozu.space
 127.0.0.1 kxysrmpkrvekx.site
@@ -204547,8 +204691,6 @@
 ::1 ladysabryna-xxiqlkt.work
 127.0.0.1 laegg.colostrumguide.com
 ::1 laegg.colostrumguide.com
-127.0.0.1 lafacw.xyz
-::1 lafacw.xyz
 127.0.0.1 laferia.cr
 ::1 laferia.cr
 127.0.0.1 lafinancialsettlement.e.epiqnotification.com
@@ -205155,6 +205297,8 @@
 ::1 larkinflate.com
 127.0.0.1 larklilac.com
 ::1 larklilac.com
+127.0.0.1 larkocean.com
+::1 larkocean.com
 127.0.0.1 larkthunder.me
 ::1 larkthunder.me
 127.0.0.1 larmgeufbmqpn.online
@@ -205351,6 +205495,8 @@
 ::1 laundry76.top
 127.0.0.1 launoiibcxdom.site
 ::1 launoiibcxdom.site
+127.0.0.1 launwillecarsten.cfd
+::1 launwillecarsten.cfd
 127.0.0.1 laura.elements-lighting.fr
 ::1 laura.elements-lighting.fr
 127.0.0.1 laurel.macrovision.com
@@ -205931,8 +206077,6 @@
 ::1 lcycv.summitmetals.com
 127.0.0.1 lcyt.info
 ::1 lcyt.info
-127.0.0.1 lczk.cn
-::1 lczk.cn
 127.0.0.1 lczoidhsuvuyu.site
 ::1 lczoidhsuvuyu.site
 127.0.0.1 lcztnn.asics-trading.co.jp
@@ -206027,6 +206171,8 @@
 ::1 ldk.ruiyufangchan.cn
 127.0.0.1 ldkml.luxskin.co
 ::1 ldkml.luxskin.co
+127.0.0.1 ldlcddtqblhrx.website
+::1 ldlcddtqblhrx.website
 127.0.0.1 ldldzsxhyrojs.space
 ::1 ldldzsxhyrojs.space
 127.0.0.1 ldlqnkdbozjjp.space
@@ -206635,8 +206781,6 @@
 ::1 leedbrott.com
 127.0.0.1 leektiylpi.com
 ::1 leektiylpi.com
-127.0.0.1 leeleo.top
-::1 leeleo.top
 127.0.0.1 leelynx.fr
 ::1 leelynx.fr
 127.0.0.1 leeriergrf.com
@@ -207247,6 +207391,8 @@
 ::1 lewdl.com
 127.0.0.1 lewdlyperseidangust.cyou
 ::1 lewdlyperseidangust.cyou
+127.0.0.1 lewdstummel.rest
+::1 lewdstummel.rest
 127.0.0.1 lewell.fr
 ::1 lewell.fr
 127.0.0.1 lewis.gct.com
@@ -207785,6 +207931,8 @@
 ::1 lhycc.com
 127.0.0.1 lhyioq.domodesign.kr
 ::1 lhyioq.domodesign.kr
+127.0.0.1 lhytwyfqpnivg.online
+::1 lhytwyfqpnivg.online
 127.0.0.1 lhzulh.tribeamrapali.com
 ::1 lhzulh.tribeamrapali.com
 127.0.0.1 li.anyysz.com
@@ -207807,16 +207955,12 @@
 ::1 liambafaying.com
 127.0.0.1 liangao.com
 ::1 liangao.com
-127.0.0.1 liangpinge.com
-::1 liangpinge.com
 127.0.0.1 liangsoloing.com
 ::1 liangsoloing.com
 127.0.0.1 liangsresift.com
 ::1 liangsresift.com
 127.0.0.1 lianka.cn
 ::1 lianka.cn
-127.0.0.1 lianle.com
-::1 lianle.com
 127.0.0.1 lianmen1.joyyang.com
 ::1 lianmen1.joyyang.com
 127.0.0.1 lianmeng.360.cn
@@ -207967,6 +208111,8 @@
 ::1 lidburger.com
 127.0.0.1 lidebo.com
 ::1 lidebo.com
+127.0.0.1 lido-pass.org
+::1 lido-pass.org
 127.0.0.1 lidsmarket.com
 ::1 lidsmarket.com
 127.0.0.1 lidtcctobkneu.website
@@ -210505,6 +210651,8 @@
 ::1 liportal.oewabox.at
 127.0.0.1 lipstickeducate.com
 ::1 lipstickeducate.com
+127.0.0.1 lipurialibant.rest
+::1 lipurialibant.rest
 127.0.0.1 liqddkrgoykak.site
 ::1 liqddkrgoykak.site
 127.0.0.1 liqmh.pureromance.com
@@ -210565,6 +210713,8 @@
 ::1 lisnkphenonfq.online
 127.0.0.1 lispaircraftcraziness.com
 ::1 lispaircraftcraziness.com
+127.0.0.1 lisperaiverssecpar.cfd
+::1 lisperaiverssecpar.cfd
 127.0.0.1 lisperscathjct.qpon
 ::1 lisperscathjct.qpon
 127.0.0.1 list.z.qingting.fm
@@ -211897,8 +212047,6 @@
 ::1 lngtd.com
 127.0.0.1 lnhaq.thecleaningstation.com
 ::1 lnhaq.thecleaningstation.com
-127.0.0.1 lnhsjob.com
-::1 lnhsjob.com
 127.0.0.1 lningcity.com.cn
 ::1 lningcity.com.cn
 127.0.0.1 lnislr.artistshot.com
@@ -225841,6 +225989,8 @@
 ::1 loadtime.org
 127.0.0.1 loadtpastell.org
 ::1 loadtpastell.org
+127.0.0.1 loadwave.io
+::1 loadwave.io
 127.0.0.1 loajawun.com
 ::1 loajawun.com
 127.0.0.1 loamedstella.cfd
@@ -227775,6 +227925,8 @@
 ::1 lokalwerben.t-online.de
 127.0.0.1 lokglfvlixcei.online
 ::1 lokglfvlixcei.online
+127.0.0.1 lokgptlmthzsc.space
+::1 lokgptlmthzsc.space
 127.0.0.1 lokhogdnormpq.space
 ::1 lokhogdnormpq.space
 127.0.0.1 loki-ingest.fox.com
@@ -229729,6 +229881,8 @@
 ::1 lubuuqpanfqnk.site
 127.0.0.1 lucanet.actonservice.com
 ::1 lucanet.actonservice.com
+127.0.0.1 lucatee.com
+::1 lucatee.com
 127.0.0.1 lucchesestore.online
 ::1 lucchesestore.online
 127.0.0.1 lucead.com
@@ -229891,6 +230045,8 @@
 ::1 luma-ajo-capstone.ajo3gdc.adobevlab.com
 127.0.0.1 luma.ajo2emea.adobevlab.com
 ::1 luma.ajo2emea.adobevlab.com
+127.0.0.1 lumacrea.com
+::1 lumacrea.com
 127.0.0.1 lumaktoys.com
 ::1 lumaktoys.com
 127.0.0.1 lumatag.co.uk
@@ -230009,6 +230165,8 @@
 ::1 lunlyqvavjkfc.website
 127.0.0.1 lunovera.lechemiseur.fr
 ::1 lunovera.lechemiseur.fr
+127.0.0.1 lunqzh6czeyzr12v619l7.rest
+::1 lunqzh6czeyzr12v619l7.rest
 127.0.0.1 luntan588.space
 ::1 luntan588.space
 127.0.0.1 luntanx18.info
@@ -230023,10 +230181,6 @@
 ::1 luodiye01.cn
 127.0.0.1 luogod.xyz
 ::1 luogod.xyz
-127.0.0.1 luolikong.net
-::1 luolikong.net
-127.0.0.1 luolitang.com
-::1 luolitang.com
 127.0.0.1 luomanzhubao.cn
 ::1 luomanzhubao.cn
 127.0.0.1 luopf.squatwolf.com
@@ -230329,6 +230483,8 @@
 ::1 lwahyysblqbez.site
 127.0.0.1 lwashh.hessischer-jobanzeiger.de
 ::1 lwashh.hessischer-jobanzeiger.de
+127.0.0.1 lwcjnpzrmzzwn.site
+::1 lwcjnpzrmzzwn.site
 127.0.0.1 lwdipkupxshsz.online
 ::1 lwdipkupxshsz.online
 127.0.0.1 lwdkfp.dreamcloudsleep.co.uk
@@ -230573,6 +230729,8 @@
 ::1 lxting.com
 127.0.0.1 lxtrack.com
 ::1 lxtrack.com
+127.0.0.1 lxumneedyxtta.space
+::1 lxumneedyxtta.space
 127.0.0.1 lxvuhkpbehdjt.website
 ::1 lxvuhkpbehdjt.website
 127.0.0.1 lxwasy.tatragarden.ua
@@ -231735,8 +231893,6 @@
 ::1 m.eqiuy.com
 127.0.0.1 m.equinoxplus.com
 ::1 m.equinoxplus.com
-127.0.0.1 m.ercos.cn
-::1 m.ercos.cn
 127.0.0.1 m.eshuy.com
 ::1 m.eshuy.com
 127.0.0.1 m.evolutiondigital.com
@@ -232453,8 +232609,6 @@
 ::1 m.mz39d.cn
 127.0.0.1 m.n83v0h.cn
 ::1 m.n83v0h.cn
-127.0.0.1 m.nanyangqiaoxiang.cn
-::1 m.nanyangqiaoxiang.cn
 127.0.0.1 m.natural.ai
 ::1 m.natural.ai
 127.0.0.1 m.navi.com
@@ -232637,8 +232791,6 @@
 ::1 m.qhout.com
 127.0.0.1 m.qhuik.com
 ::1 m.qhuik.com
-127.0.0.1 m.qhxcdmfj.cn
-::1 m.qhxcdmfj.cn
 127.0.0.1 m.qianka.com
 ::1 m.qianka.com
 127.0.0.1 m.qingzhencai.net
@@ -234537,6 +234689,8 @@
 ::1 makeitmedia.fr
 127.0.0.1 makeitworkfaster.life
 ::1 makeitworkfaster.life
+127.0.0.1 makemewin.club
+::1 makemewin.club
 127.0.0.1 makemoneyrobot.com
 ::1 makemoneyrobot.com
 127.0.0.1 makeoverbought.com
@@ -234629,6 +234783,8 @@
 ::1 malm1coax.com
 127.0.0.1 malmo.travelafricamag.com
 ::1 malmo.travelafricamag.com
+127.0.0.1 malmziodpkto.in
+::1 malmziodpkto.in
 127.0.0.1 malog.byapps.co.kr
 ::1 malog.byapps.co.kr
 127.0.0.1 maltedsanxious.com
@@ -234639,8 +234795,6 @@
 ::1 maltobrolly.com
 127.0.0.1 maltunfaithfulpredominant.com
 ::1 maltunfaithfulpredominant.com
-127.0.0.1 malupieng.com.br
-::1 malupieng.com.br
 127.0.0.1 malwaaliquot.com
 ::1 malwaaliquot.com
 127.0.0.1 malware-scan.com
@@ -242195,6 +242349,8 @@
 ::1 mcore.vcgame.cn
 127.0.0.1 mcoreads.com
 ::1 mcoreads.com
+127.0.0.1 mcpoewqoubdvs.space
+::1 mcpoewqoubdvs.space
 127.0.0.1 mcppsh.com
 ::1 mcppsh.com
 127.0.0.1 mcprofits.com
@@ -242339,8 +242495,6 @@
 ::1 mdfcrm.actonservice.com
 127.0.0.1 mdfhgzkechrdi.site
 ::1 mdfhgzkechrdi.site
-127.0.0.1 mdfsbn.com
-::1 mdfsbn.com
 127.0.0.1 mdfull.com
 ::1 mdfull.com
 127.0.0.1 mdgncqucctria.website
@@ -244241,8 +244395,6 @@
 ::1 meihua.adsame.com
 127.0.0.1 meiiistusnlyd.site
 ::1 meiiistusnlyd.site
-127.0.0.1 meijxqop.com
-::1 meijxqop.com
 127.0.0.1 meinauto.hdd-dienste.de
 ::1 meinauto.hdd-dienste.de
 127.0.0.1 meineserver.com
@@ -244257,8 +244409,6 @@
 ::1 meiro.io
 127.0.0.1 meirwmkeslfri.space
 ::1 meirwmkeslfri.space
-127.0.0.1 meishiba.com.cn
-::1 meishiba.com.cn
 127.0.0.1 meitissp.com
 ::1 meitissp.com
 127.0.0.1 meitubeauty.meitudata.com
@@ -247887,6 +248037,8 @@
 ::1 metrics.goalfinancial.net
 127.0.0.1 metrics.gobank.com
 ::1 metrics.gobank.com
+127.0.0.1 metrics.gocloudmaps.com
+::1 metrics.gocloudmaps.com
 127.0.0.1 metrics.goeducate.com
 ::1 metrics.goeducate.com
 127.0.0.1 metrics.gogrid.com
@@ -252525,8 +252677,6 @@
 ::1 mgyccfrshz.com
 127.0.0.1 mgzgmyzz.com
 ::1 mgzgmyzz.com
-127.0.0.1 mgzjin.cn
-::1 mgzjin.cn
 127.0.0.1 mgzjn.tommeetippee.com
 ::1 mgzjn.tommeetippee.com
 127.0.0.1 mh-miyoshi.jp
@@ -252789,6 +252939,8 @@
 ::1 miayarus.com
 127.0.0.1 mibd.org
 ::1 mibd.org
+127.0.0.1 miblljvhjgkch.site
+::1 miblljvhjgkch.site
 127.0.0.1 mibook-10006092.cos.myqcloud.com
 ::1 mibook-10006092.cos.myqcloud.com
 127.0.0.1 micasa.eventofaturandoalto.com
@@ -253159,6 +253311,8 @@
 ::1 millerthe.com
 127.0.0.1 milletplentifulcommentary.com
 ::1 milletplentifulcommentary.com
+127.0.0.1 milletscornifyflanker.cyou
+::1 milletscornifyflanker.cyou
 127.0.0.1 millhouses.com
 ::1 millhouses.com
 127.0.0.1 millimeber.com
@@ -253697,6 +253851,8 @@
 ::1 misslk.com
 127.0.0.1 missoper.com
 ::1 missoper.com
+127.0.0.1 missoutdune.click
+::1 missoutdune.click
 127.0.0.1 misst.mibiota.de
 ::1 misst.mibiota.de
 127.0.0.1 misstrends.com
@@ -254015,6 +254171,8 @@
 ::1 mjtzbkdmpbayx.online
 127.0.0.1 mju.p4fux4l5cow2lnh.cyou
 ::1 mju.p4fux4l5cow2lnh.cyou
+127.0.0.1 mjucj37g2f298h22mg7n9tx9vc.rest
+::1 mjucj37g2f298h22mg7n9tx9vc.rest
 127.0.0.1 mjursnb.com
 ::1 mjursnb.com
 127.0.0.1 mjurz.springandmulberry.com
@@ -254135,8 +254293,12 @@
 ::1 mkkdt.shopviia.com
 127.0.0.1 mkkfp.vematreeservice.com
 ::1 mkkfp.vematreeservice.com
+127.0.0.1 mkkntzlexpryr.online
+::1 mkkntzlexpryr.online
 127.0.0.1 mkktc.sparitual.com
 ::1 mkktc.sparitual.com
+127.0.0.1 mkkvewwatqfiz.online
+::1 mkkvewwatqfiz.online
 127.0.0.1 mkkvprwskq.com
 ::1 mkkvprwskq.com
 127.0.0.1 mklar.simplesugarsskincare.com
@@ -254705,8 +254867,6 @@
 ::1 mm.paizi.net
 127.0.0.1 mm.stacklok.com
 ::1 mm.stacklok.com
-127.0.0.1 mm.wxc.cc
-::1 mm.wxc.cc
 127.0.0.1 mm100.com
 ::1 mm100.com
 127.0.0.1 mm2027.oss-cn-hangzhou.aliyuncs.com
@@ -254725,6 +254885,8 @@
 ::1 mmarkhigh.actonservice.com
 127.0.0.1 mmarkt.oewabox.at
 ::1 mmarkt.oewabox.at
+127.0.0.1 mmawgksv3.com
+::1 mmawgksv3.com
 127.0.0.1 mmbswwebcbpwr.online
 ::1 mmbswwebcbpwr.online
 127.0.0.1 mmbtp.langehair.com
@@ -256137,6 +256299,8 @@
 ::1 monitor.rottne.com
 127.0.0.1 monitor.ssp.admobile.top
 ::1 monitor.ssp.admobile.top
+127.0.0.1 monitor.tapper.ai
+::1 monitor.tapper.ai
 127.0.0.1 monitor.teko.vn
 ::1 monitor.teko.vn
 127.0.0.1 monitor.uu.qq.com
@@ -256947,8 +257111,6 @@
 ::1 mp1sy1nri8.com
 127.0.0.1 mp2y3.sm20j.xyz
 ::1 mp2y3.sm20j.xyz
-127.0.0.1 mp3.haogeba.com
-::1 mp3.haogeba.com
 127.0.0.1 mp3pro.xyz
 ::1 mp3pro.xyz
 127.0.0.1 mp3red.cc
@@ -257241,6 +257403,8 @@
 ::1 mqmja.jdsports.com
 127.0.0.1 mqmxrucqismfp.site
 ::1 mqmxrucqismfp.site
+127.0.0.1 mqnkeznlllxck.site
+::1 mqnkeznlllxck.site
 127.0.0.1 mqnwlxinqnxeg.website
 ::1 mqnwlxinqnxeg.website
 127.0.0.1 mqo60hadqz.com
@@ -257615,8 +257779,6 @@
 ::1 mscoldness.com
 127.0.0.1 mscorkmjoxgwu.site
 ::1 mscorkmjoxgwu.site
-127.0.0.1 mscs.svaeuzh.cn
-::1 mscs.svaeuzh.cn
 127.0.0.1 msd.arenapixel.com.br
 ::1 msd.arenapixel.com.br
 127.0.0.1 msd.boutiqueconstrutora.app
@@ -257643,6 +257805,8 @@
 ::1 msdk.voiceads.cn
 127.0.0.1 msdkcoll.emarbox.com
 ::1 msdkcoll.emarbox.com
+127.0.0.1 msdnn.anondns.net
+::1 msdnn.anondns.net
 127.0.0.1 msdoj.com
 ::1 msdoj.com
 127.0.0.1 msdsd2.cn
@@ -258653,6 +258817,8 @@
 ::1 muledo.com
 127.0.0.1 mulesto.com
 ::1 mulesto.com
+127.0.0.1 mulgaknees.com
+::1 mulgaknees.com
 127.0.0.1 mulgmzzbvwqcl.space
 ::1 mulgmzzbvwqcl.space
 127.0.0.1 mulitauptoretitters.cyou
@@ -259017,8 +259183,6 @@
 ::1 muxc8wxhv.com
 127.0.0.1 muxing.city
 ::1 muxing.city
-127.0.0.1 muxingkj.com
-::1 muxingkj.com
 127.0.0.1 muxrpr.mrgreen.com
 ::1 muxrpr.mrgreen.com
 127.0.0.1 muxzipacympze.website
@@ -259301,8 +259465,6 @@
 ::1 mwozucdauekyx.site
 127.0.0.1 mwp.motowippe.de
 ::1 mwp.motowippe.de
-127.0.0.1 mwpbajfkkrozdtwazwzk.supabase.co
-::1 mwpbajfkkrozdtwazwzk.supabase.co
 127.0.0.1 mwqxkshueflnl.site
 ::1 mwqxkshueflnl.site
 127.0.0.1 mwrgi.com
@@ -260195,6 +260357,8 @@
 ::1 mymix.mixtelematics.com
 127.0.0.1 mymm.zichenit.com
 ::1 mymm.zichenit.com
+127.0.0.1 mynahsbumpoff.cyou
+::1 mynahsbumpoff.cyou
 127.0.0.1 mynahsterfez.shop
 ::1 mynahsterfez.shop
 127.0.0.1 mynavyfedral.org
@@ -260401,6 +260565,8 @@
 ::1 mythtracker.com
 127.0.0.1 mythusaptera.cfd
 ::1 mythusaptera.cfd
+127.0.0.1 mythweaver.net
+::1 mythweaver.net
 127.0.0.1 mytictac.com
 ::1 mytictac.com
 127.0.0.1 mytimerpro.com
@@ -260867,8 +261033,6 @@
 ::1 n6oouzftf9vpbwq7y2k9vex.rest
 127.0.0.1 n6pepvekwa.com
 ::1 n6pepvekwa.com
-127.0.0.1 n6pwo7whs2.com
-::1 n6pwo7whs2.com
 127.0.0.1 n6wxm.com
 ::1 n6wxm.com
 127.0.0.1 n6yr35j.wwg656c196lpz56zxogtbynxc.cyou
@@ -261071,6 +261235,8 @@
 ::1 naim.obs-solutions.fi
 127.0.0.1 nainagukpiwkm.site
 ::1 nainagukpiwkm.site
+127.0.0.1 naincornumesses.cyou
+::1 naincornumesses.cyou
 127.0.0.1 nainepidia.com
 ::1 nainepidia.com
 127.0.0.1 nairapp.com
@@ -261287,6 +261453,8 @@
 ::1 narc-dc.actonservice.com
 127.0.0.1 narcosefeuar.rest
 ::1 narcosefeuar.rest
+127.0.0.1 narduscutesyparelle.cfd
+::1 narduscutesyparelle.cfd
 127.0.0.1 narenrosrow.com
 ::1 narenrosrow.com
 127.0.0.1 narkalignevil.com
@@ -261717,6 +261885,8 @@
 ::1 naya.hightouchshop.com
 127.0.0.1 nayaritshows.cyou
 ::1 nayaritshows.cyou
+127.0.0.1 nayatowerinstallation.in.net
+::1 nayatowerinstallation.in.net
 127.0.0.1 nayeem.knsbizlab.com
 ::1 nayeem.knsbizlab.com
 127.0.0.1 naytev.com
@@ -262017,6 +262187,8 @@
 ::1 ncorzwalzpnbg.website
 127.0.0.1 ncpbz.macrostax.com
 ::1 ncpbz.macrostax.com
+127.0.0.1 ncpkptavyxpte.online
+::1 ncpkptavyxpte.online
 127.0.0.1 ncpnu.tyrexin.ch
 ::1 ncpnu.tyrexin.ch
 127.0.0.1 ncpt.nicolapesce.it
@@ -262545,6 +262717,8 @@
 ::1 nelo2-col.linecorp.com
 127.0.0.1 nelp-defender.pro
 ::1 nelp-defender.pro
+127.0.0.1 nelsonsbubby.com
+::1 nelsonsbubby.com
 127.0.0.1 nemansnlssphf.website
 ::1 nemansnlssphf.website
 127.0.0.1 nemeaowmeffis.online
@@ -262935,6 +263109,8 @@
 ::1 neszmely.eu
 127.0.0.1 net-filter.com
 ::1 net-filter.com
+127.0.0.1 net-killer.cameraddns.net
+::1 net-killer.cameraddns.net
 127.0.0.1 net-protector.com
 ::1 net-protector.com
 127.0.0.1 net-radar.com
@@ -263385,8 +263561,6 @@
 ::1 new.yokaunion.com
 127.0.0.1 new.zhuanquxian.com
 ::1 new.zhuanquxian.com
-127.0.0.1 new2.gdtot.sbs
-::1 new2.gdtot.sbs
 127.0.0.1 newad.ifeng.com
 ::1 newad.ifeng.com
 127.0.0.1 newads.bangbros.com
@@ -264157,6 +264331,8 @@
 ::1 nf.brunswickturf.co.uk
 127.0.0.1 nf1nknlw.mateforevents.com
 ::1 nf1nknlw.mateforevents.com
+127.0.0.1 nf4t7vpl7uo6f4.rest
+::1 nf4t7vpl7uo6f4.rest
 127.0.0.1 nf9gb6cfg4f5wy5vo.cfd
 ::1 nf9gb6cfg4f5wy5vo.cfd
 127.0.0.1 nfavgqdj.www.emlara.de
@@ -264257,6 +264433,8 @@
 ::1 nfnca.rufflebutts.com
 127.0.0.1 nfnpyqupajfmo.website
 ::1 nfnpyqupajfmo.website
+127.0.0.1 nfohuqcivpi.in
+::1 nfohuqcivpi.in
 127.0.0.1 nfptar.giordanoshop.com
 ::1 nfptar.giordanoshop.com
 127.0.0.1 nfpxrhlnxtbpx.space
@@ -264609,6 +264787,8 @@
 ::1 nhpeceqknhczi.space
 127.0.0.1 nhpwwd.cn
 ::1 nhpwwd.cn
+127.0.0.1 nhpxylfnkzcfg.website
+::1 nhpxylfnkzcfg.website
 127.0.0.1 nhqff.dolcevita.com
 ::1 nhqff.dolcevita.com
 127.0.0.1 nhqkbl.semilac.pl
@@ -265183,8 +265363,6 @@
 ::1 niwinn.com
 127.0.0.1 niwooghu.com
 ::1 niwooghu.com
-127.0.0.1 niwota.com
-::1 niwota.com
 127.0.0.1 niwrtodujaz.in
 ::1 niwrtodujaz.in
 127.0.0.1 nixagnyzswhct.online
@@ -265249,8 +265427,6 @@
 ::1 njgkzmkkapqjv.online
 127.0.0.1 njgxjzvgsrzfb.website
 ::1 njgxjzvgsrzfb.website
-127.0.0.1 njhlvz.icu
-::1 njhlvz.icu
 127.0.0.1 njhomnejxycer.space
 ::1 njhomnejxycer.space
 127.0.0.1 njhzd.fromourplace.com
@@ -265305,6 +265481,8 @@
 ::1 njs.reliancevalve.com
 127.0.0.1 njskjq.juicedbikes.com
 ::1 njskjq.juicedbikes.com
+127.0.0.1 njsnjsubmzoly.site
+::1 njsnjsubmzoly.site
 127.0.0.1 njtgf.libertypeptides.com
 ::1 njtgf.libertypeptides.com
 127.0.0.1 njtprv.xyz
@@ -265535,6 +265713,8 @@
 ::1 nldij.eatmezcla.com
 127.0.0.1 nldkmgjovzzxk.online
 ::1 nldkmgjovzzxk.online
+127.0.0.1 nldusdgdplxzv.space
+::1 nldusdgdplxzv.space
 127.0.0.1 nlerkltdcsznn.space
 ::1 nlerkltdcsznn.space
 127.0.0.1 nlf6.vente-unique.pl
@@ -265913,6 +266093,8 @@
 ::1 nmxefyqfkjemw.site
 127.0.0.1 nmxzdhybtiwga.online
 ::1 nmxzdhybtiwga.online
+127.0.0.1 nmyhrbizuxzmo.website
+::1 nmyhrbizuxzmo.website
 127.0.0.1 nn.andressuerte.com
 ::1 nn.andressuerte.com
 127.0.0.1 nn.bladimirbendice.com
@@ -266095,10 +266277,14 @@
 ::1 nobleaccentshell.com
 127.0.0.1 nobleazalea.com
 ::1 nobleazalea.com
+127.0.0.1 nobleblouse.com
+::1 nobleblouse.com
 127.0.0.1 noblecables.com
 ::1 noblecables.com
 127.0.0.1 noblefellow.com
 ::1 noblefellow.com
+127.0.0.1 nobleflash.com
+::1 nobleflash.com
 127.0.0.1 noblemangetawayeclipse.com
 ::1 noblemangetawayeclipse.com
 127.0.0.1 noblesnarrativepool.com
@@ -266129,6 +266315,8 @@
 ::1 nodals.io
 127.0.0.1 nodctzeikfjzt.online
 ::1 nodctzeikfjzt.online
+127.0.0.1 noddimomble.rest
+::1 noddimomble.rest
 127.0.0.1 node.azur-online.de
 ::1 node.azur-online.de
 127.0.0.1 node.bodegadigital.biz
@@ -266193,6 +266381,8 @@
 ::1 nofeu.com
 127.0.0.1 noflake-aggregator-http.narvar.com
 ::1 noflake-aggregator-http.narvar.com
+127.0.0.1 nofoejkencgbs.online
+::1 nofoejkencgbs.online
 127.0.0.1 nofotballshop.com
 ::1 nofotballshop.com
 127.0.0.1 nofreezingmac.space
@@ -266259,6 +266449,8 @@
 ::1 nol.yahoo.com
 127.0.0.1 nol7po.7tlzfijpvkq1vbcu4jqq44.cyou
 ::1 nol7po.7tlzfijpvkq1vbcu4jqq44.cyou
+127.0.0.1 noldephetae.rest
+::1 noldephetae.rest
 127.0.0.1 noldserver.skinlumy.com.br
 ::1 noldserver.skinlumy.com.br
 127.0.0.1 nolgueizkgcug.site
@@ -267809,6 +268001,8 @@
 ::1 nsy.hnzyfs.com
 127.0.0.1 nszcga.shoefm.co.kr
 ::1 nszcga.shoefm.co.kr
+127.0.0.1 nszmsmmzibuwe.space
+::1 nszmsmmzibuwe.space
 127.0.0.1 nszwt.mintrx.com
 ::1 nszwt.mintrx.com
 127.0.0.1 nt-stream-log.profilepassport.jp
@@ -267991,6 +268185,8 @@
 ::1 ntvpwpush.com
 127.0.0.1 ntvsw.com
 ::1 ntvsw.com
+127.0.0.1 ntvzisezaubmi.online
+::1 ntvzisezaubmi.online
 127.0.0.1 ntwjm27481xfj9ivutww.cfd
 ::1 ntwjm27481xfj9ivutww.cfd
 127.0.0.1 ntwkbc21.com
@@ -268239,8 +268435,6 @@
 ::1 nurodermashop-ss.checkoutera.com
 127.0.0.1 nurryfegsobb.cfd
 ::1 nurryfegsobb.cfd
-127.0.0.1 nurse-trader.conohawing.com
-::1 nurse-trader.conohawing.com
 127.0.0.1 nurse.fastaff.com
 ::1 nurse.fastaff.com
 127.0.0.1 nurse.luunascrubs.com
@@ -268351,6 +268545,8 @@
 ::1 nuzoqxlu.in
 127.0.0.1 nuzrkozxu.com
 ::1 nuzrkozxu.com
+127.0.0.1 nuzybrqglvfaf.site
+::1 nuzybrqglvfaf.site
 127.0.0.1 nv-ad.24hstatic.com
 ::1 nv-ad.24hstatic.com
 127.0.0.1 nv.5.p2l.info
@@ -268459,6 +268655,8 @@
 ::1 nvrentao8.com
 127.0.0.1 nvrmd.novaramedia.com
 ::1 nvrmd.novaramedia.com
+127.0.0.1 nvsfdxufbncbl.site
+::1 nvsfdxufbncbl.site
 127.0.0.1 nvsvlphrynhoq.website
 ::1 nvsvlphrynhoq.website
 127.0.0.1 nvtop.org
@@ -268533,6 +268731,8 @@
 ::1 nwhdrmll9l.com
 127.0.0.1 nwhentheautumn.com
 ::1 nwhentheautumn.com
+127.0.0.1 nwhlxcllcoapn.site
+::1 nwhlxcllcoapn.site
 127.0.0.1 nwholf.icu
 ::1 nwholf.icu
 127.0.0.1 nwiedbowafasz.online
@@ -269129,8 +269329,6 @@
 ::1 nzxepbrvqtmwn.online
 127.0.0.1 nzxsxn.98kk89.com
 ::1 nzxsxn.98kk89.com
-127.0.0.1 nzydzsw.com
-::1 nzydzsw.com
 127.0.0.1 nzymeedg.icu
 ::1 nzymeedg.icu
 127.0.0.1 nzzvvf.goldengoose.com
@@ -269987,6 +270185,8 @@
 ::1 obra.obramaster.pro
 127.0.0.1 obrazy.dlabiznesu.pracuj.pl
 ::1 obrazy.dlabiznesu.pracuj.pl
+127.0.0.1 obrchnpfwsbiz.website
+::1 obrchnpfwsbiz.website
 127.0.0.1 obrqts.hudforeclosed.com
 ::1 obrqts.hudforeclosed.com
 127.0.0.1 obrqupzkarrdx.site
@@ -270351,6 +270551,8 @@
 ::1 ocrhpbwqhmoxw.space
 127.0.0.1 ocrlmgqgqlfqt.store
 ::1 ocrlmgqgqlfqt.store
+127.0.0.1 ocs.ameriprise.com
+::1 ocs.ameriprise.com
 127.0.0.1 ocs.hagerty.com
 ::1 ocs.hagerty.com
 127.0.0.1 ocs.opodo.fr
@@ -270381,8 +270583,6 @@
 ::1 octo25.me
 127.0.0.1 octoatecopras.cyou
 ::1 octoatecopras.cyou
-127.0.0.1 octoberfp.eastus.cloudapp.azure.com
-::1 octoberfp.eastus.cloudapp.azure.com
 127.0.0.1 octomarket.com
 ::1 octomarket.com
 127.0.0.1 octonewjs.com
@@ -270815,8 +271015,6 @@
 ::1 ofbvuvopwojr.in
 127.0.0.1 ofcgcdcvk.com
 ::1 ofcgcdcvk.com
-127.0.0.1 ofd.meng-an.cn
-::1 ofd.meng-an.cn
 127.0.0.1 ofdajwabl.in
 ::1 ofdajwabl.in
 127.0.0.1 ofdb.fr
@@ -270991,6 +271189,8 @@
 ::1 officialvillage.pro
 127.0.0.1 offlapwolds.rest
 ::1 offlapwolds.rest
+127.0.0.1 offletbouton.cyou
+::1 offletbouton.cyou
 127.0.0.1 offletsoroche.life
 ::1 offletsoroche.life
 127.0.0.1 offline-adv.oray.com
@@ -271139,8 +271339,6 @@
 ::1 og-shopee9.com
 127.0.0.1 og.olgam.com
 ::1 og.olgam.com
-127.0.0.1 og.zyzjpx.cn
-::1 og.zyzjpx.cn
 127.0.0.1 og2ebeuxa.com
 ::1 og2ebeuxa.com
 127.0.0.1 og7231kq7.com
@@ -271733,6 +271931,8 @@
 ::1 oj2q8.montecarlosbm.book-secure.com
 127.0.0.1 oj95rctd5.com
 ::1 oj95rctd5.com
+127.0.0.1 ojang.pe.kr
+::1 ojang.pe.kr
 127.0.0.1 ojaoaqtmzkyqm.website
 ::1 ojaoaqtmzkyqm.website
 127.0.0.1 ojbkmcsdx.xyz
@@ -271775,6 +271975,8 @@
 ::1 ojj258.com
 127.0.0.1 ojklhghuj.nordicoil.fi
 ::1 ojklhghuj.nordicoil.fi
+127.0.0.1 ojkrmeocm.in
+::1 ojkrmeocm.in
 127.0.0.1 ojlkimed.vip
 ::1 ojlkimed.vip
 127.0.0.1 ojlsxt.pigment.co.kr
@@ -272029,6 +272231,8 @@
 ::1 okq2b5zjft.com
 127.0.0.1 okqefbozkgqvd.website
 ::1 okqefbozkgqvd.website
+127.0.0.1 okqeqtfitsfpj.website
+::1 okqeqtfitsfpj.website
 127.0.0.1 okqmc.bloomnu.com
 ::1 okqmc.bloomnu.com
 127.0.0.1 okqqix.karitoke.jp
@@ -273757,6 +273961,8 @@
 ::1 onklcuvcu.in
 127.0.0.1 onlayusages.com
 ::1 onlayusages.com
+127.0.0.1 onlbj963woqc15t.rest
+::1 onlbj963woqc15t.rest
 127.0.0.1 onlidex.com
 ::1 onlidex.com
 127.0.0.1 onlinadverts.com
@@ -274549,6 +274755,8 @@
 ::1 operaryazha.com
 127.0.0.1 operaserver.com
 ::1 operaserver.com
+127.0.0.1 operasfunned.rest
+::1 operasfunned.rest
 127.0.0.1 operated501.com
 ::1 operated501.com
 127.0.0.1 operateturfculprit.com
@@ -275057,6 +275265,8 @@
 ::1 oqncedhjskaak.website
 127.0.0.1 oqnmh.cheesebros.com
 ::1 oqnmh.cheesebros.com
+127.0.0.1 oqornfpbejosy.online
+::1 oqornfpbejosy.online
 127.0.0.1 oqpelffjccmjf.space
 ::1 oqpelffjccmjf.space
 127.0.0.1 oqpgq.top
@@ -275209,6 +275419,8 @@
 ::1 orbit.moonpig.com
 127.0.0.1 orbitcarrot.com
 ::1 orbitcarrot.com
+127.0.0.1 orbitcowbind.com
+::1 orbitcowbind.com
 127.0.0.1 orblikegermy.cyou
 ::1 orblikegermy.cyou
 127.0.0.1 orbmatchingenough.com
@@ -276375,8 +276587,6 @@
 ::1 ouiiadyzaieqx.space
 127.0.0.1 ouijarapper.com
 ::1 ouijarapper.com
-127.0.0.1 ouiokaq.top
-::1 ouiokaq.top
 127.0.0.1 ouiwfrtqcwjeu.online
 ::1 ouiwfrtqcwjeu.online
 127.0.0.1 oujudpodmnumr.space
@@ -276693,6 +276903,8 @@
 ::1 ouukl.nuimagemedical.com
 127.0.0.1 ouvdxwuhsycyc.online
 ::1 ouvdxwuhsycyc.online
+127.0.0.1 ouverteseeings.com
+::1 ouverteseeings.com
 127.0.0.1 ouvimymvxqhkp.site
 ::1 ouvimymvxqhkp.site
 127.0.0.1 ouviqwzxkkejz.website
@@ -276929,6 +277141,8 @@
 ::1 owbhiwlzojmpx.website
 127.0.0.1 owbltnxzgxq.com
 ::1 owbltnxzgxq.com
+127.0.0.1 owcblfqixcufl.website
+::1 owcblfqixcufl.website
 127.0.0.1 owczrv.notebooksbilliger.de
 ::1 owczrv.notebooksbilliger.de
 127.0.0.1 owdkghznkkocb.online
@@ -276947,6 +277161,8 @@
 ::1 owemementobenshi.cfd
 127.0.0.1 owen.prolitteris.ch
 ::1 owen.prolitteris.ch
+127.0.0.1 owenistgaiassa.rest
+::1 owenistgaiassa.rest
 127.0.0.1 oweqehfrmrlfm.space
 ::1 oweqehfrmrlfm.space
 127.0.0.1 owfijkhomxdfo.space
@@ -277261,6 +277477,8 @@
 ::1 oxyopytidings.com
 127.0.0.1 oxysijnvkoujm.space
 ::1 oxysijnvkoujm.space
+127.0.0.1 oxysomeramps.cyou
+::1 oxysomeramps.cyou
 127.0.0.1 oxystc.com
 ::1 oxystc.com
 127.0.0.1 oxzmasxuadysh.space
@@ -277845,8 +278063,6 @@
 ::1 p.vq6nsu.cn
 127.0.0.1 p.wasenderb2b.com.br
 ::1 p.wasenderb2b.com.br
-127.0.0.1 p.wktfkj.com
-::1 p.wktfkj.com
 127.0.0.1 p.wren.co
 ::1 p.wren.co
 127.0.0.1 p.www.viertaxa.com
@@ -278215,6 +278431,8 @@
 ::1 p8.95558000.com
 127.0.0.1 p8u.hinet.net
 ::1 p8u.hinet.net
+127.0.0.1 p8v8ww8rs.com
+::1 p8v8ww8rs.com
 127.0.0.1 p8ydfra.lvditoys.com
 ::1 p8ydfra.lvditoys.com
 127.0.0.1 p9-ad-sign.byteimg.com
@@ -279107,6 +279325,8 @@
 ::1 palletown.asceperformance.com
 127.0.0.1 palletsactian.com
 ::1 palletsactian.com
+127.0.0.1 pallingwiddergypsied.cyou
+::1 pallingwiddergypsied.cyou
 127.0.0.1 pallorsmitefungus.com
 ::1 pallorsmitefungus.com
 127.0.0.1 palm-ad.cn
@@ -279197,6 +279417,8 @@
 ::1 panda.teraskolmio.fi
 127.0.0.1 panda.unpublished.app
 ::1 panda.unpublished.app
+127.0.0.1 pandect.es
+::1 pandect.es
 127.0.0.1 pandieslekach.cyou
 ::1 pandieslekach.cyou
 127.0.0.1 pandzee.com
@@ -279351,6 +279573,8 @@
 ::1 pap.qualityunit.com
 127.0.0.1 papageienseite.de
 ::1 papageienseite.de
+127.0.0.1 papaiopappose.click
+::1 papaiopappose.click
 127.0.0.1 papaljacked.com
 ::1 papaljacked.com
 127.0.0.1 papamug.com
@@ -282023,6 +282247,8 @@
 ::1 pdown.stat.360safe.com
 127.0.0.1 pdpbddvtsb.com
 ::1 pdpbddvtsb.com
+127.0.0.1 pdpcghhoxhvns.site
+::1 pdpcghhoxhvns.site
 127.0.0.1 pdprocessosage.cyou
 ::1 pdprocessosage.cyou
 127.0.0.1 pdptebicpdmry.online
@@ -282453,6 +282679,8 @@
 ::1 pen.pendoring.co.za
 127.0.0.1 penancesealike.cyou
 ::1 penancesealike.cyou
+127.0.0.1 penbuzz.com
+::1 penbuzz.com
 127.0.0.1 pencillacklesslackless.com
 ::1 pencillacklesslackless.com
 127.0.0.1 pencilsprout.com
@@ -282817,6 +283045,8 @@
 ::1 permissioncoma.com
 127.0.0.1 permittedcenterrevolve.com
 ::1 permittedcenterrevolve.com
+127.0.0.1 permutation63.com
+::1 permutation63.com
 127.0.0.1 permutive.app
 ::1 permutive.app
 127.0.0.1 permutive.com
@@ -283005,6 +283235,8 @@
 ::1 petpgn.artisanparfumeur.com
 127.0.0.1 petra.nic.gov.jo
 ::1 petra.nic.gov.jo
+127.0.0.1 petriegourds.cfd
+::1 petriegourds.cfd
 127.0.0.1 petrierehaul.com
 ::1 petrierehaul.com
 127.0.0.1 petrolgraphcredibility.com
@@ -283135,6 +283367,8 @@
 ::1 pfedhnufaills.site
 127.0.0.1 pfepfe.cc
 ::1 pfepfe.cc
+127.0.0.1 pffbvnlvgcxwi.com
+::1 pffbvnlvgcxwi.com
 127.0.0.1 pffmpgvrc.com
 ::1 pffmpgvrc.com
 127.0.0.1 pfftbare.com
@@ -283385,6 +283619,8 @@
 ::1 pgshkzyqxqjjb.online
 127.0.0.1 pgsivjmpdmjpu.online
 ::1 pgsivjmpdmjpu.online
+127.0.0.1 pgsjrrnudiige.online
+::1 pgsjrrnudiige.online
 127.0.0.1 pgsoloddwczpn.online
 ::1 pgsoloddwczpn.online
 127.0.0.1 pgssl.com
@@ -284457,6 +284693,8 @@
 ::1 pilau.oddo-bhf.com
 127.0.0.1 pilausamotion.com
 ::1 pilausamotion.com
+127.0.0.1 pilauthomistyapocks.cfd
+::1 pilauthomistyapocks.cfd
 127.0.0.1 pilawscrewy.cfd
 ::1 pilawscrewy.cfd
 127.0.0.1 pileevery.com
@@ -284549,8 +284787,6 @@
 ::1 pimqyurkdhekj.website
 127.0.0.1 pin.hpplay.cn
 ::1 pin.hpplay.cn
-127.0.0.1 pincai.com
-::1 pincai.com
 127.0.0.1 pincers55.com
 ::1 pincers55.com
 127.0.0.1 pincerscuffy.com
@@ -284731,6 +284967,8 @@
 ::1 pinusrimbase.cfd
 127.0.0.1 pinvf.australianopaldirect.com
 ::1 pinvf.australianopaldirect.com
+127.0.0.1 pinyltabled.rest
+::1 pinyltabled.rest
 127.0.0.1 pinzhitmall.com
 ::1 pinzhitmall.com
 127.0.0.1 pio.alldent-zahnzentrum-bochum.de
@@ -284945,6 +285183,8 @@
 ::1 pitpitharbi.cfd
 127.0.0.1 pitpropsizygia.com
 ::1 pitpropsizygia.com
+127.0.0.1 pitrisfinnack.rest
+::1 pitrisfinnack.rest
 127.0.0.1 pitsensation.com
 ::1 pitsensation.com
 127.0.0.1 pittaking.openapp.link
@@ -285543,8 +285783,6 @@
 ::1 pjauhyjfuubqd.site
 127.0.0.1 pjbncv.ode.co.kr
 ::1 pjbncv.ode.co.kr
-127.0.0.1 pjcn.org
-::1 pjcn.org
 127.0.0.1 pjcummfj.svenskhandel.se
 ::1 pjcummfj.svenskhandel.se
 127.0.0.1 pjcvnamenr.com
@@ -285579,6 +285817,8 @@
 ::1 pjhwhjnhmyqsm.online
 127.0.0.1 pjiec.rejeanne-underwear.com
 ::1 pjiec.rejeanne-underwear.com
+127.0.0.1 pjiqxloavgohn.online
+::1 pjiqxloavgohn.online
 127.0.0.1 pjisahjzjzcqe.space
 ::1 pjisahjzjzcqe.space
 127.0.0.1 pjkfjz.juken-net.com
@@ -285703,6 +285943,8 @@
 ::1 pkexgxjqtnjim.online
 127.0.0.1 pkfgxpgftniet.online
 ::1 pkfgxpgftniet.online
+127.0.0.1 pkfrlllofjhhx.site
+::1 pkfrlllofjhhx.site
 127.0.0.1 pkfvfrnzcposg.online
 ::1 pkfvfrnzcposg.online
 127.0.0.1 pkg.balluff.com
@@ -286009,8 +286251,6 @@
 ::1 pl108258.puserving.com
 127.0.0.1 pl14369502.puserving.com
 ::1 pl14369502.puserving.com
-127.0.0.1 pl520.com
-::1 pl520.com
 127.0.0.1 pl53l7tyw.com
 ::1 pl53l7tyw.com
 127.0.0.1 pl7ncaj0b.com
@@ -286761,6 +287001,8 @@
 ::1 pleasantmelon.pro
 127.0.0.1 pleasantocean.com
 ::1 pleasantocean.com
+127.0.0.1 pleasantpony.com
+::1 pleasantpony.com
 127.0.0.1 pleasantpump.com
 ::1 pleasantpump.com
 127.0.0.1 pleasanttulip.com
@@ -288041,8 +288283,6 @@
 ::1 pop.unitedgate.co.jp
 127.0.0.1 pop.uusee.com
 ::1 pop.uusee.com
-127.0.0.1 pop.wioau.com
-::1 pop.wioau.com
 127.0.0.1 pop3.carte-gr.total.fr
 ::1 pop3.carte-gr.total.fr
 127.0.0.1 pop3.fuxids.com
@@ -288471,6 +288711,8 @@
 ::1 possiblepencil.com
 127.0.0.1 posst.co
 ::1 posst.co
+127.0.0.1 post-49.com
+::1 post-49.com
 127.0.0.1 post-canada-delivery2023.com
 ::1 post-canada-delivery2023.com
 127.0.0.1 post-canada-reschedule2024.com
@@ -288621,6 +288863,8 @@
 ::1 potwm.com
 127.0.0.1 poucersignal.cyou
 ::1 poucersignal.cyou
+127.0.0.1 pouchykappe.com
+::1 pouchykappe.com
 127.0.0.1 poudretsodomy.com
 ::1 poudretsodomy.com
 127.0.0.1 pouffescalaber.rest
@@ -288841,6 +289085,8 @@
 ::1 ppiel.kodakdigitizing.com
 127.0.0.1 ppit.proplugin.com
 ::1 ppit.proplugin.com
+127.0.0.1 ppjobbxklviya.site
+::1 ppjobbxklviya.site
 127.0.0.1 ppkafjqvlvawu.space
 ::1 ppkafjqvlvawu.space
 127.0.0.1 ppkqepbqkfudo.site
@@ -289681,8 +289927,6 @@
 ::1 preponderantexcited.com
 127.0.0.1 prepositioncamouflage.com
 ::1 prepositioncamouflage.com
-127.0.0.1 prepstarcenter.com
-::1 prepstarcenter.com
 127.0.0.1 prepupauncurse.qpon
 ::1 prepupauncurse.qpon
 127.0.0.1 preq.ems-ambulance.com
@@ -289697,6 +289941,8 @@
 ::1 presage.io
 127.0.0.1 presaidbrittcopper.cfd
 ::1 presaidbrittcopper.cfd
+127.0.0.1 presale-friday.info
+::1 presale-friday.info
 127.0.0.1 prescription-drugs.easy-find.net
 ::1 prescription-drugs.easy-find.net
 127.0.0.1 prescription-drugs.shengen.ru
@@ -290429,6 +290675,8 @@
 ::1 prkvlr.camper.com
 127.0.0.1 prl.adasgxsp.cc
 ::1 prl.adasgxsp.cc
+127.0.0.1 prldklidtmvsg.website
+::1 prldklidtmvsg.website
 127.0.0.1 prlik.site
 ::1 prlik.site
 127.0.0.1 prlioxb.cn
@@ -291807,6 +292055,8 @@
 ::1 pryingapollobemba.cfd
 127.0.0.1 prymwelsedigd.online
 ::1 prymwelsedigd.online
+127.0.0.1 prytheeelong.click
+::1 prytheeelong.click
 127.0.0.1 prztkbkycbtgc.online
 ::1 prztkbkycbtgc.online
 127.0.0.1 przucu.elkjop.no
@@ -291953,6 +292203,8 @@
 ::1 psorias.atspace.com
 127.0.0.1 psoroumukr.com
 ::1 psoroumukr.com
+127.0.0.1 psovieagility.com
+::1 psovieagility.com
 127.0.0.1 psozyhotho.pro
 ::1 psozyhotho.pro
 127.0.0.1 pspagn.botb.com
@@ -292057,6 +292309,8 @@
 ::1 psxlkwmzitocq.site
 127.0.0.1 psxsjo.carrano.com.br
 ::1 psxsjo.carrano.com.br
+127.0.0.1 psxxeilpxjaky.space
+::1 psxxeilpxjaky.space
 127.0.0.1 psxzadkhsaevp.space
 ::1 psxzadkhsaevp.space
 127.0.0.1 psychedelicarithmetic.com
@@ -293135,8 +293389,12 @@
 ::1 puluk.drinkmagicdose.com
 127.0.0.1 pulverizedangle.com
 ::1 pulverizedangle.com
+127.0.0.1 pulyczmkwzfwg.space
+::1 pulyczmkwzfwg.space
 127.0.0.1 pulyxlgvrlqco.space
 ::1 pulyxlgvrlqco.space
+127.0.0.1 pulzoclipcrxz.space
+::1 pulzoclipcrxz.space
 127.0.0.1 puma-api.iqiyi.com
 ::1 puma-api.iqiyi.com
 127.0.0.1 puma.api.iqiyi.com
@@ -293173,8 +293431,6 @@
 ::1 punchbox.org
 127.0.0.1 puncherr.com
 ::1 puncherr.com
-127.0.0.1 punchonsol.top
-::1 punchonsol.top
 127.0.0.1 punchpantherwhip.com
 ::1 punchpantherwhip.com
 127.0.0.1 punctualbut.com
@@ -293873,6 +294129,8 @@
 ::1 pv7ezc6as.com
 127.0.0.1 pv848vdcv.com
 ::1 pv848vdcv.com
+127.0.0.1 pv8q423j2r97hnl2ntu6q2jlvc.cfd
+::1 pv8q423j2r97hnl2ntu6q2jlvc.cfd
 127.0.0.1 pvaal.freezbone.com
 ::1 pvaal.freezbone.com
 127.0.0.1 pvajlmhjjq.xyz
@@ -294361,8 +294619,6 @@
 ::1 pxwugnasuvxl.com
 127.0.0.1 pxwwygyc799gj5i5fykgq.cfd
 ::1 pxwwygyc799gj5i5fykgq.cfd
-127.0.0.1 pxx.tnklrs.cn
-::1 pxx.tnklrs.cn
 127.0.0.1 pxxhbz.apamanshop.com
 ::1 pxxhbz.apamanshop.com
 127.0.0.1 py.da.mgtv.com
@@ -294965,6 +295221,8 @@
 ::1 qamnyl.bever.nl
 127.0.0.1 qamrajywditki.online
 ::1 qamrajywditki.online
+127.0.0.1 qamrhjeeaacwp.online
+::1 qamrhjeeaacwp.online
 127.0.0.1 qamurtajzovce.site
 ::1 qamurtajzovce.site
 127.0.0.1 qanbzrgbcafeo.online
@@ -295075,6 +295333,8 @@
 ::1 qbiapxkofrlix.online
 127.0.0.1 qbiavgzkhyqji.space
 ::1 qbiavgzkhyqji.space
+127.0.0.1 qbicp2n4d4.com
+::1 qbicp2n4d4.com
 127.0.0.1 qbipmmfyscior.site
 ::1 qbipmmfyscior.site
 127.0.0.1 qbittorrent.com
@@ -296123,8 +296383,6 @@
 ::1 qicponpbnzrfr.site
 127.0.0.1 qidianad.com
 ::1 qidianad.com
-127.0.0.1 qidou.com
-::1 qidou.com
 127.0.0.1 qidrawowm.in
 ::1 qidrawowm.in
 127.0.0.1 qids.xyz
@@ -296263,6 +296521,8 @@
 ::1 qixipi.kathykuohome.com
 127.0.0.1 qixledkawgizq.space
 ::1 qixledkawgizq.space
+127.0.0.1 qixw9yf7wy.com
+::1 qixw9yf7wy.com
 127.0.0.1 qiydigatu.com
 ::1 qiydigatu.com
 127.0.0.1 qiye11.ejunshi.net
@@ -296353,6 +296613,8 @@
 ::1 qjlho.giairl.com
 127.0.0.1 qjlkjd.studio.co.uk
 ::1 qjlkjd.studio.co.uk
+127.0.0.1 qjmjwodwmervd.website
+::1 qjmjwodwmervd.website
 127.0.0.1 qjmsmj.invia.cz
 ::1 qjmsmj.invia.cz
 127.0.0.1 qjnbocndpuupl.site
@@ -296405,6 +296667,8 @@
 ::1 qjxotsmkitqdt.site
 127.0.0.1 qjxys.cn
 ::1 qjxys.cn
+127.0.0.1 qjzeasrusnday.website
+::1 qjzeasrusnday.website
 127.0.0.1 qjznxy.perfectdraft.com
 ::1 qjznxy.perfectdraft.com
 127.0.0.1 qjzrfhuri.com
@@ -296543,6 +296807,8 @@
 ::1 qlabusjdmgoif.site
 127.0.0.1 qlash.in
 ::1 qlash.in
+127.0.0.1 qlbhirrcdfrjn.website
+::1 qlbhirrcdfrjn.website
 127.0.0.1 qlcbxdnymc.com
 ::1 qlcbxdnymc.com
 127.0.0.1 qlcmnszrrzdsp.website
@@ -296651,6 +296917,8 @@
 ::1 qlvls.perfectlensworld.com
 127.0.0.1 qlvobmtnqrocw.online
 ::1 qlvobmtnqrocw.online
+127.0.0.1 qlwyflpjlqbpa.site
+::1 qlwyflpjlqbpa.site
 127.0.0.1 qlwzyqlwowzpu.online
 ::1 qlwzyqlwowzpu.online
 127.0.0.1 qlyvinhfifdwv.site
@@ -297183,6 +297451,8 @@
 ::1 qpwoei2.com
 127.0.0.1 qpwvcc.wedding.mynavi.jp
 ::1 qpwvcc.wedding.mynavi.jp
+127.0.0.1 qpxikgdxegugw.site
+::1 qpxikgdxegugw.site
 127.0.0.1 qpxjkjdazqmhc.online
 ::1 qpxjkjdazqmhc.online
 127.0.0.1 qpzlrn.obio.ro
@@ -297337,6 +297607,8 @@
 ::1 qqqbvlafzdqwr.space
 127.0.0.1 qqqfrcxyeecpp.space
 ::1 qqqfrcxyeecpp.space
+127.0.0.1 qqqwww2222222.tos-cn-shanghai.volces.com
+::1 qqqwww2222222.tos-cn-shanghai.volces.com
 127.0.0.1 qqqwww987.site
 ::1 qqqwww987.site
 127.0.0.1 qqqwww987.space
@@ -297511,6 +297783,8 @@
 ::1 qrmfmgsagyono.online
 127.0.0.1 qrmozsc.icu
 ::1 qrmozsc.icu
+127.0.0.1 qrmzxgkbtetaa.online
+::1 qrmzxgkbtetaa.online
 127.0.0.1 qrnjezhqzokqz.website
 ::1 qrnjezhqzokqz.website
 127.0.0.1 qrnzi.solawave.co
@@ -297703,6 +297977,8 @@
 ::1 qsicrqoimhnzn.online
 127.0.0.1 qsifmdjtagkcn.site
 ::1 qsifmdjtagkcn.site
+127.0.0.1 qsioelomfedtd.website
+::1 qsioelomfedtd.website
 127.0.0.1 qsiwng.com
 ::1 qsiwng.com
 127.0.0.1 qsixcaxkudcdk.online
@@ -297937,6 +298213,8 @@
 ::1 quadrant59.com
 127.0.0.1 quadros.casaamarilo.com.br
 ::1 quadros.casaamarilo.com.br
+127.0.0.1 quadrsnrrtyvp.space
+::1 quadrsnrrtyvp.space
 127.0.0.1 quaffedpigpens.com
 ::1 quaffedpigpens.com
 127.0.0.1 quaffspap.cfd
@@ -298767,6 +299045,10 @@
 ::1 qwpinzanwoakq.space
 127.0.0.1 qwpusvbfqahfy.site
 ::1 qwpusvbfqahfy.site
+127.0.0.1 qwrajdbqlhxhe.site
+::1 qwrajdbqlhxhe.site
+127.0.0.1 qwrkyertcfbvl.website
+::1 qwrkyertcfbvl.website
 127.0.0.1 qwrnkpow.com
 ::1 qwrnkpow.com
 127.0.0.1 qwsbegovo.top
@@ -298787,6 +299069,8 @@
 ::1 qwubjdcxzwwpw.site
 127.0.0.1 qwuylnl.com
 ::1 qwuylnl.com
+127.0.0.1 qwvcsbkbuglvz.website
+::1 qwvcsbkbuglvz.website
 127.0.0.1 qwvcwefqcijv.com
 ::1 qwvcwefqcijv.com
 127.0.0.1 qwvhatqjlfbmp.online
@@ -298825,8 +299109,6 @@
 ::1 qxauwo.sportisimo.ro
 127.0.0.1 qxawczrzwjrfg.space
 ::1 qxawczrzwjrfg.space
-127.0.0.1 qxaz2xcw.com
-::1 qxaz2xcw.com
 127.0.0.1 qxbkmxojrqwkb.online
 ::1 qxbkmxojrqwkb.online
 127.0.0.1 qxbpi331k.com
@@ -298969,8 +299251,8 @@
 ::1 qynyxhaopesox.site
 127.0.0.1 qyogcr.amscope.com
 ::1 qyogcr.amscope.com
-127.0.0.1 qyp.hyperseqk.icu
-::1 qyp.hyperseqk.icu
+127.0.0.1 qyogfjwclykqm.online
+::1 qyogfjwclykqm.online
 127.0.0.1 qypaizhuo.com
 ::1 qypaizhuo.com
 127.0.0.1 qypgnzjkoawpe.online
@@ -299061,6 +299343,8 @@
 ::1 qzdsycgjsiakb.site
 127.0.0.1 qzeavzrfaoqn.com
 ::1 qzeavzrfaoqn.com
+127.0.0.1 qzexistkupifp.website
+::1 qzexistkupifp.website
 127.0.0.1 qzfrzp.bewooden.cz
 ::1 qzfrzp.bewooden.cz
 127.0.0.1 qzfxcf.coastal.com
@@ -299121,6 +299405,8 @@
 ::1 qzsggxxjeddwj.site
 127.0.0.1 qzsnbe.lampara.es
 ::1 qzsnbe.lampara.es
+127.0.0.1 qzssqgtjrjmvu.website
+::1 qzssqgtjrjmvu.website
 127.0.0.1 qzthc.vayasleep.com
 ::1 qzthc.vayasleep.com
 127.0.0.1 qztlybprmppqv.online
@@ -299473,8 +299759,6 @@
 ::1 r5.ritikajoshi.com
 127.0.0.1 r5.romeflirt.com
 ::1 r5.romeflirt.com
-127.0.0.1 r528e.cn
-::1 r528e.cn
 127.0.0.1 r541.houstonchronicle.com
 ::1 r541.houstonchronicle.com
 127.0.0.1 r566.timescall.com
@@ -299941,6 +300225,8 @@
 ::1 rakeagerosel.com
 127.0.0.1 rakefulseorita.cfd
 ::1 rakefulseorita.cfd
+127.0.0.1 rakegrossopterins.cyou
+::1 rakegrossopterins.cyou
 127.0.0.1 rakib.deshimart.online
 ::1 rakib.deshimart.online
 127.0.0.1 rakib.rozafragrance.com
@@ -300587,8 +300873,6 @@
 ::1 rbvud.eatgarbanzo.com
 127.0.0.1 rbwhz.bareperformancenutrition.com
 ::1 rbwhz.bareperformancenutrition.com
-127.0.0.1 rbxhub.pro
-::1 rbxhub.pro
 127.0.0.1 rbzwxevjjkjjc.site
 ::1 rbzwxevjjkjjc.site
 127.0.0.1 rc-au.imrworldwide.com
@@ -301395,6 +301679,8 @@
 ::1 rebopsmurly.com
 127.0.0.1 rebotepierre.com
 ::1 rebotepierre.com
+127.0.0.1 rebounddices.com
+::1 rebounddices.com
 127.0.0.1 rebsoljuhmrdy.com
 ::1 rebsoljuhmrdy.com
 127.0.0.1 rebudpotboy.cyou
@@ -301961,8 +302247,6 @@
 ::1 redmillgroup.com
 127.0.0.1 redmine.tbepc.com
 ::1 redmine.tbepc.com
-127.0.0.1 redmx.cn
-::1 redmx.cn
 127.0.0.1 redonetype.com
 ::1 redonetype.com
 127.0.0.1 redpaper-10006092.cos.myqcloud.com
@@ -302955,8 +303239,6 @@
 ::1 remaxmetro369.myre.io
 127.0.0.1 remedyy46.com
 ::1 remedyy46.com
-127.0.0.1 remehealth.net
-::1 remehealth.net
 127.0.0.1 remekcikkek.com
 ::1 remekcikkek.com
 127.0.0.1 rememberdiscussion.com
@@ -303051,6 +303333,8 @@
 ::1 rencontreavenue.com
 127.0.0.1 rendedcayuse.com
 ::1 rendedcayuse.com
+127.0.0.1 render-96.com
+::1 render-96.com
 127.0.0.1 renderbetter.net
 ::1 renderbetter.net
 127.0.0.1 rendersackman.qpon
@@ -305007,8 +305291,6 @@
 ::1 rgzrys.hangikredi.com
 127.0.0.1 rgzxscibgg.com
 ::1 rgzxscibgg.com
-127.0.0.1 rgzz3rs.icu
-::1 rgzz3rs.icu
 127.0.0.1 rh.adp.ca
 ::1 rh.adp.ca
 127.0.0.1 rh.code.jjyx.com
@@ -305613,6 +305895,8 @@
 ::1 riqunamcnaqaz.online
 127.0.0.1 rirki.com
 ::1 rirki.com
+127.0.0.1 rirrvdesdjafh.online
+::1 rirrvdesdjafh.online
 127.0.0.1 rirrydpcnfxvj.website
 ::1 rirrydpcnfxvj.website
 127.0.0.1 risam.risamfashion.com
@@ -305657,6 +305941,8 @@
 ::1 riskexcel.com
 127.0.0.1 riskpoc.trip.com
 ::1 riskpoc.trip.com
+127.0.0.1 risqugirsh.com
+::1 risqugirsh.com
 127.0.0.1 rissolejugged.rest
 ::1 rissolejugged.rest
 127.0.0.1 ritfbtbqnmvxw.space
@@ -305889,6 +306175,8 @@
 ::1 rkfttejbisaww.online
 127.0.0.1 rkgwzfwjgk.com
 ::1 rkgwzfwjgk.com
+127.0.0.1 rkgyuieapubhp.site
+::1 rkgyuieapubhp.site
 127.0.0.1 rkgzpyhholgnl.online
 ::1 rkgzpyhholgnl.online
 127.0.0.1 rkhddfalgwcmr.online
@@ -306449,6 +306737,8 @@
 ::1 rnzisffvgfmjq.online
 127.0.0.1 ro-go.experian.com
 ::1 ro-go.experian.com
+127.0.0.1 ro-shade.lol
+::1 ro-shade.lol
 127.0.0.1 ro.rogueraw.com.au
 ::1 ro.rogueraw.com.au
 127.0.0.1 ro.rogueroyalty.com.au
@@ -306547,6 +306837,8 @@
 ::1 robinmooreband.com
 127.0.0.1 robinorchid.com
 ::1 robinorchid.com
+127.0.0.1 roblox-executr.com
+::1 roblox-executr.com
 127.0.0.1 roboinside.me
 ::1 roboinside.me
 127.0.0.1 robotbagpipe.com
@@ -307255,6 +307547,8 @@
 ::1 royalcactus.com
 127.0.0.1 royalcount.de
 ::1 royalcount.de
+127.0.0.1 royaldecorhome.store
+::1 royaldecorhome.store
 127.0.0.1 royalespring.com
 ::1 royalespring.com
 127.0.0.1 royalhedgies.com
@@ -307541,6 +307835,8 @@
 ::1 rqkswuggaymyt.site
 127.0.0.1 rqlezwobrltdu.online
 ::1 rqlezwobrltdu.online
+127.0.0.1 rqlimwprbnyah.website
+::1 rqlimwprbnyah.website
 127.0.0.1 rqlvvvpmmbexb.online
 ::1 rqlvvvpmmbexb.online
 127.0.0.1 rqmgessslopfy.online
@@ -309703,6 +309999,8 @@
 ::1 ru.rottne.com
 127.0.0.1 ru4.com
 ::1 ru4.com
+127.0.0.1 ru4w1dq.com
+::1 ru4w1dq.com
 127.0.0.1 rua50s4es8.com
 ::1 rua50s4es8.com
 127.0.0.1 ruamupr.com
@@ -310031,12 +310329,16 @@
 ::1 runelite.ch
 127.0.0.1 runelitepluginhub.net
 ::1 runelitepluginhub.net
+127.0.0.1 runeliteplus.net
+::1 runeliteplus.net
 127.0.0.1 runerskyfte.cyou
 ::1 runerskyfte.cyou
 127.0.0.1 runetki.co
 ::1 runetki.co
 127.0.0.1 runetki.com
 ::1 runetki.com
+127.0.0.1 runewild.org
+::1 runewild.org
 127.0.0.1 rungbeacon.com
 ::1 rungbeacon.com
 127.0.0.1 rungthanage.com
@@ -310759,8 +311061,6 @@
 ::1 ryytqnbvuclhd.com
 127.0.0.1 rz0f7uxv9.com
 ::1 rz0f7uxv9.com
-127.0.0.1 rz261.cn
-::1 rz261.cn
 127.0.0.1 rz2xtcvuy.com
 ::1 rz2xtcvuy.com
 127.0.0.1 rz38db915.com
@@ -313685,8 +313985,6 @@
 ::1 s8.cnzz.com
 127.0.0.1 s8.dnaxddnc.com
 ::1 s8.dnaxddnc.com
-127.0.0.1 s8.pw
-::1 s8.pw
 127.0.0.1 s80.cnzz.com
 ::1 s80.cnzz.com
 127.0.0.1 s81.cnzz.com
@@ -314595,6 +314893,8 @@
 ::1 saduvqpcfykcj.online
 127.0.0.1 sadvvowejqfet.site
 ::1 sadvvowejqfet.site
+127.0.0.1 sadwbjhagwmrl.site
+::1 sadwbjhagwmrl.site
 127.0.0.1 saec-metrics.base.be
 ::1 saec-metrics.base.be
 127.0.0.1 saec-metrics.telenet.be
@@ -314883,8 +315183,6 @@
 ::1 salecycle.com
 127.0.0.1 salekxvjerzxc.site
 ::1 salekxvjerzxc.site
-127.0.0.1 sales-frontier.com
-::1 sales-frontier.com
 127.0.0.1 sales-pop-dot-autoketing-production-sdk.appspot.com
 ::1 sales-pop-dot-autoketing-production-sdk.appspot.com
 127.0.0.1 sales.asayauto.com
@@ -314895,6 +315193,8 @@
 ::1 sales.disneylandparis.com
 127.0.0.1 sales.hot.net.il
 ::1 sales.hot.net.il
+127.0.0.1 sales.ifree.page
+::1 sales.ifree.page
 127.0.0.1 sales.northeastind.com
 ::1 sales.northeastind.com
 127.0.0.1 sales.pandasuite.io
@@ -315749,6 +316049,8 @@
 ::1 sanghissed.com
 127.0.0.1 sanghoredeyesdawdy.qpon
 ::1 sanghoredeyesdawdy.qpon
+127.0.0.1 sanghschrononstimes.cyou
+::1 sanghschrononstimes.cyou
 127.0.0.1 sanghyun.nfile.net
 ::1 sanghyun.nfile.net
 127.0.0.1 sangkf.otto.sk
@@ -315925,6 +316227,8 @@
 ::1 sapnest.com
 127.0.0.1 sapot.1000bulbs.com
 ::1 sapot.1000bulbs.com
+127.0.0.1 sapotatruth.com
+::1 sapotatruth.com
 127.0.0.1 sappedbebled.com
 ::1 sappedbebled.com
 127.0.0.1 sapphire.enamel-pins.com
@@ -316475,6 +316779,8 @@
 ::1 sbpiu.prospectingondemand.com
 127.0.0.1 sbpzeq.lululemon.com.au
 ::1 sbpzeq.lululemon.com.au
+127.0.0.1 sbqtcdlhovfag.website
+::1 sbqtcdlhovfag.website
 127.0.0.1 sbrands.lookfantastic.com
 ::1 sbrands.lookfantastic.com
 127.0.0.1 sbrxizryixvpz.space
@@ -317159,6 +317465,8 @@
 ::1 scispg.smu.edu.sg
 127.0.0.1 scissorggrfiar.cfd
 ::1 scissorggrfiar.cfd
+127.0.0.1 scissorlolls.com
+::1 scissorlolls.com
 127.0.0.1 scissors73.top
 ::1 scissors73.top
 127.0.0.1 scissorsstatement.com
@@ -317655,6 +317963,8 @@
 ::1 scukeknekbomd.website
 127.0.0.1 sculksmaists.com
 ::1 sculksmaists.com
+127.0.0.1 scullediwis.rest
+::1 scullediwis.rest
 127.0.0.1 sculptorhomeworkpersecute.com
 ::1 sculptorhomeworkpersecute.com
 127.0.0.1 sculshbises.com
@@ -317691,6 +318001,8 @@
 ::1 scvzzypvcveio.online
 127.0.0.1 scw.systems
 ::1 scw.systems
+127.0.0.1 scwgqeounkpqs.site
+::1 scwgqeounkpqs.site
 127.0.0.1 scwharzkopf.fr
 ::1 scwharzkopf.fr
 127.0.0.1 scwinfo.secondcity.com
@@ -318311,6 +318623,8 @@
 ::1 sdu.adwo.com
 127.0.0.1 sdvcre.credijusto.com
 ::1 sdvcre.credijusto.com
+127.0.0.1 sdveio8xk2.com
+::1 sdveio8xk2.com
 127.0.0.1 sdvfvgj.cn
 ::1 sdvfvgj.cn
 127.0.0.1 sdvpvjlspoz.com
@@ -320487,6 +320801,8 @@
 ::1 selftour.walk.in
 127.0.0.1 selfuntrillamorpha.cyou
 ::1 selfuntrillamorpha.cyou
+127.0.0.1 selinaabater.cyou
+::1 selinaabater.cyou
 127.0.0.1 sellbuyads.cn
 ::1 sellbuyads.cn
 127.0.0.1 sellerapp.musely.com
@@ -329809,6 +330125,8 @@
 ::1 sesktomr.furniturebox.co.uk
 127.0.0.1 seskutp.com
 ::1 seskutp.com
+127.0.0.1 seslpoydichul.space
+::1 seslpoydichul.space
 127.0.0.1 session.bugsnag.kindle.amazon.dev
 ::1 session.bugsnag.kindle.amazon.dev
 127.0.0.1 session.mediacharge.com
@@ -336611,8 +336929,6 @@
 ::1 shampoo54.top
 127.0.0.1 shamsspurns.cfd
 ::1 shamsspurns.cfd
-127.0.0.1 shandysip.com
-::1 shandysip.com
 127.0.0.1 shanechkalik.qpon
 ::1 shanechkalik.qpon
 127.0.0.1 shang.baful.net
@@ -336965,6 +337281,8 @@
 ::1 sharpofferlinks.com
 127.0.0.1 sharpspring.com
 ::1 sharpspring.com
+127.0.0.1 sharpybirks.click
+::1 sharpybirks.click
 127.0.0.1 shatershepeleve.com
 ::1 shatershepeleve.com
 127.0.0.1 shatterloop.com
@@ -337149,6 +337467,8 @@
 ::1 shgefd.tierce-magazine.com
 127.0.0.1 shgefd.week-end-turf.com
 ::1 shgefd.week-end-turf.com
+127.0.0.1 shgoiugxasgbq.space
+::1 shgoiugxasgbq.space
 127.0.0.1 shhoix0fuonj0hz6.net.fidor.de
 ::1 shhoix0fuonj0hz6.net.fidor.de
 127.0.0.1 shhs-ydd8x2.yjrmss.cn
@@ -337173,8 +337493,6 @@
 ::1 shieldsompay.qpon
 127.0.0.1 shiersgilling.com
 ::1 shiersgilling.com
-127.0.0.1 shieryuefajkix.com
-::1 shieryuefajkix.com
 127.0.0.1 shifttoafiles.net.mydays.de
 ::1 shifttoafiles.net.mydays.de
 127.0.0.1 shigl.top
@@ -337195,8 +337513,6 @@
 ::1 shili.downxia.com
 127.0.0.1 shili.wanyx.com
 ::1 shili.wanyx.com
-127.0.0.1 shilian168.cn
-::1 shilian168.cn
 127.0.0.1 shillivee.pro
 ::1 shillivee.pro
 127.0.0.1 shilongnianlopa.com
@@ -337255,6 +337571,8 @@
 ::1 shipmentconnectionsherbal.com
 127.0.0.1 shipmentdoorwaydecade.com
 ::1 shipmentdoorwaydecade.com
+127.0.0.1 shipminttracking.net
+::1 shipminttracking.net
 127.0.0.1 shippenwivern.com
 ::1 shippenwivern.com
 127.0.0.1 shippinginsights.com
@@ -337279,8 +337597,6 @@
 ::1 shirtseasons.com
 127.0.0.1 shirtsidewalk.com
 ::1 shirtsidewalk.com
-127.0.0.1 shisanmaozser.com
-::1 shisanmaozser.com
 127.0.0.1 shise.me
 ::1 shise.me
 127.0.0.1 shitblimp.gasm.ninja
@@ -337401,6 +337717,8 @@
 ::1 shoolsnozzle.cfd
 127.0.0.1 shoordaird.com
 ::1 shoordaird.com
+127.0.0.1 shooterambeerskiltie.cfd
+::1 shooterambeerskiltie.cfd
 127.0.0.1 shooterexaminationcognizance.com
 ::1 shooterexaminationcognizance.com
 127.0.0.1 shooterurgedearlier.com
@@ -337759,8 +338077,6 @@
 ::1 shoujiawang.cn
 127.0.0.1 shoukigaigoors.net
 ::1 shoukigaigoors.net
-127.0.0.1 shouldercommandmentlimitless.com
-::1 shouldercommandmentlimitless.com
 127.0.0.1 shouliang.52lvgucci.com
 ::1 shouliang.52lvgucci.com
 127.0.0.1 shouyili.mobi
@@ -338491,6 +338807,8 @@
 ::1 simba.6.cn
 127.0.0.1 simba.m.taobao.com
 ::1 simba.m.taobao.com
+127.0.0.1 simblinkootcha.com
+::1 simblinkootcha.com
 127.0.0.1 simblotusitate.com
 ::1 simblotusitate.com
 127.0.0.1 simblumstaired.cyou
@@ -338969,8 +339287,6 @@
 ::1 site.hfgjjkrewjk.com
 127.0.0.1 site.infosysbpm.com
 ::1 site.infosysbpm.com
-127.0.0.1 site.jiancai008.com
-::1 site.jiancai008.com
 127.0.0.1 site.johnlewis-insurance.com
 ::1 site.johnlewis-insurance.com
 127.0.0.1 site.johnlewis.com
@@ -339473,8 +339789,6 @@
 ::1 skadeservice.recover.dk
 127.0.0.1 skadnetwork.singular.net
 ::1 skadnetwork.singular.net
-127.0.0.1 skads.gxsky.com
-::1 skads.gxsky.com
 127.0.0.1 skaffa.tidyapp.se
 ::1 skaffa.tidyapp.se
 127.0.0.1 skaldsgils.com
@@ -339781,6 +340095,8 @@
 ::1 skinszone.net
 127.0.0.1 skip.oewabox.at
 ::1 skip.oewabox.at
+127.0.0.1 skipped.vip
+::1 skipped.vip
 127.0.0.1 skipperx.net
 ::1 skipperx.net
 127.0.0.1 skiqyd.com
@@ -339915,8 +340231,6 @@
 ::1 skybaggycollecting.com
 127.0.0.1 skyblockaddons.org
 ::1 skyblockaddons.org
-127.0.0.1 skyblockrpc.com
-::1 skyblockrpc.com
 127.0.0.1 skydoveiodizershoved.cfd
 ::1 skydoveiodizershoved.cfd
 127.0.0.1 skydovemanit.com
@@ -340333,6 +340647,8 @@
 ::1 slmpjaeljsjkt.website
 127.0.0.1 slngwtk.com
 ::1 slngwtk.com
+127.0.0.1 slobsgraftredely.cyou
+::1 slobsgraftredely.cyou
 127.0.0.1 slodchessel.cyou
 ::1 slodchessel.cyou
 127.0.0.1 sloeri.com
@@ -351103,6 +351419,8 @@
 ::1 smyalsonxlif.in
 127.0.0.1 smyrcdnzlpgql.online
 ::1 smyrcdnzlpgql.online
+127.0.0.1 smytriebossiesjut.cyou
+::1 smytriebossiesjut.cyou
 127.0.0.1 smyvbs.jyu-g.co.jp
 ::1 smyvbs.jyu-g.co.jp
 127.0.0.1 smzvdx.bauhaus.hu
@@ -351575,8 +351893,6 @@
 ::1 snxcexrhhsawl.site
 127.0.0.1 snxnrsqxfujgi.website
 ::1 snxnrsqxfujgi.website
-127.0.0.1 snxyf.com
-::1 snxyf.com
 127.0.0.1 snybefilch.cfd
 ::1 snybefilch.cfd
 127.0.0.1 snyersvp.cfd
@@ -351593,8 +351909,6 @@
 ::1 snzamgaxaepeg.site
 127.0.0.1 snzbn.intimatesforall.com
 ::1 snzbn.intimatesforall.com
-127.0.0.1 snzfj.net
-::1 snzfj.net
 127.0.0.1 snzoszebakrrs.website
 ::1 snzoszebakrrs.website
 127.0.0.1 snzrmcottn.com
@@ -351811,6 +352125,8 @@
 ::1 sociomantic.com
 127.0.0.1 socke7.com
 ::1 socke7.com
+127.0.0.1 sockedplussesglycide.cfd
+::1 sockedplussesglycide.cfd
 127.0.0.1 socket.streamable.com
 ::1 socket.streamable.com
 127.0.0.1 socketawayobject.com
@@ -351865,6 +352181,8 @@
 ::1 sodlessteargas.com
 127.0.0.1 sodoit.com
 ::1 sodoit.com
+127.0.0.1 sodssebilla.cyou
+::1 sodssebilla.cyou
 127.0.0.1 soegt.candyscupcakes.co.uk
 ::1 soegt.candyscupcakes.co.uk
 127.0.0.1 soejzg.efe.com.pe
@@ -352045,6 +352363,8 @@
 ::1 soidc.com
 127.0.0.1 soidog.fr
 ::1 soidog.fr
+127.0.0.1 soikcqzgvthsg.site
+::1 soikcqzgvthsg.site
 127.0.0.1 soil5hear.com
 ::1 soil5hear.com
 127.0.0.1 soilcontent.com
@@ -352167,6 +352487,8 @@
 ::1 solidbau.oewabox.at
 127.0.0.1 solidfiles.net
 ::1 solidfiles.net
+127.0.0.1 solidkettle.com
+::1 solidkettle.com
 127.0.0.1 solidlyrotches.guru
 ::1 solidlyrotches.guru
 127.0.0.1 solidscape.actonservice.com
@@ -353351,8 +353673,8 @@
 ::1 sooncoinsprecaution.com
 127.0.0.1 soonpubplatform.online
 ::1 soonpubplatform.online
-127.0.0.1 soorbka.cn
-::1 soorbka.cn
+127.0.0.1 soorkybrock.rest
+::1 soorkybrock.rest
 127.0.0.1 soorkylarixin.com
 ::1 soorkylarixin.com
 127.0.0.1 soos.soliver.de
@@ -353627,8 +353949,6 @@
 ::1 southvarmstrong.e.epiqnotification.com
 127.0.0.1 southwest.pgaofamericagolf.com
 ::1 southwest.pgaofamericagolf.com
-127.0.0.1 southwindsfineart.com
-::1 southwindsfineart.com
 127.0.0.1 souuubzvprxyj.online
 ::1 souuubzvprxyj.online
 127.0.0.1 souvenirsespecially.com
@@ -353731,6 +354051,8 @@
 ::1 sozlsiexijubh.website
 127.0.0.1 soznlghtktitc.website
 ::1 soznlghtktitc.website
+127.0.0.1 soztljfmpnhsp.website
+::1 soztljfmpnhsp.website
 127.0.0.1 sozwkk.com
 ::1 sozwkk.com
 127.0.0.1 sozzyvpsg.com
@@ -354107,6 +354429,8 @@
 ::1 spaces.martela.se
 127.0.0.1 spacetraff.com
 ::1 spacetraff.com
+127.0.0.1 spaceware.to
+::1 spaceware.to
 127.0.0.1 spacingbestirs.com
 ::1 spacingbestirs.com
 127.0.0.1 spaciousuniversity.com
@@ -354845,6 +355169,8 @@
 ::1 spokesdonnie.rest
 127.0.0.1 spokesmanalientwentieth.com
 ::1 spokesmanalientwentieth.com
+127.0.0.1 spokesmazed.click
+::1 spokesmazed.click
 127.0.0.1 spolecznosci.mgr.consensu.org
 ::1 spolecznosci.mgr.consensu.org
 127.0.0.1 spolecznosci.net
@@ -355301,6 +355627,8 @@
 ::1 spufeswbbnhxg.site
 127.0.0.1 spuhsswm.smiletrain.ph
 ::1 spuhsswm.smiletrain.ph
+127.0.0.1 spumouswirebar.cfd
+::1 spumouswirebar.cfd
 127.0.0.1 spungehowes.com
 ::1 spungehowes.com
 127.0.0.1 spunkycash.com
@@ -379397,8 +379725,6 @@
 ::1 st-azkaban.saikoo.ai
 127.0.0.1 st-eu.dynamicyield.com
 ::1 st-eu.dynamicyield.com
-127.0.0.1 st-fly.b-cdn.net
-::1 st-fly.b-cdn.net
 127.0.0.1 st-n.ads3-adnow.com
 ::1 st-n.ads3-adnow.com
 127.0.0.1 st-nlyss.plala.or.jp
@@ -386635,8 +386961,6 @@
 ::1 star-cntr-5.com
 127.0.0.1 star-iptv.fr
 ::1 star-iptv.fr
-127.0.0.1 star-media.cn
-::1 star-media.cn
 127.0.0.1 star-romancejunctions.com
 ::1 star-romancejunctions.com
 127.0.0.1 star-theladyfinds.com
@@ -393491,6 +393815,8 @@
 ::1 stereospoutfireextinguisher.com
 127.0.0.1 stereotypedsugar.com
 ::1 stereotypedsugar.com
+127.0.0.1 stereumpsora.click
+::1 stereumpsora.click
 127.0.0.1 sterilecontradiction.com
 ::1 sterilecontradiction.com
 127.0.0.1 sterlingwoods.com
@@ -396435,8 +396761,6 @@
 ::1 supapush.net
 127.0.0.1 supariairily.cyou
 ::1 supariairily.cyou
-127.0.0.1 supchat.cc
-::1 supchat.cc
 127.0.0.1 supdqwepu.com
 ::1 supdqwepu.com
 127.0.0.1 super-arvore.creditverde.us
@@ -396491,8 +396815,6 @@
 ::1 superficialsquare.com
 127.0.0.1 superfiliate.com
 ::1 superfiliate.com
-127.0.0.1 superfish.com
-::1 superfish.com
 127.0.0.1 superfolder.net
 ::1 superfolder.net
 127.0.0.1 superggood.com
@@ -396627,8 +396949,6 @@
 ::1 support-widget.userlocal.jp
 127.0.0.1 support.amputee-coalition.org
 ::1 support.amputee-coalition.org
-127.0.0.1 support.clz.kr
-::1 support.clz.kr
 127.0.0.1 support.flex.com
 ::1 support.flex.com
 127.0.0.1 support.fredhutch.org
@@ -397961,6 +398281,8 @@
 ::1 swetrix.com
 127.0.0.1 swetrix.org
 ::1 swetrix.org
+127.0.0.1 swevenseldommercy.cyou
+::1 swevenseldommercy.cyou
 127.0.0.1 swfhostltd.com
 ::1 swfhostltd.com
 127.0.0.1 swflightinfo.bond
@@ -398261,6 +398583,8 @@
 ::1 swsgff.bekendvanpc.nl
 127.0.0.1 swssp.simplywall.st
 ::1 swssp.simplywall.st
+127.0.0.1 swtelxqxiirgb.website
+::1 swtelxqxiirgb.website
 127.0.0.1 swuojrovqf.com
 ::1 swuojrovqf.com
 127.0.0.1 swuso.com
@@ -398583,6 +398907,8 @@
 ::1 sxncdwwjlvwkz.online
 127.0.0.1 sxneyasafjpma.site
 ::1 sxneyasafjpma.site
+127.0.0.1 sxnkfdpljgplf.space
+::1 sxnkfdpljgplf.space
 127.0.0.1 sxobqwbiiknjp.website
 ::1 sxobqwbiiknjp.website
 127.0.0.1 sxocvzgnnyo.com
@@ -398737,6 +399063,8 @@
 ::1 syjpkj.drwell.co.kr
 127.0.0.1 syjpyfglqztin.space
 ::1 syjpyfglqztin.space
+127.0.0.1 sykesscore.click
+::1 sykesscore.click
 127.0.0.1 sykqfitqdiwbo.online
 ::1 sykqfitqdiwbo.online
 127.0.0.1 syllablesight.com
@@ -399035,6 +399363,8 @@
 ::1 synthroid.fr
 127.0.0.1 synusiapanaman.cfd
 ::1 synusiapanaman.cfd
+127.0.0.1 synwnhygzwnvn.website
+::1 synwnhygzwnvn.website
 127.0.0.1 synxis.ikosresorts.com
 ::1 synxis.ikosresorts.com
 127.0.0.1 synyvfhkotldg.online
@@ -399065,6 +399395,8 @@
 ::1 syrdgbyaktgsw.space
 127.0.0.1 syriacgrumose.com
 ::1 syriacgrumose.com
+127.0.0.1 syrianeffront.rest
+::1 syrianeffront.rest
 127.0.0.1 syrupimmediate.com
 ::1 syrupimmediate.com
 127.0.0.1 syrupsatellite.com
@@ -399269,8 +399601,6 @@
 ::1 szkola-status.langnite.pl
 127.0.0.1 szlcgeoxvoqzs.online
 ::1 szlcgeoxvoqzs.online
-127.0.0.1 szlite.cn
-::1 szlite.cn
 127.0.0.1 szlqt.bluehalotexas.com
 ::1 szlqt.bluehalotexas.com
 127.0.0.1 szltwl.com
@@ -401725,8 +402055,6 @@
 ::1 t.yourframework.com
 127.0.0.1 t.yunsoka.com
 ::1 t.yunsoka.com
-127.0.0.1 t.yzwr588.com
-::1 t.yzwr588.com
 127.0.0.1 t.z8oxpgw5c44rwqfzc.cyou
 ::1 t.z8oxpgw5c44rwqfzc.cyou
 127.0.0.1 t.zazen.ro
@@ -402123,6 +402451,8 @@
 ::1 tafelen.oakandsteel.nl
 127.0.0.1 tafeyoguv.pettywell.com
 ::1 tafeyoguv.pettywell.com
+127.0.0.1 taffetyyoe.click
+::1 taffetyyoe.click
 127.0.0.1 taffiasmarxian.com
 ::1 taffiasmarxian.com
 127.0.0.1 taffykhirka.com
@@ -403717,6 +404047,8 @@
 ::1 takingbackjuly.com
 127.0.0.1 takjttz.cn
 ::1 takjttz.cn
+127.0.0.1 takkmemeb.com
+::1 takkmemeb.com
 127.0.0.1 takqyi.laurenhi.jp
 ::1 takqyi.laurenhi.jp
 127.0.0.1 takru.com
@@ -404073,6 +404405,8 @@
 ::1 tapoutmusic.com
 127.0.0.1 tapozzchozi.in
 ::1 tapozzchozi.in
+127.0.0.1 tappersrotte.com
+::1 tappersrotte.com
 127.0.0.1 tappx.com
 ::1 tappx.com
 127.0.0.1 taproot44.com
@@ -404963,6 +405297,8 @@
 ::1 tatoggma.in
 127.0.0.1 tatoosbene.cfd
 ::1 tatoosbene.cfd
+127.0.0.1 tatopksraaqsw.site
+::1 tatopksraaqsw.site
 127.0.0.1 tatpek.com
 ::1 tatpek.com
 127.0.0.1 tatrack.thinkyeah.com
@@ -405221,6 +405557,8 @@
 ::1 taulanogging.com
 127.0.0.1 tauliabridler.com
 ::1 tauliabridler.com
+127.0.0.1 taunahi.st
+::1 taunahi.st
 127.0.0.1 taunphoik.com
 ::1 taunphoik.com
 127.0.0.1 taut-nature.com
@@ -405943,6 +406281,8 @@
 ::1 tdgobe.uk.urth.co
 127.0.0.1 tdgobe.urth.co
 ::1 tdgobe.urth.co
+127.0.0.1 tdgrop168.vip
+::1 tdgrop168.vip
 127.0.0.1 tdgubsetqwufm.online
 ::1 tdgubsetqwufm.online
 127.0.0.1 tdgugowdstzwt.online
@@ -406901,6 +407241,8 @@
 ::1 teller.de-energievertaler.nl
 127.0.0.1 telliesmawks.com
 ::1 telliesmawks.com
+127.0.0.1 tellinagleyde.cfd
+::1 tellinagleyde.cfd
 127.0.0.1 telllwrite.com
 ::1 telllwrite.com
 127.0.0.1 tells.imperium.kavianstandard.com
@@ -407051,6 +407393,8 @@
 ::1 tendencystrangely.com
 127.0.0.1 tendencyvalleysrod.com
 ::1 tendencyvalleysrod.com
+127.0.0.1 tendercowpony.rest
+::1 tendercowpony.rest
 127.0.0.1 tendertest.com
 ::1 tendertest.com
 127.0.0.1 tendrilkahawai.cfd
@@ -407159,6 +407503,8 @@
 ::1 teracreative.com
 127.0.0.1 teraes.hgreg.com
 ::1 teraes.hgreg.com
+127.0.0.1 teralakism.com
+::1 teralakism.com
 127.0.0.1 teralog.techhub.co.kr
 ::1 teralog.techhub.co.kr
 127.0.0.1 terapeuticapet.euvou.events
@@ -407735,6 +408081,8 @@
 ::1 tetqudyeycomy.site
 127.0.0.1 tetrahedron55.com
 ::1 tetrahedron55.com
+127.0.0.1 tettauckxtnzr.space
+::1 tettauckxtnzr.space
 127.0.0.1 tettvlflcprdr.site
 ::1 tettvlflcprdr.site
 127.0.0.1 tetvxsedkmlgh.site
@@ -407743,6 +408091,8 @@
 ::1 teucrisiwashhasten.cfd
 127.0.0.1 teusyxz.icu
 ::1 teusyxz.icu
+127.0.0.1 teutonflanged.cfd
+::1 teutonflanged.cfd
 127.0.0.1 tevck.ca.coachoutlet.com
 ::1 tevck.ca.coachoutlet.com
 127.0.0.1 tevgrruahhvgy.website
@@ -408265,6 +408615,8 @@
 ::1 thankfulbelt.com
 127.0.0.1 thankfuldirection.com
 ::1 thankfuldirection.com
+127.0.0.1 thankfulfalcon.com
+::1 thankfulfalcon.com
 127.0.0.1 thankfulscarf.com
 ::1 thankfulscarf.com
 127.0.0.1 thanks.heinemann.com
@@ -408595,6 +408947,8 @@
 ::1 theonecdn.com
 127.0.0.1 theonepercentcommunity.com
 ::1 theonepercentcommunity.com
+127.0.0.1 theonepropertydevelopment.com
+::1 theonepropertydevelopment.com
 127.0.0.1 theonesstoodtheirground.com
 ::1 theonesstoodtheirground.com
 127.0.0.1 theorem12.top
@@ -409129,6 +409483,8 @@
 ::1 thsgrsbqklxiw.online
 127.0.0.1 thsnvv.hollywoodschaukel-paradies.de
 ::1 thsnvv.hollywoodschaukel-paradies.de
+127.0.0.1 thtadnet.com
+::1 thtadnet.com
 127.0.0.1 thtel.phlur.com
 ::1 thtel.phlur.com
 127.0.0.1 thtk.temu.com
@@ -409273,8 +409629,12 @@
 ::1 tibiaescourer.com
 127.0.0.1 tibicencoelect.click
 ::1 tibicencoelect.click
+127.0.0.1 tibjwishrj.icu
+::1 tibjwishrj.icu
 127.0.0.1 tibs.fr
 ::1 tibs.fr
+127.0.0.1 tibsalimjrhdl.space
+::1 tibsalimjrhdl.space
 127.0.0.1 tic.filmstoon.cam
 ::1 tic.filmstoon.cam
 127.0.0.1 ticcdn.com
@@ -409391,6 +409751,8 @@
 ::1 tidymitten.com
 127.0.0.1 tidysprite.com
 ::1 tidysprite.com
+127.0.0.1 tidytomato.com
+::1 tidytomato.com
 127.0.0.1 tiectkogarecs.space
 ::1 tiectkogarecs.space
 127.0.0.1 tiedexceed.com
@@ -409745,6 +410107,8 @@
 ::1 tiplanet.fr
 127.0.0.1 tippcom01.tipp24.com
 ::1 tippcom01.tipp24.com
+127.0.0.1 tippetsindol.click
+::1 tippetsindol.click
 127.0.0.1 tippola.com
 ::1 tippola.com
 127.0.0.1 tips.delt.io
@@ -410225,6 +410589,8 @@
 ::1 tjzvl.myracleskin.com
 127.0.0.1 tjzvuo.youcom.com.br
 ::1 tjzvuo.youcom.com.br
+127.0.0.1 tk-1500200614.cos.ap-guangzhou.myqcloud.com
+::1 tk-1500200614.cos.ap-guangzhou.myqcloud.com
 127.0.0.1 tk.504pk.com
 ::1 tk.504pk.com
 127.0.0.1 tk.abt.com
@@ -410691,6 +411057,8 @@
 ::1 tkexutqf.in
 127.0.0.1 tkezmosteaf.in
 ::1 tkezmosteaf.in
+127.0.0.1 tkfragmhqegjy.site
+::1 tkfragmhqegjy.site
 127.0.0.1 tkfyut.momnuri.com
 ::1 tkfyut.momnuri.com
 127.0.0.1 tkg.thecaseadvisors.com
@@ -411637,6 +412005,8 @@
 ::1 tnczawrllvifh.site
 127.0.0.1 tndhlsnrpzgph.online
 ::1 tndhlsnrpzgph.online
+127.0.0.1 tndsmiblhdjny.site
+::1 tndsmiblhdjny.site
 127.0.0.1 tnebxv.top
 ::1 tnebxv.top
 127.0.0.1 tnedyfpo.levasleep.com
@@ -412123,6 +412493,8 @@
 ::1 tomatoqqamber.click
 127.0.0.1 tombgenemajor.com
 ::1 tombgenemajor.com
+127.0.0.1 tombletgangessice.cfd
+::1 tombletgangessice.cfd
 127.0.0.1 tombsspinner.com
 ::1 tombsspinner.com
 127.0.0.1 tomecards.com
@@ -412173,8 +412545,6 @@
 ::1 tonemedia.com
 127.0.0.1 tonemesburweed.cyou
 ::1 tonemesburweed.cyou
-127.0.0.1 tongbaimi.cn
-::1 tongbaimi.cn
 127.0.0.1 tongj.xilu.com
 ::1 tongj.xilu.com
 127.0.0.1 tongji-res.meizu.com
@@ -416729,8 +417099,6 @@
 ::1 tr.xleads.digital
 127.0.0.1 tr.yankoconstruction.be
 ::1 tr.yankoconstruction.be
-127.0.0.1 tr.zhzy999.net
-::1 tr.zhzy999.net
 127.0.0.1 tr.zojh.espmp-aluk.net
 ::1 tr.zojh.espmp-aluk.net
 127.0.0.1 tr.zuhause-finder.com
@@ -423959,6 +424327,8 @@
 ::1 trainyourlab.com
 127.0.0.1 traitorpretextherein.com
 ::1 traitorpretextherein.com
+127.0.0.1 traitsarrearssultone.cyou
+::1 traitsarrearssultone.cyou
 127.0.0.1 trajetmagnetschiller.cfd
 ::1 trajetmagnetschiller.cfd
 127.0.0.1 traka8.crypto-mall.org
@@ -424245,6 +424615,8 @@
 ::1 trbpuxwbtvfnn.space
 127.0.0.1 trbuod.megalos.co.jp
 ::1 trbuod.megalos.co.jp
+127.0.0.1 trc-events.taboola.com
+::1 trc-events.taboola.com
 127.0.0.1 trc.adsage.com
 ::1 trc.adsage.com
 127.0.0.1 trc.bikesquare.eu
@@ -424911,8 +425283,6 @@
 ::1 treatssenegajiggit.cyou
 127.0.0.1 treatyexceedingly.com
 ::1 treatyexceedingly.com
-127.0.0.1 trebleperfect.com
-::1 trebleperfect.com
 127.0.0.1 trebleswimmingbritish.com
 ::1 trebleswimmingbritish.com
 127.0.0.1 trecker.aklamio.com
@@ -425115,6 +425485,8 @@
 ::1 tribegadzooks.com
 127.0.0.1 tribl.io
 ::1 tribl.io
+127.0.0.1 tribot.co.uk
+::1 tribot.co.uk
 127.0.0.1 tribracbiaxal.com
 ::1 tribracbiaxal.com
 127.0.0.1 tributeglassmulberry.com
@@ -426917,6 +427289,8 @@
 ::1 trovi.com
 127.0.0.1 trovo-tag.com
 ::1 trovo-tag.com
+127.0.0.1 trowanehedges.rest
+::1 trowanehedges.rest
 127.0.0.1 trowel03.com
 ::1 trowel03.com
 127.0.0.1 trowel67.com
@@ -427573,6 +427947,8 @@
 ::1 tse.telerama.fr
 127.0.0.1 tsearch.snssdk.com
 ::1 tsearch.snssdk.com
+127.0.0.1 tseateialqkau.space
+::1 tseateialqkau.space
 127.0.0.1 tseda1.icu
 ::1 tseda1.icu
 127.0.0.1 tseda4.icu
@@ -427619,6 +427995,8 @@
 ::1 tsiwqtng8huauw30n.com
 127.0.0.1 tsj0.madeindesign.com
 ::1 tsj0.madeindesign.com
+127.0.0.1 tsjaputfgrioa.online
+::1 tsjaputfgrioa.online
 127.0.0.1 tsjt0k8wa.com
 ::1 tsjt0k8wa.com
 127.0.0.1 tsk4.com
@@ -428117,6 +428495,8 @@
 ::1 ttp9juy356nnq5.cfd
 127.0.0.1 ttpbpjxcpdcep.website
 ::1 ttpbpjxcpdcep.website
+127.0.0.1 ttpikkvfmcxlh.site
+::1 ttpikkvfmcxlh.site
 127.0.0.1 ttr.villaciniz.com.tr
 ::1 ttr.villaciniz.com.tr
 127.0.0.1 ttr3p.com
@@ -428917,6 +429297,8 @@
 ::1 tv.totaljobs.com
 127.0.0.1 tv2no.linkpulse.com
 ::1 tv2no.linkpulse.com
+127.0.0.1 tv5iminugr4xi3v7olowhlrvuc3n35o99.cfd
+::1 tv5iminugr4xi3v7olowhlrvuc3n35o99.cfd
 127.0.0.1 tva4k92u14.com
 ::1 tva4k92u14.com
 127.0.0.1 tvabqt.cn
@@ -429029,8 +429411,6 @@
 ::1 tvqagropu.com
 127.0.0.1 tvqamnmdgqaes.space
 ::1 tvqamnmdgqaes.space
-127.0.0.1 tvqmgheb.com
-::1 tvqmgheb.com
 127.0.0.1 tvqqnhkixwqny.space
 ::1 tvqqnhkixwqny.space
 127.0.0.1 tvqrsvhqmcten.website
@@ -429405,8 +429785,6 @@
 ::1 twstat.lifenewsjr.com
 127.0.0.1 twtgj.yepoda.es
 ::1 twtgj.yepoda.es
-127.0.0.1 twu-hwt.org
-::1 twu-hwt.org
 127.0.0.1 twubjuew.thebrennan.com
 ::1 twubjuew.thebrennan.com
 127.0.0.1 twujydoj.werkenbijwesseling.nl
@@ -429509,8 +429887,6 @@
 ::1 txh201a51k.com
 127.0.0.1 txhwoqrtjbfer.online
 ::1 txhwoqrtjbfer.online
-127.0.0.1 txhywh.cn
-::1 txhywh.cn
 127.0.0.1 txivjvgsknejc.site
 ::1 txivjvgsknejc.site
 127.0.0.1 txjfso.com
@@ -429877,6 +430253,8 @@
 ::1 tzhbwf.retif.it
 127.0.0.1 tzhchq.secretderm.com
 ::1 tzhchq.secretderm.com
+127.0.0.1 tzhgsqtsenkek.site
+::1 tzhgsqtsenkek.site
 127.0.0.1 tzifhmvuju.com
 ::1 tzifhmvuju.com
 127.0.0.1 tzimpezihat.in
@@ -430075,8 +430453,6 @@
 ::1 u.x.jd.com
 127.0.0.1 u.xcy8.com
 ::1 u.xcy8.com
-127.0.0.1 u.xogu.cn
-::1 u.xogu.cn
 127.0.0.1 u.xok948muj7lymojkgiew84ry1.cyou
 ::1 u.xok948muj7lymojkgiew84ry1.cyou
 127.0.0.1 u.yiiwoo.com
@@ -430191,8 +430567,8 @@
 ::1 u4.q4v7985rchfq9my5gkitgezvb.cyou
 127.0.0.1 u4.unit4.com
 ::1 u4.unit4.com
-127.0.0.1 u40pdqw.com
-::1 u40pdqw.com
+127.0.0.1 u44.pnc.com
+::1 u44.pnc.com
 127.0.0.1 u46.pnc.com
 ::1 u46.pnc.com
 127.0.0.1 u47.pnc.com
@@ -431011,6 +431387,8 @@
 ::1 udghekzitv.com
 127.0.0.1 udgrbq.malwarebytes.com
 ::1 udgrbq.malwarebytes.com
+127.0.0.1 udgxuhjdkjsnd.online
+::1 udgxuhjdkjsnd.online
 127.0.0.1 udgzgdb.com
 ::1 udgzgdb.com
 127.0.0.1 udiab1.jianshu.com
@@ -431023,6 +431401,8 @@
 ::1 udinifleandhra.qpon
 127.0.0.1 udivtzgh8.com
 ::1 udivtzgh8.com
+127.0.0.1 udjdiplicvpjn.space
+::1 udjdiplicvpjn.space
 127.0.0.1 udjfnbl.zwdu.com
 ::1 udjfnbl.zwdu.com
 127.0.0.1 udjkl.tyktbewsdvrgnhjyu.world
@@ -431291,6 +431671,8 @@
 ::1 ufbkweixxpaoe.site
 127.0.0.1 ufbteq.elfa-pharm.pl
 ::1 ufbteq.elfa-pharm.pl
+127.0.0.1 ufckhyzvrpcpg.space
+::1 ufckhyzvrpcpg.space
 127.0.0.1 ufcmfyfo.360gradfitness.com
 ::1 ufcmfyfo.360gradfitness.com
 127.0.0.1 ufcxoaidboqxt.site
@@ -431415,6 +431797,8 @@
 ::1 ufwsddjbezkny.website
 127.0.0.1 ufwsfi.magasins-u.com
 ::1 ufwsfi.magasins-u.com
+127.0.0.1 ufwupnsdqnuag.space
+::1 ufwupnsdqnuag.space
 127.0.0.1 ufxs.cn
 ::1 ufxs.cn
 127.0.0.1 ufyxvgupbdcjv.website
@@ -431605,6 +431989,8 @@
 ::1 uhbukustoolrw.online
 127.0.0.1 uhbzffgjbaqlu.space
 ::1 uhbzffgjbaqlu.space
+127.0.0.1 uhcjmheehtfow.space
+::1 uhcjmheehtfow.space
 127.0.0.1 uhcmz.aliadomarketing.com
 ::1 uhcmz.aliadomarketing.com
 127.0.0.1 uhd5nn09mgml.fort-shop.kiev.ua
@@ -431861,6 +432247,8 @@
 ::1 uioozpxq.com
 127.0.0.1 uiopkl.com
 ::1 uiopkl.com
+127.0.0.1 uiovybajlrzec.space
+::1 uiovybajlrzec.space
 127.0.0.1 uipah.happyhairbrush.co.nz
 ::1 uipah.happyhairbrush.co.nz
 127.0.0.1 uiqca.swimoutlet.com
@@ -432633,6 +433021,8 @@
 ::1 umbel.com
 127.0.0.1 umbelcannons.com
 ::1 umbelcannons.com
+127.0.0.1 umbonalplashet.com
+::1 umbonalplashet.com
 127.0.0.1 umbosfondues.cfd
 ::1 umbosfondues.cfd
 127.0.0.1 umbrellaomendear.com
@@ -432799,6 +433189,8 @@
 ::1 umughhezczfpy.site
 127.0.0.1 umuiz.heritagecares.com
 ::1 umuiz.heritagecares.com
+127.0.0.1 umuoekkwazn.com
+::1 umuoekkwazn.com
 127.0.0.1 umuraaajkrkxl.space
 ::1 umuraaajkrkxl.space
 127.0.0.1 umv0.com
@@ -432881,6 +433273,8 @@
 ::1 unakinloggin.com
 127.0.0.1 unalaskamiaskitewormproof.monster
 ::1 unalaskamiaskitewormproof.monster
+127.0.0.1 unalivemamluk.cyou
+::1 unalivemamluk.cyou
 127.0.0.1 unalytics.top
 ::1 unalytics.top
 127.0.0.1 unami.24frames.ru
@@ -433221,6 +433615,8 @@
 ::1 unfoxedanend.com
 127.0.0.1 unframesiberia.com
 ::1 unframesiberia.com
+127.0.0.1 unfreesmarsala.com
+::1 unfreesmarsala.com
 127.0.0.1 unfreezehuge.com
 ::1 unfreezehuge.com
 127.0.0.1 unfrizzpacinko.com
@@ -433345,8 +433741,6 @@
 ::1 unigpmgsuffwj.site
 127.0.0.1 uniguide.fr
 ::1 uniguide.fr
-127.0.0.1 uniicreative.com
-::1 uniicreative.com
 127.0.0.1 unildldftytap.space
 ::1 unildldftytap.space
 127.0.0.1 unilobepoha.com
@@ -433391,6 +433785,8 @@
 ::1 union.ijinshan.com
 127.0.0.1 union.maccms.com
 ::1 union.maccms.com
+127.0.0.1 union.macoms.la
+::1 union.macoms.la
 127.0.0.1 union.mi.com
 ::1 union.mi.com
 127.0.0.1 union.sogou.com
@@ -433743,6 +434139,8 @@
 ::1 unoldluridly.com
 127.0.0.1 unonoticias.net
 ::1 unonoticias.net
+127.0.0.1 unoplaytogether.com
+::1 unoplaytogether.com
 127.0.0.1 unownedswipes.cyou
 ::1 unownedswipes.cyou
 127.0.0.1 unownluluai.cfd
@@ -433853,6 +434251,8 @@
 ::1 unshaveparaphs.com
 127.0.0.1 unshutcaitiff.com
 ::1 unshutcaitiff.com
+127.0.0.1 unsicksitu.com
+::1 unsicksitu.com
 127.0.0.1 unsightlyaffect.pro
 ::1 unsightlyaffect.pro
 127.0.0.1 unsizedeffray.com
@@ -434049,6 +434449,8 @@
 ::1 unwelcometown.com
 127.0.0.1 unwelthterai.cyou
 ::1 unwelthterai.cyou
+127.0.0.1 unwetpantasdietic.cyou
+::1 unwetpantasdietic.cyou
 127.0.0.1 unwieldyhealth.com
 ::1 unwieldyhealth.com
 127.0.0.1 unwieldyimpulse.com
@@ -434131,6 +434533,8 @@
 ::1 uojcu.dimebeautyco.com
 127.0.0.1 uojmdgacsagrp.site
 ::1 uojmdgacsagrp.site
+127.0.0.1 uojmfkqolclhk.online
+::1 uojmfkqolclhk.online
 127.0.0.1 uojpjo.miin-cosmetics.com
 ::1 uojpjo.miin-cosmetics.com
 127.0.0.1 uojybigasgycc.site
@@ -434287,6 +434691,8 @@
 ::1 upbindsswythe.com
 127.0.0.1 upboresoutar.com
 ::1 upboresoutar.com
+127.0.0.1 upbornepacks.cfd
+::1 upbornepacks.cfd
 127.0.0.1 upc.flysleep.cn
 ::1 upc.flysleep.cn
 127.0.0.1 upc.zztfly.com
@@ -434397,6 +434803,10 @@
 ::1 updomeodontic.qpon
 127.0.0.1 updosflusher.cfd
 ::1 updosflusher.cfd
+127.0.0.1 updpkg.net
+::1 updpkg.net
+127.0.0.1 updriedglobose.com
+::1 updriedglobose.com
 127.0.0.1 updservice.site
 ::1 updservice.site
 127.0.0.1 upeayz.eksisozluk.com
@@ -434791,6 +435201,8 @@
 ::1 uraliwarpagealmner.cyou
 127.0.0.1 uralweb.ru
 ::1 uralweb.ru
+127.0.0.1 uramidobrimly.com
+::1 uramidobrimly.com
 127.0.0.1 uramylypcuzwt.online
 ::1 uramylypcuzwt.online
 127.0.0.1 uranus.jd.com
@@ -435727,6 +436139,8 @@
 ::1 ut45dfx-sweet-nyala.mybluemix.net
 127.0.0.1 ut5hnwzebu.com
 ::1 ut5hnwzebu.com
+127.0.0.1 ut7j5ke5ycnkf3z29ptn68.cfd
+::1 ut7j5ke5ycnkf3z29ptn68.cfd
 127.0.0.1 utagyernjwdnw.website
 ::1 utagyernjwdnw.website
 127.0.0.1 utairway.com
@@ -436971,6 +437385,8 @@
 ::1 utp-dmp.ucweb.com
 127.0.0.1 utp.ucweb.com
 ::1 utp.ucweb.com
+127.0.0.1 utparral.edu.mx
+::1 utparral.edu.mx
 127.0.0.1 utpispykiipyy.website
 ::1 utpispykiipyy.website
 127.0.0.1 utqfh.dermdude.com
@@ -437339,6 +437755,8 @@
 ::1 uvu.nojmlxq.cn
 127.0.0.1 uvuap.stampington.com
 ::1 uvuap.stampington.com
+127.0.0.1 uvularhurrertittles.cfd
+::1 uvularhurrertittles.cfd
 127.0.0.1 uvularsbrogue.com
 ::1 uvularsbrogue.com
 127.0.0.1 uvveosxckqell.site
@@ -437517,6 +437935,8 @@
 ::1 uxjbffdmqinye.site
 127.0.0.1 uxjw.cn
 ::1 uxjw.cn
+127.0.0.1 uxkhagmpzsbsq.space
+::1 uxkhagmpzsbsq.space
 127.0.0.1 uxkjxzq7wh.com
 ::1 uxkjxzq7wh.com
 127.0.0.1 uxkpztjxinsne.site
@@ -437551,6 +437971,8 @@
 ::1 uxplora.davivienda.com
 127.0.0.1 uxqzcu.raunt.com
 ::1 uxqzcu.raunt.com
+127.0.0.1 uxrjwjxpteefu.website
+::1 uxrjwjxpteefu.website
 127.0.0.1 uxrwxlja.com
 ::1 uxrwxlja.com
 127.0.0.1 uxsdrsxdjglvy.space
@@ -437863,8 +438285,6 @@
 ::1 v.behe.com
 127.0.0.1 v.cameo.com
 ::1 v.cameo.com
-127.0.0.1 v.center
-::1 v.center
 127.0.0.1 v.ctrl.blog
 ::1 v.ctrl.blog
 127.0.0.1 v.dbncp.com
@@ -438215,6 +438635,8 @@
 ::1 v7.viayonetici.com
 127.0.0.1 v700rtlhd.com
 ::1 v700rtlhd.com
+127.0.0.1 v77yjwi1bu9nr1fz.cfd
+::1 v77yjwi1bu9nr1fz.cfd
 127.0.0.1 v7d8v.brilliance.com
 ::1 v7d8v.brilliance.com
 127.0.0.1 v7lz1r586rh7eur3guthbj.cfd
@@ -438621,6 +439043,8 @@
 ::1 vantagemarketads.com
 127.0.0.1 vaokbuyvpiyzw.website
 ::1 vaokbuyvpiyzw.website
+127.0.0.1 vaozbgrdbmnao.website
+::1 vaozbgrdbmnao.website
 127.0.0.1 vapedia.com
 ::1 vapedia.com
 127.0.0.1 vapesbro.com
@@ -438873,6 +439297,8 @@
 ::1 vbiakpu.icu
 127.0.0.1 vbihcm.alaiyeresorthotel.com
 ::1 vbihcm.alaiyeresorthotel.com
+127.0.0.1 vbihfuadfnlgz.space
+::1 vbihfuadfnlgz.space
 127.0.0.1 vbimnxpciswdd.site
 ::1 vbimnxpciswdd.site
 127.0.0.1 vbiqz.schutz-shoes.com
@@ -438967,6 +439393,8 @@
 ::1 vbxhdp.uwalls.pl
 127.0.0.1 vbxsxpqqjoyae.site
 ::1 vbxsxpqqjoyae.site
+127.0.0.1 vby357tugebu66y3h.rest
+::1 vby357tugebu66y3h.rest
 127.0.0.1 vbyoyg.couturecandy.com
 ::1 vbyoyg.couturecandy.com
 127.0.0.1 vbzhuivtdeaua.site
@@ -439447,8 +439875,6 @@
 ::1 vekgiiqxryakq.space
 127.0.0.1 vekhmh71t8.devsdna.com
 ::1 vekhmh71t8.devsdna.com
-127.0.0.1 vektorex.com
-::1 vektorex.com
 127.0.0.1 vekwxixfyljxb.online
 ::1 vekwxixfyljxb.online
 127.0.0.1 vel7.xyz
@@ -439723,8 +440149,6 @@
 ::1 verizon-branch.locationlabs.com
 127.0.0.1 vermilyerthen.com
 ::1 vermilyerthen.com
-127.0.0.1 vernaellac.com
-::1 vernaellac.com
 127.0.0.1 verninchange.com
 ::1 verninchange.com
 127.0.0.1 verreltrinkhe.cyou
@@ -440189,6 +440613,8 @@
 ::1 vguvlebxydqby.site
 127.0.0.1 vgvejxvanebvo.space
 ::1 vgvejxvanebvo.space
+127.0.0.1 vgvewfkiuxve.com
+::1 vgvewfkiuxve.com
 127.0.0.1 vgvlomnrcekke.website
 ::1 vgvlomnrcekke.website
 127.0.0.1 vgxjxrbvldgfw.online
@@ -440745,6 +441171,8 @@
 ::1 vider.com.pl
 127.0.0.1 vider.info.pl
 ::1 vider.info.pl
+127.0.0.1 vider.online
+::1 vider.online
 127.0.0.1 vidfiles.net.mydays.de
 ::1 vidfiles.net.mydays.de
 127.0.0.1 vidigital.ru
@@ -441091,8 +441519,6 @@
 ::1 vimvqukyxpaso.site
 127.0.0.1 vimxpd.calcadoslaroche.com.br
 ::1 vimxpd.calcadoslaroche.com.br
-127.0.0.1 vinacomelectric.top
-::1 vinacomelectric.top
 127.0.0.1 vinanb.icu
 ::1 vinanb.icu
 127.0.0.1 vindhuisdieren.com
@@ -441213,16 +441639,12 @@
 ::1 vip.hyz86.com
 127.0.0.1 vip.id528.com
 ::1 vip.id528.com
-127.0.0.1 vip.ludu319.com
-::1 vip.ludu319.com
 127.0.0.1 vip.mall044.com
 ::1 vip.mall044.com
 127.0.0.1 vip.maxtor.com
 ::1 vip.maxtor.com
 127.0.0.1 vip.media8.cn
 ::1 vip.media8.cn
-127.0.0.1 vip.min1319.com
-::1 vip.min1319.com
 127.0.0.1 vip.pai76.com
 ::1 vip.pai76.com
 127.0.0.1 vip.paipaiup.com
@@ -441403,6 +441825,8 @@
 ::1 visariomedia.com
 127.0.0.1 visasimple.com
 ::1 visasimple.com
+127.0.0.1 visatoindia.org
+::1 visatoindia.org
 127.0.0.1 viscidvareusebetitle.cfd
 ::1 viscidvareusebetitle.cfd
 127.0.0.1 viscuslegliketel.cyou
@@ -442061,8 +442485,6 @@
 ::1 vjhguq.watcha.net
 127.0.0.1 vjhixkkzjtlau.online
 ::1 vjhixkkzjtlau.online
-127.0.0.1 vjie.com
-::1 vjie.com
 127.0.0.1 vjjgpt.diamond.jp
 ::1 vjjgpt.diamond.jp
 127.0.0.1 vjksa.com
@@ -442147,6 +442569,8 @@
 ::1 vkanalytics.net
 127.0.0.1 vkaszkwyibcwl.site
 ::1 vkaszkwyibcwl.site
+127.0.0.1 vkbbizgcwwidc.online
+::1 vkbbizgcwwidc.online
 127.0.0.1 vkblvh.roberthalf.de
 ::1 vkblvh.roberthalf.de
 127.0.0.1 vkbvny.chookjenews.kr
@@ -442197,6 +442621,8 @@
 ::1 vkiais.brendi.pl
 127.0.0.1 vkicr.snagtights.com.au
 ::1 vkicr.snagtights.com.au
+127.0.0.1 vkioxtafga.in
+::1 vkioxtafga.in
 127.0.0.1 vkipfmadahrwh.site
 ::1 vkipfmadahrwh.site
 127.0.0.1 vkiqovvfivibd.space
@@ -442281,6 +442707,8 @@
 ::1 vlcjp.expresstrainers.com
 127.0.0.1 vlcpo.reebok.com
 ::1 vlcpo.reebok.com
+127.0.0.1 vlcxzfozsiwhn.website
+::1 vlcxzfozsiwhn.website
 127.0.0.1 vldmag.osoujihonpo.com
 ::1 vldmag.osoujihonpo.com
 127.0.0.1 vldukhscbnhsl.site
@@ -442355,6 +442783,8 @@
 ::1 vloxhazxibons.website
 127.0.0.1 vlplp.michaelstars.com
 ::1 vlplp.michaelstars.com
+127.0.0.1 vlpzfywatjrvb.online
+::1 vlpzfywatjrvb.online
 127.0.0.1 vlqdmrpefhmqr.online
 ::1 vlqdmrpefhmqr.online
 127.0.0.1 vlquz.gasmonkeygarage.com
@@ -442801,6 +443231,8 @@
 ::1 vod-mplayer.sooplive.com
 127.0.0.1 vod-tv.pl
 ::1 vod-tv.pl
+127.0.0.1 vod.film
+::1 vod.film
 127.0.0.1 vodfix.pl
 ::1 vodfix.pl
 127.0.0.1 vodlog.m1905.cn
@@ -443435,6 +443867,8 @@
 ::1 vqotgo.knittingroom.no
 127.0.0.1 vqp3.madeindesign.co.uk
 ::1 vqp3.madeindesign.co.uk
+127.0.0.1 vqpdzanfbobru.space
+::1 vqpdzanfbobru.space
 127.0.0.1 vqpque.eloan.co.jp
 ::1 vqpque.eloan.co.jp
 127.0.0.1 vqq.admaster.com.cn
@@ -443541,6 +443975,8 @@
 ::1 vrjus.gamefacegrooming.com
 127.0.0.1 vrl.m.conviva.com
 ::1 vrl.m.conviva.com
+127.0.0.1 vrlfwhyuuropy.site
+::1 vrlfwhyuuropy.site
 127.0.0.1 vrlovpuwrlmfw.space
 ::1 vrlovpuwrlmfw.space
 127.0.0.1 vrlvnz.xyz
@@ -443659,8 +444095,6 @@
 ::1 vs.visual-note.com
 127.0.0.1 vs.vivellify.com
 ::1 vs.vivellify.com
-127.0.0.1 vs1.exo01.xyz
-::1 vs1.exo01.xyz
 127.0.0.1 vs19.gzcu.u3.ucweb.com
 ::1 vs19.gzcu.u3.ucweb.com
 127.0.0.1 vs2.gzcu.u3.ucweb.com
@@ -444555,6 +444989,8 @@
 ::1 vy9fwpl1.xyz
 127.0.0.1 vyafrcwiktfxf.space
 ::1 vyafrcwiktfxf.space
+127.0.0.1 vyahvbtrxjuml.site
+::1 vyahvbtrxjuml.site
 127.0.0.1 vyalyccsbpuse.space
 ::1 vyalyccsbpuse.space
 127.0.0.1 vyanda.bonparfumeur.com
@@ -445731,6 +446167,8 @@
 ::1 wanfeng1.com
 127.0.0.1 wanfumei.net
 ::1 wanfumei.net
+127.0.0.1 wangalamascled.com
+::1 wangalamascled.com
 127.0.0.1 wangdq.com
 ::1 wangdq.com
 127.0.0.1 wangfenxi.com
@@ -445819,8 +446257,6 @@
 ::1 wap.mygeneclub.com
 127.0.0.1 wap.mylifetime.com
 ::1 wap.mylifetime.com
-127.0.0.1 wap.qqbiquge.net
-::1 wap.qqbiquge.net
 127.0.0.1 wap.tanwan.com
 ::1 wap.tanwan.com
 127.0.0.1 wap.txwdn.com
@@ -446899,8 +447335,6 @@
 ::1 wdyupcjjiyflk.space
 127.0.0.1 wdyynhcllupdc.online
 ::1 wdyynhcllupdc.online
-127.0.0.1 wdziitkl.com
-::1 wdziitkl.com
 127.0.0.1 wdzrlfbdfclgq.online
 ::1 wdzrlfbdfclgq.online
 127.0.0.1 wdzwd.xyz
@@ -447089,8 +447523,6 @@
 ::1 web-vitals.booking.com
 127.0.0.1 web.51.la
 ::1 web.51.la
-127.0.0.1 web.51fishplace.com
-::1 web.51fishplace.com
 127.0.0.1 web.900.la
 ::1 web.900.la
 127.0.0.1 web.adblade.com
@@ -447693,8 +448125,6 @@
 ::1 web3ads.net
 127.0.0.1 web7.perkinelmer.com
 ::1 web7.perkinelmer.com
-127.0.0.1 web8.net
-::1 web8.net
 127.0.0.1 web8.perkinelmer.com
 ::1 web8.perkinelmer.com
 127.0.0.1 webads.bizservers.com
@@ -449309,8 +449739,6 @@
 ::1 wenog.com
 127.0.0.1 wenoolgo.icu
 ::1 wenoolgo.icu
-127.0.0.1 wenshenbang.com
-::1 wenshenbang.com
 127.0.0.1 wensixuetang.com
 ::1 wensixuetang.com
 127.0.0.1 wenxue.weimeifan.net
@@ -450023,8 +450451,6 @@
 ::1 whispermeeting.com
 127.0.0.1 whisperofisaak.com
 ::1 whisperofisaak.com
-127.0.0.1 whispragency.com
-::1 whispragency.com
 127.0.0.1 whistle88.com
 ::1 whistle88.com
 127.0.0.1 whistledam.com
@@ -450147,6 +450573,8 @@
 ::1 whollyindependentlylooking.com
 127.0.0.1 whomnossxzkvi.online
 ::1 whomnossxzkvi.online
+127.0.0.1 whompedjirgahtheo.cfd
+::1 whompedjirgahtheo.cfd
 127.0.0.1 whomyip.com
 ::1 whomyip.com
 127.0.0.1 whoogled.com
@@ -450353,8 +450781,6 @@
 ::1 widget.criteo.com
 127.0.0.1 widget.educationdynamics.com
 ::1 widget.educationdynamics.com
-127.0.0.1 widget.ezprice.com.tw
-::1 widget.ezprice.com.tw
 127.0.0.1 widget.faphouse.com
 ::1 widget.faphouse.com
 127.0.0.1 widget.feedot-lawyer.ru
@@ -450499,6 +450925,8 @@
 ::1 wifi33.com
 127.0.0.1 wifiapidd.51y5.net
 ::1 wifiapidd.51y5.net
+127.0.0.1 wifihgu.duckdns.org
+::1 wifihgu.duckdns.org
 127.0.0.1 wifishow.ggsafe.com
 ::1 wifishow.ggsafe.com
 127.0.0.1 wifix-config.net.mydays.de
@@ -450901,8 +451329,6 @@
 ::1 wintrck.com
 127.0.0.1 wintrifleromantic.com
 ::1 wintrifleromantic.com
-127.0.0.1 wintweakers.com
-::1 wintweakers.com
 127.0.0.1 winycurite.com
 ::1 winycurite.com
 127.0.0.1 winzessolicit.com
@@ -450923,6 +451349,8 @@
 ::1 wiqwxalxcjmsw.online
 127.0.0.1 wiragsxauxran.online
 ::1 wiragsxauxran.online
+127.0.0.1 wirecache.io
+::1 wirecache.io
 127.0.0.1 wirecomic.com
 ::1 wirecomic.com
 127.0.0.1 wiredcarts.com
@@ -451379,8 +451807,6 @@
 ::1 wkzewt.sportrysy.sk
 127.0.0.1 wkzmfbrbxstzq.space
 ::1 wkzmfbrbxstzq.space
-127.0.0.1 wkzw.me
-::1 wkzw.me
 127.0.0.1 wl-analytics.tsp.li
 ::1 wl-analytics.tsp.li
 127.0.0.1 wl-pixel.index.digital
@@ -451399,8 +451825,6 @@
 ::1 wl.houyi.baofeng.net
 127.0.0.1 wl.jd.com
 ::1 wl.jd.com
-127.0.0.1 wl.uqwjdhgv.top
-::1 wl.uqwjdhgv.top
 127.0.0.1 wl.xsoftmall.com
 ::1 wl.xsoftmall.com
 127.0.0.1 wl.yna.co.kr
@@ -452543,6 +452967,8 @@
 ::1 wph2.destinia.us
 127.0.0.1 wphefiaictrsr.space
 ::1 wphefiaictrsr.space
+127.0.0.1 wphhluijxayrx.space
+::1 wphhluijxayrx.space
 127.0.0.1 wphkaxlvjxilq.online
 ::1 wphkaxlvjxilq.online
 127.0.0.1 wphlvzycf5.execute-api.eu-west-2.amazonaws.com
@@ -452809,6 +453235,8 @@
 ::1 wrawcowry.com
 127.0.0.1 wrawllithossmarten.cyou
 ::1 wrawllithossmarten.cyou
+127.0.0.1 wrawlofftype.rest
+::1 wrawlofftype.rest
 127.0.0.1 wrbjqeeyntbjr.space
 ::1 wrbjqeeyntbjr.space
 127.0.0.1 wrc.shinhancard.com
@@ -452833,6 +453261,8 @@
 ::1 wrencorrupt.com
 127.0.0.1 wrencruel.com
 ::1 wrencruel.com
+127.0.0.1 wrenletbane.cfd
+::1 wrenletbane.cfd
 127.0.0.1 wrestchian.com
 ::1 wrestchian.com
 127.0.0.1 wrestforsake.com
@@ -453099,8 +453529,6 @@
 ::1 wshlcgj.com
 127.0.0.1 wshohxivblqwv.website
 ::1 wshohxivblqwv.website
-127.0.0.1 wshufa.com
-::1 wshufa.com
 127.0.0.1 wshzuflpctwdi.space
 ::1 wshzuflpctwdi.space
 127.0.0.1 wsicmo.bogsfootwear.com.au
@@ -453613,6 +454041,8 @@
 ::1 wvebuflbbjgae.website
 127.0.0.1 wvevcncamykpc.online
 ::1 wvevcncamykpc.online
+127.0.0.1 wvgtaxawosokc.website
+::1 wvgtaxawosokc.website
 127.0.0.1 wvhba6470p.com
 ::1 wvhba6470p.com
 127.0.0.1 wvhnmgwytrfsd.site
@@ -453957,8 +454387,6 @@
 ::1 www-ebis.384.co.jp
 127.0.0.1 www-ebis.surpasslog.com
 ::1 www-ebis.surpasslog.com
-127.0.0.1 www-featherwallet.com
-::1 www-featherwallet.com
 127.0.0.1 www-google-analytics.l.google.com
 ::1 www-google-analytics.l.google.com
 127.0.0.1 www-googletagmanager.l.google.com
@@ -460545,8 +460973,6 @@
 ::1 www4s.ing.be
 127.0.0.1 www5.bimobject.com
 ::1 www5.bimobject.com
-127.0.0.1 www5.oss-cn-hangzhou.aliyuncs.com
-::1 www5.oss-cn-hangzhou.aliyuncs.com
 127.0.0.1 www5.technews.tw
 ::1 www5.technews.tw
 127.0.0.1 www5.zoosi.club
@@ -460651,6 +461077,8 @@
 ::1 wwxeyxdyyitzl.space
 127.0.0.1 wwxufo.com
 ::1 wwxufo.com
+127.0.0.1 wwyheoyifctigp.com
+::1 wwyheoyifctigp.com
 127.0.0.1 wwyoqaf3g.com
 ::1 wwyoqaf3g.com
 127.0.0.1 wwyorfapt.in
@@ -460707,6 +461135,8 @@
 ::1 wxebye.aboutyou.hu
 127.0.0.1 wxfdmri.xyz
 ::1 wxfdmri.xyz
+127.0.0.1 wxfjvunmffdio.website
+::1 wxfjvunmffdio.website
 127.0.0.1 wxfxko.kyusai.co.jp
 ::1 wxfxko.kyusai.co.jp
 127.0.0.1 wxggtg.dre8.com
@@ -460813,8 +461243,6 @@
 ::1 wy.ce22d.cn
 127.0.0.1 wy.gy8bhxrglbkxm2.cyou
 ::1 wy.gy8bhxrglbkxm2.cyou
-127.0.0.1 wy213.com
-::1 wy213.com
 127.0.0.1 wy7btl038.com
 ::1 wy7btl038.com
 127.0.0.1 wy7zi79ri3vbkz63zeegr.cfd
@@ -460931,8 +461359,6 @@
 ::1 wyojunmhapedc.site
 127.0.0.1 wyoutube.fr
 ::1 wyoutube.fr
-127.0.0.1 wyp.hyperseqk.icu
-::1 wyp.hyperseqk.icu
 127.0.0.1 wyplmjufd.live
 ::1 wyplmjufd.live
 127.0.0.1 wyprvtlugifle.site
@@ -461405,6 +461831,8 @@
 ::1 x8kwcr3l.xyz
 127.0.0.1 x8pngknmmcn.klzf3q7xrolpel2.cyou
 ::1 x8pngknmmcn.klzf3q7xrolpel2.cyou
+127.0.0.1 x8r1f4g8jw69k1.rest
+::1 x8r1f4g8jw69k1.rest
 127.0.0.1 x8s007rgs.com
 ::1 x8s007rgs.com
 127.0.0.1 x8wyxfxul.com
@@ -461719,6 +462147,8 @@
 ::1 xcbaaofcfwrhc.website
 127.0.0.1 xccadc.com
 ::1 xccadc.com
+127.0.0.1 xccgwcsshrmrg.space
+::1 xccgwcsshrmrg.space
 127.0.0.1 xccntpclgxpkn.space
 ::1 xccntpclgxpkn.space
 127.0.0.1 xcdacc.com
@@ -461889,6 +462319,8 @@
 ::1 xddzshop.com
 127.0.0.1 xdeiaf.elleshop.jp
 ::1 xdeiaf.elleshop.jp
+127.0.0.1 xdeqcxwyepidj.space
+::1 xdeqcxwyepidj.space
 127.0.0.1 xdfgxy.savethechildren.it
 ::1 xdfgxy.savethechildren.it
 127.0.0.1 xdhdubnhaymal.site
@@ -462045,6 +462477,8 @@
 ::1 xedvuqcniuwth.website
 127.0.0.1 xeeoeaoxudhxh.online
 ::1 xeeoeaoxudhxh.online
+127.0.0.1 xeezzflortuwv.online
+::1 xeezzflortuwv.online
 127.0.0.1 xefhktqktlwar.space
 ::1 xefhktqktlwar.space
 127.0.0.1 xefzrsvohnvsb.space
@@ -462099,8 +462533,6 @@
 ::1 xenlzn.icu
 127.0.0.1 xenon.studio
 ::1 xenon.studio
-127.0.0.1 xenonclient.com
-::1 xenonclient.com
 127.0.0.1 xeotexbbwxayb.website
 ::1 xeotexbbwxayb.website
 127.0.0.1 xepaijcfgvzje.online
@@ -462543,6 +462975,8 @@
 ::1 xhyd.uxyrl.cn
 127.0.0.1 xhydzoav.in
 ::1 xhydzoav.in
+127.0.0.1 xhymitti.in
+::1 xhymitti.in
 127.0.0.1 xhzlgrectlvsp.website
 ::1 xhzlgrectlvsp.website
 127.0.0.1 xhzmjs.com
@@ -463027,22 +463461,6 @@
 ::1 xjwgyq.fatquartershop.com
 127.0.0.1 xjwhad.com
 ::1 xjwhad.com
-127.0.0.1 xjwhtz10.com
-::1 xjwhtz10.com
-127.0.0.1 xjwhtz2.com
-::1 xjwhtz2.com
-127.0.0.1 xjwhtz3.com
-::1 xjwhtz3.com
-127.0.0.1 xjwhtz4.com
-::1 xjwhtz4.com
-127.0.0.1 xjwhtz5.com
-::1 xjwhtz5.com
-127.0.0.1 xjwhtz6.com
-::1 xjwhtz6.com
-127.0.0.1 xjwhtz7.com
-::1 xjwhtz7.com
-127.0.0.1 xjwhtz8.com
-::1 xjwhtz8.com
 127.0.0.1 xjwhtz9.com
 ::1 xjwhtz9.com
 127.0.0.1 xjwkmuaaleotc.space
@@ -463125,6 +463543,8 @@
 ::1 xkcjchvzhrtio.com
 127.0.0.1 xkcsdxyexvzgj.site
 ::1 xkcsdxyexvzgj.site
+127.0.0.1 xkcuyldfvfxey.online
+::1 xkcuyldfvfxey.online
 127.0.0.1 xkcxh.com
 ::1 xkcxh.com
 127.0.0.1 xkddvf.gigantti.fi
@@ -465567,8 +465987,6 @@
 ::1 xmlwiz.com
 127.0.0.1 xmlwolf.com
 ::1 xmlwolf.com
-127.0.0.1 xmm.wxc.cc
-::1 xmm.wxc.cc
 127.0.0.1 xmmbqa.goradin.com.br
 ::1 xmmbqa.goradin.com.br
 127.0.0.1 xmmifrxpz.com
@@ -465903,6 +466321,8 @@
 ::1 xolwlvnk.xyz
 127.0.0.1 xommzrn.com
 ::1 xommzrn.com
+127.0.0.1 xonmunyonmvcv.space
+::1 xonmunyonmvcv.space
 127.0.0.1 xonosvhbuejtv.site
 ::1 xonosvhbuejtv.site
 127.0.0.1 xoom-ads.com
@@ -465931,6 +466351,8 @@
 ::1 xorccgkevuhig.space
 127.0.0.1 xoriamlglyxfm.website
 ::1 xoriamlglyxfm.website
+127.0.0.1 xoruyvtefblzh.online
+::1 xoruyvtefblzh.online
 127.0.0.1 xorxfgokyiygg.online
 ::1 xorxfgokyiygg.online
 127.0.0.1 xosjra.soundsnap.com
@@ -466007,6 +466429,8 @@
 ::1 xpglvruebmgj.com
 127.0.0.1 xpgqx.teds.com.au
 ::1 xpgqx.teds.com.au
+127.0.0.1 xphlbyrezopjg.space
+::1 xphlbyrezopjg.space
 127.0.0.1 xphmbeda.com
 ::1 xphmbeda.com
 127.0.0.1 xphones-2019.info
@@ -466821,6 +467245,8 @@
 ::1 xugxwq.e-hoi.de
 127.0.0.1 xuhplp.prioritytire.com
 ::1 xuhplp.prioritytire.com
+127.0.0.1 xuiqgxgelvkxi.website
+::1 xuiqgxgelvkxi.website
 127.0.0.1 xuj.museauandco.com
 ::1 xuj.museauandco.com
 127.0.0.1 xuj.ruedesplantes.com
@@ -467063,6 +467489,8 @@
 ::1 xwfafjiihnpmy.space
 127.0.0.1 xwfhxrmbzsblo.site
 ::1 xwfhxrmbzsblo.site
+127.0.0.1 xwfr7kepy8v3w2q98oixh2lxth.cfd
+::1 xwfr7kepy8v3w2q98oixh2lxth.cfd
 127.0.0.1 xwgbnryynelfd.site
 ::1 xwgbnryynelfd.site
 127.0.0.1 xwgkbcbvjjvxr.website
@@ -467269,24 +467697,8 @@
 ::1 xxsmcps.com
 127.0.0.1 xxsmknnvaxlxd.site
 ::1 xxsmknnvaxlxd.site
-127.0.0.1 xxsmtz1.com
-::1 xxsmtz1.com
-127.0.0.1 xxsmtz2.com
-::1 xxsmtz2.com
-127.0.0.1 xxsmtz3.com
-::1 xxsmtz3.com
-127.0.0.1 xxsmtz4.com
-::1 xxsmtz4.com
-127.0.0.1 xxsmtz5.com
-::1 xxsmtz5.com
-127.0.0.1 xxsmtz6.com
-::1 xxsmtz6.com
-127.0.0.1 xxsmtz7.com
-::1 xxsmtz7.com
 127.0.0.1 xxsmtz8.com
 ::1 xxsmtz8.com
-127.0.0.1 xxsmtz9.com
-::1 xxsmtz9.com
 127.0.0.1 xxsowlfycllbg.space
 ::1 xxsowlfycllbg.space
 127.0.0.1 xxss6677.com
@@ -467745,6 +468157,8 @@
 ::1 xznynq.kubii.fr
 127.0.0.1 xzoxfwmmnnnjfv.com
 ::1 xzoxfwmmnnnjfv.com
+127.0.0.1 xzpottvpuhgom.site
+::1 xzpottvpuhgom.site
 127.0.0.1 xzq.greenxf.net
 ::1 xzq.greenxf.net
 127.0.0.1 xzqpz.com
@@ -467935,6 +468349,8 @@
 ::1 y6iet9bunjerl62fn598wmq24o84jjwbolz38.cfd
 127.0.0.1 y6ij11oqkbvh2rey3wpvwvcwczfin8rb2.cfd
 ::1 y6ij11oqkbvh2rey3wpvwvcwczfin8rb2.cfd
+127.0.0.1 y6j7lxz72182jo.rest
+::1 y6j7lxz72182jo.rest
 127.0.0.1 y6p7022ep4.com
 ::1 y6p7022ep4.com
 127.0.0.1 y71.ylems.club
@@ -468513,6 +468929,8 @@
 ::1 yclgl.beachbound.com
 127.0.0.1 yclmw.com
 ::1 yclmw.com
+127.0.0.1 yclosetjlffru.online
+::1 yclosetjlffru.online
 127.0.0.1 ycmedia.cn
 ::1 ycmedia.cn
 127.0.0.1 ycnvuhcrdomqz.space
@@ -468709,8 +469127,6 @@
 ::1 ydworld.com
 127.0.0.1 ydwsjt-2.com
 ::1 ydwsjt-2.com
-127.0.0.1 ydxdg.xyz
-::1 ydxdg.xyz
 127.0.0.1 ydxgph.top
 ::1 ydxgph.top
 127.0.0.1 ydyqn.wolfermans.com
@@ -468793,12 +469209,16 @@
 ::1 yehyqc.hugoboss.com
 127.0.0.1 yeikszqbyeoej.site
 ::1 yeikszqbyeoej.site
+127.0.0.1 yeinirborvbzc.website
+::1 yeinirborvbzc.website
 127.0.0.1 yekavcxlkbejc.online
 ::1 yekavcxlkbejc.online
 127.0.0.1 yekckldhgkzot.space
 ::1 yekckldhgkzot.space
 127.0.0.1 yektanet.com
 ::1 yektanet.com
+127.0.0.1 yekyahora.com
+::1 yekyahora.com
 127.0.0.1 yeld9auto.com
 ::1 yeld9auto.com
 127.0.0.1 yelloadwise.ir
@@ -468977,8 +469397,6 @@
 ::1 yext-pixel.com
 127.0.0.1 yextevents.com
 ::1 yextevents.com
-127.0.0.1 yeyemo4.com
-::1 yeyemo4.com
 127.0.0.1 yeyou.3393.com
 ::1 yeyou.3393.com
 127.0.0.1 yeyswxtehnave.site
@@ -469059,6 +469477,8 @@
 ::1 yfkclv.asianetnews.com
 127.0.0.1 yfldcanampeev.online
 ::1 yfldcanampeev.online
+127.0.0.1 yflzkeglahaxp.website
+::1 yflzkeglahaxp.website
 127.0.0.1 yfmspbyxuljgs.site
 ::1 yfmspbyxuljgs.site
 127.0.0.1 yfmuirliiowtm.site
@@ -469527,6 +469947,8 @@
 ::1 yingxiao.baidu.com
 127.0.0.1 yini8.com
 ::1 yini8.com
+127.0.0.1 yinlkpzhklshz.website
+::1 yinlkpzhklshz.website
 127.0.0.1 yinmong.com
 ::1 yinmong.com
 127.0.0.1 yinoo.cn
@@ -469591,8 +470013,6 @@
 ::1 yitaopt.com
 127.0.0.1 yitfwbngptvjt.online
 ::1 yitfwbngptvjt.online
-127.0.0.1 yitongfang.com
-::1 yitongfang.com
 127.0.0.1 yitongwl.cn
 ::1 yitongwl.cn
 127.0.0.1 yiunpfniv.com
@@ -470015,6 +470435,8 @@
 ::1 ylunion.com
 127.0.0.1 yluxevvjtbbzj.website
 ::1 yluxevvjtbbzj.website
+127.0.0.1 ylvtmrlt6fe7hi5nh.cfd
+::1 ylvtmrlt6fe7hi5nh.cfd
 127.0.0.1 ylwkuj.tectake.fr
 ::1 ylwkuj.tectake.fr
 127.0.0.1 ylworh.accort.com.tr
@@ -470225,6 +470647,8 @@
 ::1 ynemqgebtqzkc.site
 127.0.0.1 ynet.da.mgtv.com
 ::1 ynet.da.mgtv.com
+127.0.0.1 ynfcjgnrtztgl.website
+::1 ynfcjgnrtztgl.website
 127.0.0.1 ynfxxbp.xyz
 ::1 ynfxxbp.xyz
 127.0.0.1 ynfzxh.com
@@ -470305,8 +470729,6 @@
 ::1 ynzhby.com
 127.0.0.1 ynzolejrwpez.6bby3wbhpm4rw2v59.cyou
 ::1 ynzolejrwpez.6bby3wbhpm4rw2v59.cyou
-127.0.0.1 ynztzh.com
-::1 ynztzh.com
 127.0.0.1 ynzziedpiyeyy.space
 ::1 ynzziedpiyeyy.space
 127.0.0.1 yo.ftf.co
@@ -470397,6 +470819,8 @@
 ::1 yohle.com
 127.0.0.1 yohxkdhlsmvue.website
 ::1 yohxkdhlsmvue.website
+127.0.0.1 yoi5bxipuoucw549w7iuvq5qjv.cfd
+::1 yoi5bxipuoucw549w7iuvq5qjv.cfd
 127.0.0.1 yoifwi.levi.com.ph
 ::1 yoifwi.levi.com.ph
 127.0.0.1 yoijqtva1.stape.qa
@@ -470533,6 +470957,8 @@
 ::1 youfck.com
 127.0.0.1 youfunv.com
 ::1 youfunv.com
+127.0.0.1 yougamma.com
+::1 yougamma.com
 127.0.0.1 yougetwhatyoupayfor.net
 ::1 yougetwhatyoupayfor.net
 127.0.0.1 yougottet.com
@@ -470595,8 +471021,6 @@
 ::1 youppernea.rest
 127.0.0.1 youqumob.com
 ::1 youqumob.com
-127.0.0.1 youqunjx.com
-::1 youqunjx.com
 127.0.0.1 your-analytics.org
 ::1 your-analytics.org
 127.0.0.1 your-gift-zone.com
@@ -470663,8 +471087,6 @@
 ::1 yourdailytrailer.yournewtab.com
 127.0.0.1 yourdatelink.com
 ::1 yourdatelink.com
-127.0.0.1 youreonlymassive.com
-::1 youreonlymassive.com
 127.0.0.1 yourerc.actonservice.com
 ::1 yourerc.actonservice.com
 127.0.0.1 yourfirstfunnelchallenge.com
@@ -470987,6 +471409,8 @@
 ::1 yqigli.tourlane.de
 127.0.0.1 yqiila.nuernberger-jobanzeiger.de
 ::1 yqiila.nuernberger-jobanzeiger.de
+127.0.0.1 yqimfebwvumsp.site
+::1 yqimfebwvumsp.site
 127.0.0.1 yqjmtiuooduls.com
 ::1 yqjmtiuooduls.com
 127.0.0.1 yqkpihoutfeef.website
@@ -471267,8 +471691,6 @@
 ::1 yswhgs.wlw.de
 127.0.0.1 yswrwlzzbhqjs.site
 ::1 yswrwlzzbhqjs.site
-127.0.0.1 ysx8.vip
-::1 ysx8.vip
 127.0.0.1 ysxbgquecngah.site
 ::1 ysxbgquecngah.site
 127.0.0.1 ysxyrcojiqvwj.store
@@ -471341,6 +471763,8 @@
 ::1 ytjwrrzi.aplica.grupoerus.com
 127.0.0.1 ytjyfovtkbraq.space
 ::1 ytjyfovtkbraq.space
+127.0.0.1 ytkdlrhijwjyx.online
+::1 ytkdlrhijwjyx.online
 127.0.0.1 ytldbtzj.com
 ::1 ytldbtzj.com
 127.0.0.1 ytlo.7ia9h.cn
@@ -471383,12 +471807,16 @@
 ::1 ytvwhbejc.com
 127.0.0.1 ytwhnokypjqsp.online
 ::1 ytwhnokypjqsp.online
+127.0.0.1 ytwmzf8pxncoiku83q1pz6.rest
+::1 ytwmzf8pxncoiku83q1pz6.rest
 127.0.0.1 ytwshjvqlhlyf.space
 ::1 ytwshjvqlhlyf.space
 127.0.0.1 ytwtxi.beautybio.com
 ::1 ytwtxi.beautybio.com
 127.0.0.1 ytx-file.110route.cn
 ::1 ytx-file.110route.cn
+127.0.0.1 ytxomqwcxiovy.site
+::1 ytxomqwcxiovy.site
 127.0.0.1 ytxpnx.shokunosoyokaze.com
 ::1 ytxpnx.shokunosoyokaze.com
 127.0.0.1 ytybl.com
@@ -471589,8 +472017,6 @@
 ::1 yunsou.net.mydays.de
 127.0.0.1 yunzhanghe.cn
 ::1 yunzhanghe.cn
-127.0.0.1 yunzuowen.com
-::1 yunzuowen.com
 127.0.0.1 yuobseeeyrkyl.space
 ::1 yuobseeeyrkyl.space
 127.0.0.1 yuoxgbqhrqwtg.space
@@ -472031,8 +472457,6 @@
 ::1 yxgbbpnpmhkuj.online
 127.0.0.1 yxgcfb.petit-bateau.co.jp
 ::1 yxgcfb.petit-bateau.co.jp
-127.0.0.1 yxgfcj.com
-::1 yxgfcj.com
 127.0.0.1 yxhjt.com
 ::1 yxhjt.com
 127.0.0.1 yxhpertx.com
@@ -472113,6 +472537,8 @@
 ::1 yxykanwovbzfr.site
 127.0.0.1 yxynbs.phone.com
 ::1 yxynbs.phone.com
+127.0.0.1 yxypbcixbjvuy.space
+::1 yxypbcixbjvuy.space
 127.0.0.1 yxzfdl.550909.com
 ::1 yxzfdl.550909.com
 127.0.0.1 yxzsrazzpbqek.website
@@ -472243,6 +472669,8 @@
 ::1 yyuaksepmz.com
 127.0.0.1 yyuivw6.com
 ::1 yyuivw6.com
+127.0.0.1 yyuoaaxcebkfj.site
+::1 yyuoaaxcebkfj.site
 127.0.0.1 yyutfzv.com
 ::1 yyutfzv.com
 127.0.0.1 yyvkni.ottasilver.com
@@ -472307,6 +472735,8 @@
 ::1 yzdljh.clarins.ca
 127.0.0.1 yzdltz.pricerunner.dk
 ::1 yzdltz.pricerunner.dk
+127.0.0.1 yzeqvqwdvsqno.space
+::1 yzeqvqwdvsqno.space
 127.0.0.1 yzgari.markandlona.com
 ::1 yzgari.markandlona.com
 127.0.0.1 yzgrs.zox.co
@@ -472705,6 +473135,8 @@
 ::1 zacyncoewayan.site
 127.0.0.1 zadlclqnequke.site
 ::1 zadlclqnequke.site
+127.0.0.1 zadopqzajrah.in
+::1 zadopqzajrah.in
 127.0.0.1 zads.me.zing.vn
 ::1 zads.me.zing.vn
 127.0.0.1 zae.gzzena.com
@@ -472729,6 +473161,8 @@
 ::1 zaguanhagropelabial.cfd
 127.0.0.1 zagvee.com
 ::1 zagvee.com
+127.0.0.1 zahcftxxthiru.space
+::1 zahcftxxthiru.space
 127.0.0.1 zahid.ezyplaza.com
 ::1 zahid.ezyplaza.com
 127.0.0.1 zahirul.jarul.com.bd
@@ -473031,6 +473465,8 @@
 ::1 zaxortpispal.in
 127.0.0.1 zaxxigefrdixn.online
 ::1 zaxxigefrdixn.online
+127.0.0.1 zaxztkmnpfjwb.site
+::1 zaxztkmnpfjwb.site
 127.0.0.1 zayvqbcqlwmpe.site
 ::1 zayvqbcqlwmpe.site
 127.0.0.1 zazcbjgbnlcei.site
@@ -473107,6 +473543,8 @@
 ::1 zbpgf.taappliance.com
 127.0.0.1 zbphp.sqairz.com
 ::1 zbphp.sqairz.com
+127.0.0.1 zbpralfctfgjj.site
+::1 zbpralfctfgjj.site
 127.0.0.1 zbqww.vipbottles.co.uk
 ::1 zbqww.vipbottles.co.uk
 127.0.0.1 zbqxy.card.gift
@@ -473143,6 +473581,8 @@
 ::1 zbvchabjbcj.com
 127.0.0.1 zbvdg.okcciviccenter.com
 ::1 zbvdg.okcciviccenter.com
+127.0.0.1 zbvdptpwrkwkc.online
+::1 zbvdptpwrkwkc.online
 127.0.0.1 zbweattfkwerz.space
 ::1 zbweattfkwerz.space
 127.0.0.1 zbwmshazbktkx.website
@@ -473157,6 +473597,8 @@
 ::1 zbxctp.automarket.pl
 127.0.0.1 zbxevfog6nwuxzvum49i.z3qc1641nrvq4vf.cyou
 ::1 zbxevfog6nwuxzvum49i.z3qc1641nrvq4vf.cyou
+127.0.0.1 zbxkodxbkldoq.site
+::1 zbxkodxbkldoq.site
 127.0.0.1 zbyfef74e.com
 ::1 zbyfef74e.com
 127.0.0.1 zbyziyxwiggsj.site
@@ -473683,6 +474125,8 @@
 ::1 zenedge.actonservice.com
 127.0.0.1 zenigameblinger.org
 ::1 zenigameblinger.org
+127.0.0.1 zenithspice.com
+::1 zenithspice.com
 127.0.0.1 zeniththunder.com
 ::1 zeniththunder.com
 127.0.0.1 zenithurbanflirtatious.com
@@ -474087,6 +474531,8 @@
 ::1 zgcwcf.ibccoaching.com.br
 127.0.0.1 zgdpbluaecobd.space
 ::1 zgdpbluaecobd.space
+127.0.0.1 zgdprefibbfuc.com
+::1 zgdprefibbfuc.com
 127.0.0.1 zgdshoes.com
 ::1 zgdshoes.com
 127.0.0.1 zgdtldkyevtdw.space
@@ -474401,10 +474847,6 @@
 ::1 zhomsqvldksoy.site
 127.0.0.1 zhongda.info
 ::1 zhongda.info
-127.0.0.1 zhongkaowu.com
-::1 zhongkaowu.com
-127.0.0.1 zhongwangmy.cn
-::1 zhongwangmy.cn
 127.0.0.1 zhongwenqing.com
 ::1 zhongwenqing.com
 127.0.0.1 zhongxingad.com
@@ -474827,8 +475269,6 @@
 ::1 zjgaoergao.com
 127.0.0.1 zjgdqfrizhwdp.online
 ::1 zjgdqfrizhwdp.online
-127.0.0.1 zjgfq.com
-::1 zjgfq.com
 127.0.0.1 zjhlsx.exxpozed.de
 ::1 zjhlsx.exxpozed.de
 127.0.0.1 zjhswy.comeup.com.tr
@@ -475021,6 +475461,8 @@
 ::1 zkmkzwkqtkriq.space
 127.0.0.1 zkmnpnt4xg.com
 ::1 zkmnpnt4xg.com
+127.0.0.1 zkmrlzoqzblzm.website
+::1 zkmrlzoqzblzm.website
 127.0.0.1 zkn5zg8on.com
 ::1 zkn5zg8on.com
 127.0.0.1 zknqll.icu
@@ -475229,8 +475671,6 @@
 ::1 zlolhl.mediametrics.ru
 127.0.0.1 zlolhl.smart-lab.ru
 ::1 zlolhl.smart-lab.ru
-127.0.0.1 zlongad.com
-::1 zlongad.com
 127.0.0.1 zlp6s.pw
 ::1 zlp6s.pw
 127.0.0.1 zlpdhe.proidee.at
@@ -475559,6 +475999,8 @@
 ::1 znwtactvshtov.site
 127.0.0.1 znxblom.cn
 ::1 znxblom.cn
+127.0.0.1 znxiebilgqwfk.site
+::1 znxiebilgqwfk.site
 127.0.0.1 znxifrpxsmuak.space
 ::1 znxifrpxsmuak.space
 127.0.0.1 znyjmbh.icu
@@ -477307,6 +477749,8 @@
 ::1 zypdunyryonff.online
 127.0.0.1 zypenetwork.com
 ::1 zypenetwork.com
+127.0.0.1 zyphylo.com
+::1 zyphylo.com
 127.0.0.1 zypsnobkgkthp.site
 ::1 zypsnobkgkthp.site
 127.0.0.1 zypxlsrrellyr.site
